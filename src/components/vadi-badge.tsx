@@ -15,7 +15,7 @@ export default function VadiBadge({ lead, hover, href, className = '' }: Props) 
       href={href}
       target="_blank"
       rel="noopener"
-      aria-label={`${lead} Vadi — vadi.lv`}
+      aria-label={`${lead} Vadi – vadi.lv`}
     >
       <svg className="vadi-badge__mark" viewBox="0 0 64 64" width="32" height="32" aria-hidden="true" focusable="false">
         <rect width="64" height="64" rx="7" />

@@ -12,7 +12,7 @@ import type { Metadata } from 'next';
 import { onlyOn } from '@/i18n/only';
 import { pageMetadata } from '@/lib/metadata';
 import { ACCENT_1 } from '@/lib';
-import { AIInfographic } from '@/components/service-infographic';
+import ServiceHeroImage from '@/components/service-hero-image';
 import ServiceCases from '@/components/service-cases';
 import { ServiceJsonLd, BreadcrumbJsonLd } from '@/components/json-ld';
 import { getService } from '@/data/services';
@@ -25,7 +25,7 @@ export const metadata: Metadata = pageMetadata({
   alternate: getService('ai', 'lv').path,
   title: 'AI Automation & AI Integration Services',
   description:
-    'AI built into real products: document recognition, LLM features inside business tools, assistants, RAG pipelines and workflow automation — with validation built in.',
+    'AI built into real products: document recognition, LLM features inside business tools, assistants, RAG pipelines and workflow automation – with validation built in.',
   path: '/services/ai',
   socialDescription:
     'Document recognition, LLM features, assistants and automation pipelines integrated into your products and processes.',
@@ -39,7 +39,7 @@ export const metadata: Metadata = pageMetadata({
 const techStack = [
   {
     name: 'Conversational AI & chatbots',
-    description: 'Chatbots of any complexity — from FAQ assistants to advanced agents integrated with your systems.',
+    description: 'Chatbots of any complexity – from FAQ assistants to advanced agents integrated with your systems.',
   },
   {
     name: 'LLM integrations',
@@ -59,7 +59,7 @@ const techStack = [
   },
   {
     name: 'Guardrails around the model',
-    description: 'Model output validated field by field, a person confirming before anything is posted, and rules — not the model — doing the arithmetic.',
+    description: 'Model output validated field by field, a person confirming before anything is posted, and rules – not the model – doing the arithmetic.',
   },
 ];
 
@@ -67,24 +67,24 @@ const techStack = [
 const shipped = [
   {
     title: 'Receipt and invoice recognition',
-    product: 'Vadi — accounting SaaS',
+    product: 'Vadi – accounting SaaS',
     slug: 'vadi',
     description:
-      'Mistral OCR reads a photo or PDF, a language model turns the text into JSON that is validated field by field, and the app pre-fills a draft expense — date, number, supplier, total, printed VAT — for the user to check before it is posted.',
+      'Mistral OCR reads a photo or PDF, a language model turns the text into JSON that is validated field by field, and the app pre-fills a draft expense – date, number, supplier, total, printed VAT – for the user to check before it is posted.',
   },
   {
     title: 'AI news editor for a Telegram channel',
     product: 'TEAHOUSE News Bot',
     slug: 'teahouse-news-bot',
     description:
-      'Collects the week’s fintech news, scores every article 0–100 with a reason against the client’s editorial criteria, writes the digest and makes a cover — the model cites stories by id, so it cannot invent a link, and the editor publishes with one tap.',
+      'Collects the week’s fintech news, scores every article 0–100 with a reason against the client’s editorial criteria, writes the digest and makes a cover – the model cites stories by id, so it cannot invent a link, and the editor publishes with one tap.',
   },
   {
     title: 'AI writing helper inside a CRM',
     product: 'Web Studio CRM',
     slug: 'agency-crm',
     description:
-      'Improves, formalises, shortens or translates notes, call logs and task descriptions on the user’s own API key — Gemini, Claude, GPT or Llama on Groq — with a custom tone prompt and the formatting kept intact.',
+      'Improves, formalises, shortens or translates notes, call logs and task descriptions on the user’s own API key – Gemini, Claude, GPT or Llama on Groq – with a custom tone prompt and the formatting kept intact.',
   },
 ];
 
@@ -170,9 +170,12 @@ export default async function AIPage() {
             </Link>
           </div>
 
-          {/* INFOGRAPHIC - hidden on mobile */}
-          <div className="hidden lg:flex justify-end">
-            <AIInfographic />
+          {/* HERO SCENE */}
+
+          <div className="mx-auto w-full max-w-2xl lg:-mr-6 xl:-mr-10">
+
+            <ServiceHeroImage service="ai" />
+
           </div>
         </div>
       </section>

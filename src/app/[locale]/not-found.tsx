@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { getI18n } from '@/i18n/server';
+import ThemeImage from '@/components/theme-image';
 
 /** The 404 gets its own tab title instead of inheriting the home page's. */
 export async function generateMetadata(): Promise<Metadata> {
@@ -11,9 +12,20 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function NotFound() {
   const { t } = await getI18n();
   return (
-    <section className="flex min-h-[70vh] flex-col items-center justify-center px-6 text-center">
+    <section className="flex min-h-[70vh] flex-col items-center justify-center px-6 pb-16 pt-24 sm:pt-28 text-center">
+      {/* empty browser window with its plug pulled; edges fade to transparent */}
+      <ThemeImage
+        src="/illustrations/404"
+        alt=""
+        width={1200}
+        height={800}
+        sizes="(min-width: 640px) 480px, 90vw"
+        className="h-auto w-full max-w-[480px] select-none"
+        draggable={false}
+      />
+
       <p
-        className="text-8xl font-bold tracking-tighter sm:text-9xl"
+        className="-mt-4 text-7xl font-bold tracking-tighter sm:text-8xl"
         style={{
           background: 'linear-gradient(90deg, var(--accent-1), var(--accent-2))',
           WebkitBackgroundClip: 'text',

@@ -16,7 +16,7 @@ import { getI18n } from '@/i18n/server';
 
 const HOME = {
   en: {
-    title: 'SitesPro — Web Development, Platforms & AI Automation Agency',
+    title: 'SitesPro – Web Development, Platforms & AI Automation Agency',
     description:
       'SitesPro builds product-grade websites, web platforms and AI automations. A Latvia-based digital agency working with clients across the EU and worldwide.',
   },
@@ -25,7 +25,7 @@ const HOME = {
     // 'SitesPro | Web izstrāde Latvijā', carried over from the old sitespro.lv)
     title: 'Mājas lapu izstrāde un web aplikācijas | SitesPro',
     description:
-      'Mājas lapu, interneta veikalu un web aplikāciju izstrāde Latvijā. CRM, AI automatizācija, uzturēšana un SEO/GEO - redzamība Google un AI sistēmās.',
+      'Mājas lapu, interneta veikalu un web aplikāciju izstrāde Latvijā. CRM, AI automatizācija, uzturēšana un SEO/GEO – redzamība Google un AI sistēmās.',
   },
 };
 

@@ -14,7 +14,7 @@ import { ChevronLeft, ChevronRight } from 'lucide-react';
    that animation stands, so there is no jump.
 ====================================================== */
 
-const LOOP_SECONDS = 48; // one full pass of the list when left alone
+const LOOP_SECONDS = 66; // one full pass of the list when left alone (18 clients; keep in step with .animate-marquee)
 const RESUME_MS = 1600; // quiet time after a gesture before drifting again
 const GLIDE_MS = 520; // one arrow step
 const DRAG_THRESHOLD = 6; // px of sideways travel before a press becomes a drag

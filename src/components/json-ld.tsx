@@ -112,7 +112,7 @@ export async function ServicesJsonLd() {
       data={{
         '@context': 'https://schema.org',
         '@type': 'ItemList',
-        name: `${t.nav.services} — ${t.site.name}`,
+        name: `${t.nav.services} – ${t.site.name}`,
         itemListElement: servicesFor(locale).map((service, i) => ({
           '@type': 'ListItem',
           position: i + 1,
@@ -241,7 +241,7 @@ export async function ProjectJsonLd({ project }: { project: Project }) {
         '@type': 'CreativeWork',
         '@id': `${url}#project`,
         name: project.title,
-        headline: `${project.title} — ${categories.join(', ')} ${dictionaryFor(locale).caseStudy.ogEyebrow.toLowerCase()}`,
+        headline: `${project.title} – ${categories.join(', ')} ${dictionaryFor(locale).caseStudy.ogEyebrow.toLowerCase()}`,
         description: project.description.trim(),
         url,
         image: `${base}${project.images?.[0] ?? project.image}`,

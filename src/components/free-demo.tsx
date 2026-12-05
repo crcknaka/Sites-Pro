@@ -10,8 +10,8 @@ import Reveal from './reveal';
 
 const POINTS = [
   'Izveidosim demo versiju pilnīgi bez maksas',
-  'Ja jums patīk - turpinām sadarbību un pielāgojam jūsu vēlmēm',
-  'Ja nē - nekādu maksājumu',
+  'Ja jums patīk – turpinām sadarbību un pielāgojam jūsu vēlmēm',
+  'Ja nē – nekādu maksājumu',
 ];
 
 export default function FreeDemo() {
@@ -34,7 +34,7 @@ export default function FreeDemo() {
               Izmēģiniet <span className="text-gradient">bez maksas</span>
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-[var(--text-muted)] leading-relaxed">
-              Informatīvajām mājas lapām piedāvājam bezmaksas demo versiju - sagatavosim
+              Informatīvajām mājas lapām piedāvājam bezmaksas demo versiju – sagatavosim
               praktiski gatavu vietni vai sākumpunktu, no kura turpināt izstrādi pēc jūsu
               vēlmēm.
             </p>

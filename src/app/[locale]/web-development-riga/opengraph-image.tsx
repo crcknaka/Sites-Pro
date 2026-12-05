@@ -1,6 +1,6 @@
 import { OG_CONTENT_TYPE, OG_SIZE, renderOg } from '@/lib/og';
 
-export const alt = 'Web development company in Riga — SitesPro';
+export const alt = 'Web development company in Riga – SitesPro';
 export const size = OG_SIZE;
 export const contentType = OG_CONTENT_TYPE;
 
@@ -13,6 +13,6 @@ export default function OpengraphImage() {
   return renderOg({
     eyebrow: 'Riga, Latvia',
     title: 'Web development company in Riga',
-    subtitle: 'Websites, online shops, web platforms and AI automations — in English, Latvian or Russian',
+    subtitle: 'Websites, online shops, web platforms and AI automations – in English, Latvian or Russian',
   });
 }

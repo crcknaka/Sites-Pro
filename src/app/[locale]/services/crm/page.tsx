@@ -26,7 +26,7 @@ const config: ServiceLandingConfig = {
   title: 'A CRM that follows',
   titleAccent: 'how your team actually works',
   intro:
-    'Off-the-shelf CRMs make you bend the process to the tool. We build CRMs around the way your team finds, sells, delivers and bills — the same way we built the CRM our own studio runs on every day.',
+    'Off-the-shelf CRMs make you bend the process to the tool. We build CRMs around the way your team finds, sells, delivers and bills – the same way we built the CRM our own studio runs on every day.',
   flagship: 'agency-crm',
 
   pointsTitle: 'What goes into it',
@@ -41,7 +41,7 @@ const config: ServiceLandingConfig = {
     },
     {
       title: 'Projects and a client portal',
-      text: 'Kanban, checklists, comments with mentions and files — plus a client-facing view of the same project, and a preview of exactly what the client sees.',
+      text: 'Kanban, checklists, comments with mentions and files – plus a client-facing view of the same project, and a preview of exactly what the client sees.',
     },
     {
       title: 'Documents as PDF',
@@ -53,13 +53,13 @@ const config: ServiceLandingConfig = {
     },
     {
       title: 'AI writing help',
-      text: 'Notes, call logs and task descriptions improved, shortened or translated on the user’s own API key — Gemini, Claude, GPT or Llama on Groq.',
+      text: 'Notes, call logs and task descriptions improved, shortened or translated on the user’s own API key – Gemini, Claude, GPT or Llama on Groq.',
     },
   ],
 
   proofTitle: 'CRMs we have built',
   proofIntro:
-    'Our studio’s whole operating loop — find, call, qualify, build, bill, support — lives in a CRM we designed and built ourselves, and the same approach runs a client’s shop end to end, from the till to the accountant’s report.',
+    'Our studio’s whole operating loop – find, call, qualify, build, bill, support – lives in a CRM we designed and built ourselves, and the same approach runs a client’s shop end to end, from the till to the accountant’s report.',
   proof: [
     {
       slug: 'agency-crm',
@@ -83,7 +83,7 @@ const config: ServiceLandingConfig = {
   approach: [
     {
       title: 'Process first, screens second',
-      text: 'We map how a lead becomes a paying client in your company — every stage, document and hand-over — before designing a single form.',
+      text: 'We map how a lead becomes a paying client in your company – every stage, document and hand-over – before designing a single form.',
     },
     {
       title: 'Integrate instead of re-typing',
@@ -98,7 +98,7 @@ const config: ServiceLandingConfig = {
   faqs: [
     {
       q: 'Why not just use HubSpot or Pipedrive?',
-      a: 'If your process fits them, use them — they are good products. A custom CRM pays off when the process is your advantage: a specific sales method, documents in a local legal format, billing tied to your accounting, a client portal. Teams often start by integrating an existing CRM and move to their own later.',
+      a: 'If your process fits them, use them – they are good products. A custom CRM pays off when the process is your advantage: a specific sales method, documents in a local legal format, billing tied to your accounting, a client portal. Teams often start by integrating an existing CRM and move to their own later.',
     },
     {
       q: 'Can the CRM issue invoices?',
@@ -106,7 +106,7 @@ const config: ServiceLandingConfig = {
     },
     {
       q: 'Can our clients see their project?',
-      a: 'Yes — a client portal shows the project, tasks and files you choose to share, and an owner-only preview shows exactly what the client will see.',
+      a: 'Yes – a client portal shows the project, tasks and files you choose to share, and an owner-only preview shows exactly what the client will see.',
     },
   ],
 

@@ -11,7 +11,7 @@ export const metadata: Metadata = pageMetadata({
   alternate: null,
   title: 'Web Development Company in Riga, Latvia',
   description:
-    'Riga web development studio: websites, online shops, web platforms and AI automations for Latvian and international companies — in English, Latvian or Russian.',
+    'Riga web development studio: websites, online shops, web platforms and AI automations for Latvian and international companies – in English, Latvian or Russian.',
   path: PATH,
   image: false, // opengraph-image.tsx in this folder
 });
@@ -22,7 +22,7 @@ const config: ServiceLandingConfig = {
   title: 'Web development company',
   titleAccent: 'in Riga',
   intro:
-    'SitesPro is SIA SitesPro, a web development studio based in Riga. We build websites, online shops, web platforms and AI automations for Latvian companies and for international teams working in the Baltics — in English, Latvian or Russian.',
+    'SitesPro is SIA SitesPro, a web development studio based in Riga. We build websites, online shops, web platforms and AI automations for Latvian companies and for international teams working in the Baltics – in English, Latvian or Russian.',
   flagship: 'vadi',
 
   pointsTitle: 'What building for Latvia takes',
@@ -31,7 +31,7 @@ const config: ServiceLandingConfig = {
   points: [
     {
       title: 'Latvian tax and accounting',
-      text: 'We built Vadi, an accounting SaaS that generates VID EDS declarations and files MUN through the EDS API — PVN, payroll taxes and CIT are domain knowledge for us, not research.',
+      text: 'We built Vadi, an accounting SaaS that generates VID EDS declarations and files MUN through the EDS API – PVN, payroll taxes and CIT are domain knowledge for us, not research.',
     },
     {
       title: 'Business register and VAT checks',
@@ -47,11 +47,11 @@ const config: ServiceLandingConfig = {
     },
     {
       title: 'Websites to platforms',
-      text: 'Company websites, WooCommerce and custom shops, internal tools and SaaS — one studio from the first page to the platform behind it.',
+      text: 'Company websites, WooCommerce and custom shops, internal tools and SaaS – one studio from the first page to the platform behind it.',
     },
     {
       title: 'Clients beyond Latvia too',
-      text: 'We also build for clients in France, the UAE, Canada and the US — so local work gets an international standard.',
+      text: 'We also build for clients in France, the UAE, Canada and the US – so local work gets an international standard.',
     },
   ],
 
@@ -86,15 +86,15 @@ const config: ServiceLandingConfig = {
   faqs: [
     {
       q: 'Do you work in English?',
-      a: 'Yes — English is our working language on this site, alongside Russian. Companies that prefer to work in Latvian can reach us through sitespro.lv.',
+      a: 'Yes – English is our working language on this site, alongside Russian. Companies that prefer to work in Latvian can reach us through sitespro.lv.',
     },
     {
       q: 'Do you only work with Latvian companies?',
-      a: 'No. Alongside Latvian clients we build for companies in France, the UAE, Canada and the US — being in Riga simply means we know the local market, taxes and languages first-hand.',
+      a: 'No. Alongside Latvian clients we build for companies in France, the UAE, Canada and the US – being in Riga simply means we know the local market, taxes and languages first-hand.',
     },
     {
       q: 'Can you take over an existing website or shop?',
-      a: 'Yes. We start with an audit of the code, hosting and SEO, fix what is urgent, and then agree on a plan — whether that is continued support, a redesign or a rebuild.',
+      a: 'Yes. We start with an audit of the code, hosting and SEO, fix what is urgent, and then agree on a plan – whether that is continued support, a redesign or a rebuild.',
     },
   ],
 
@@ -114,7 +114,7 @@ const config: ServiceLandingConfig = {
 
   contactTitle: 'Working in Riga or the Baltics?',
   contactText:
-    'Tell us what you are building. We reply within a day — in English, Latvian or Russian.',
+    'Tell us what you are building. We reply within a day – in English, Latvian or Russian.',
 };
 
 export default async function RigaPage() {

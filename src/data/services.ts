@@ -64,7 +64,7 @@ const SERVICES_EN: ServiceDefinition[] = [
     short: 'Web Platforms',
     serviceType: 'Application Development',
     description:
-      'Product-grade web applications and platforms built for complexity, scale and long-term use — from internal tools and dashboards to business-critical systems.',
+      'Product-grade web applications and platforms built for complexity, scale and long-term use – from internal tools and dashboards to business-critical systems.',
     offers: [
       'Custom web applications',
       'Dashboards and internal tools',
@@ -81,7 +81,7 @@ const SERVICES_EN: ServiceDefinition[] = [
     short: 'AI & Automations',
     serviceType: 'AI Automation',
     description:
-      'AI built into real products and workflows — document recognition, LLM features inside business tools, assistants and automation pipelines, with validation and a person in the loop where it matters.',
+      'AI built into real products and workflows – document recognition, LLM features inside business tools, assistants and automation pipelines, with validation and a person in the loop where it matters.',
     offers: [
       'AI document recognition and data extraction',
       'LLM features inside existing products (OpenAI, Anthropic, Gemini, Mistral)',
@@ -116,7 +116,7 @@ const SERVICES_EN: ServiceDefinition[] = [
     short: 'E-commerce & B2B shops',
     serviceType: 'E-commerce Development',
     description:
-      'Online stores and B2B partner shops: catalogues that stay fast with thousands of products, partner-only pricing, stock, VAT-correct invoices and a back office the client runs alone — on WooCommerce or a custom Next.js build.',
+      'Online stores and B2B partner shops: catalogues that stay fast with thousands of products, partner-only pricing, stock, VAT-correct invoices and a back office the client runs alone – on WooCommerce or a custom Next.js build.',
     offers: [
       'WooCommerce stores',
       'Custom Next.js shops with their own admin',
@@ -170,7 +170,7 @@ const SERVICES_EN: ServiceDefinition[] = [
     short: 'Multilingual & RTL sites',
     serviceType: 'Multilingual Web Development',
     description:
-      'Websites and shops in several languages — Arabic right-to-left included — with hreflang, per-language SEO, translated catalogues, emails and legal texts, and regional sites run from one codebase.',
+      'Websites and shops in several languages – Arabic right-to-left included – with hreflang, per-language SEO, translated catalogues, emails and legal texts, and regional sites run from one codebase.',
     offers: [
       'Multilingual websites with hreflang',
       'Arabic and other right-to-left layouts',
@@ -225,7 +225,7 @@ const SERVICES_LV: ServiceDefinition[] = [
     short: 'Web aplikācijas',
     serviceType: 'Application Development',
     description:
-      'Web aplikācijas un portāli jebkurai sarežģītībai - lietotāju pārvaldība, individuāla administrācijas sistēma, atskaites un API integrācijas.',
+      'Web aplikācijas un portāli jebkurai sarežģītībai – lietotāju pārvaldība, individuāla administrācijas sistēma, atskaites un API integrācijas.',
     offers: [
       'Biznesa aplikācijas un portāli',
       'Lietotāji, lomas un tiesības',
@@ -242,7 +242,7 @@ const SERVICES_LV: ServiceDefinition[] = [
     short: 'AI automatizācija',
     serviceType: 'AI Automation',
     description:
-      'Mākslīgā intelekta ieviešana biznesa procesos - čatboti, dokumentu apstrāde, satura ģenerēšana un datu analīze jūsu esošajās sistēmās.',
+      'Mākslīgā intelekta ieviešana biznesa procesos – čatboti, dokumentu apstrāde, satura ģenerēšana un datu analīze jūsu esošajās sistēmās.',
     offers: [
       'Klientu atbalsta čatboti',
       'Dokumentu un rēķinu apstrāde',
@@ -259,7 +259,7 @@ const SERVICES_LV: ServiceDefinition[] = [
     short: 'CRM sistēmas',
     serviceType: 'CRM Development',
     description:
-      'Individuālas CRM sistēmas - klientu bāze, darījumu vadība, uzdevumi un atskaites, pielāgotas tieši jūsu darba procesiem.',
+      'Individuālas CRM sistēmas – klientu bāze, darījumu vadība, uzdevumi un atskaites, pielāgotas tieši jūsu darba procesiem.',
     offers: [
       'Klientu bāze un vēsture',
       'Darījumu piltuve',

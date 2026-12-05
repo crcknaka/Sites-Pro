@@ -176,6 +176,12 @@ body {
   display: block;
 }
 
+/* raster pictures drawn per theme (ThemeImage component) */
+[data-theme="light"] .theme-only-dark,
+:root:not([data-theme="light"]) .theme-only-light {
+  display: none;
+}
+
 /* ======================================================
    VADI BADGE (footer) — copy of Vadi's footer badge in its
    "design C" version (Vadi repo, design/footer-badge, 2026-11-19:
@@ -348,7 +354,7 @@ body {
 }
 
 .animate-marquee {
-  animation: marquee 48s linear infinite;
+  animation: marquee 66s linear infinite;
 }
 
 .animate-marquee:hover {

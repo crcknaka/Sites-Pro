@@ -126,7 +126,7 @@ export async function sendContactMessage(formData: FormData): Promise<ContactRes
 
   /* ---------- Email ---------- */
 
-  const subject = `New project request from ${oneLine(name).slice(0, 80)}${service ? ` — ${service}` : ''}`;
+  const subject = `New project request from ${oneLine(name).slice(0, 80)}${service ? ` – ${service}` : ''}`;
 
   const text = [
     `Name: ${name}`,
@@ -136,7 +136,7 @@ export async function sendContactMessage(formData: FormData): Promise<ContactRes
     '',
     message,
     '',
-    `— Sent from ${domain}`,
+    `– Sent from ${domain}`,
   ].join('\n');
 
   const html = `

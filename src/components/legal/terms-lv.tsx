@@ -10,7 +10,7 @@ export default function TermsLv() {
       <div className="mt-8 space-y-8 text-[var(--text-muted)] leading-relaxed">
         <Section title="1. Vispārīgie noteikumi">
           <p>
-            Šie noteikumi regulē SIA SitesPro vietnes sitespro.lv (turpmāk - «Vietne») lietošanu.
+            Šie noteikumi regulē SIA SitesPro vietnes sitespro.lv (turpmāk – «Vietne») lietošanu.
             Izmantojot Vietni, jūs piekrītat šiem noteikumiem.
           </p>
         </Section>

@@ -6,6 +6,7 @@ import ContactForm from '@/components/contact/contact-form';
 import ServiceCases from '@/components/service-cases';
 import Reveal from '@/components/reveal';
 import { ILLUSTRATIONS } from '@/components/illustrations';
+import ServiceHeroImage, { hasHeroScene } from '@/components/service-hero-image';
 import type { IllustrationKey } from '@/components/illustrations/types';
 import { BreadcrumbJsonLd, FaqJsonLd, ServiceJsonLd } from '@/components/json-ld';
 import { projectsFor, type Project } from '@/data/projects';
@@ -33,7 +34,7 @@ export interface ServiceLandingConfig {
   titleAccent?: string;
   /** One paragraph, or several — the first one is the answer-first lead. */
   intro: string | string[];
-  /** Case shown in the hero. */
+  /** Case shown in the hero when the service has no hero scene (see service-hero-image.tsx); always the second hero button. */
   flagship?: string;
   /** Drawn explainer shown in the hero instead of a case. */
   illustration?: IllustrationKey;
@@ -149,6 +150,11 @@ export default async function ServiceLanding({ config }: { config: ServiceLandin
             <div className="mx-auto w-full max-w-xl">
               <HeroIllustration />
             </div>
+          ) : hasHeroScene(config.service) ? (
+            // the case stays one click away: the second hero button and the cases below
+            <div className="mx-auto w-full max-w-2xl lg:-mr-6 xl:-mr-10">
+              <ServiceHeroImage service={config.service} />
+            </div>
           ) : (
             flagship && (
               <Link
@@ -158,7 +164,7 @@ export default async function ServiceLanding({ config }: { config: ServiceLandin
               >
                 <Image
                   src={flagship.image}
-                  alt={`${flagship.title} — ${flagship.seoTitle ?? l.caseStudy(flagship.title)}`}
+                  alt={`${flagship.title} – ${flagship.seoTitle ?? l.caseStudy(flagship.title)}`}
                   width={1200}
                   height={900}
                   preload

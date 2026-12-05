@@ -26,14 +26,14 @@ const config: ServiceLandingConfig = {
   title: 'Websites that speak',
   titleAccent: 'every language your clients do',
   intro:
-    'Six languages for a French school, Latvian, Russian and English for Baltic businesses, Arabic right-to-left for a distributor in Dubai. Multilingual is more than translated strings: it is hreflang, per-language SEO, translated catalogues and emails, legal texts per market — and layouts that hold up in both directions.',
+    'Six languages for a French school, Latvian, Russian and English for Baltic businesses, Arabic right-to-left for a distributor in Dubai. Multilingual is more than translated strings: it is hreflang, per-language SEO, translated catalogues and emails, legal texts per market – and layouts that hold up in both directions.',
   flagship: 'overline-gcc',
 
   pointsTitle: 'What multilingual takes',
   points: [
     {
       title: 'Arabic and right-to-left layouts',
-      text: 'Logical CSS properties instead of mirrored hacks, mirrored arrows and menus, Arabic typefaces — and phone numbers, prices and Latin names that keep their own direction inside Arabic text.',
+      text: 'Logical CSS properties instead of mirrored hacks, mirrored arrows and menus, Arabic typefaces – and phone numbers, prices and Latin names that keep their own direction inside Arabic text.',
     },
     {
       title: 'Regional sites from one codebase',
@@ -45,7 +45,7 @@ const config: ServiceLandingConfig = {
     },
     {
       title: 'Translated end to end',
-      text: 'Catalogue texts, transactional emails, invoices and legal pages in each language — not just the menu.',
+      text: 'Catalogue texts, transactional emails, invoices and legal pages in each language – not just the menu.',
     },
     {
       title: 'Every language edited in one place',
@@ -97,14 +97,14 @@ const config: ServiceLandingConfig = {
     },
     {
       title: 'Each market gets its own rules',
-      text: 'Currency, tax, legal texts and contact details belong to the market, not to the language — Russian in Dubai is not Russian in Riga.',
+      text: 'Currency, tax, legal texts and contact details belong to the market, not to the language – Russian in Dubai is not Russian in Riga.',
     },
   ],
 
   faqs: [
     {
       q: 'Do you translate the content?',
-      a: 'We can prepare translations as part of the project or work with yours; either way a native speaker should review them before launch. Around the text we handle everything: structure, hreflang, SEO per language and the parts that get forgotten — emails, invoices, error messages and legal pages.',
+      a: 'We can prepare translations as part of the project or work with yours; either way a native speaker should review them before launch. Around the text we handle everything: structure, hreflang, SEO per language and the parts that get forgotten – emails, invoices, error messages and legal pages.',
     },
     {
       q: 'Can you add an Arabic version to an existing site?',

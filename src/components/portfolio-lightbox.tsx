@@ -290,7 +290,7 @@ export function PortfolioLightbox({
         <div
           role="dialog"
           aria-modal="true"
-          aria-label={`${projectTitle} — image ${currentIndex + 1} of ${images.length}`}
+          aria-label={`${projectTitle} – image ${currentIndex + 1} of ${images.length}`}
           className="
             fixed inset-0 z-50
             flex items-center justify-center

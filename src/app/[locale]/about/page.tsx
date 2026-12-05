@@ -23,17 +23,17 @@ const PRINCIPLE_ICONS = [Layers, Gauge, ShieldCheck, Wrench];
 
 const COPY = {
   en: {
-    title: 'About — How We Build Digital Products',
+    title: 'About – How We Build Digital Products',
     description:
-      'How SitesPro works: a Riga-based studio that builds websites, web platforms and AI automations the way a product team would — and runs its own products on the same stack.',
-    socialTitle: 'About SitesPro — How We Build Digital Products',
+      'How SitesPro works: a Riga-based studio that builds websites, web platforms and AI automations the way a product team would – and runs its own products on the same stack.',
+    socialTitle: 'About SitesPro – How We Build Digital Products',
     eyebrow: 'About SitesPro',
     h1: 'A small studio that builds',
     h1Accent: 'like a product team',
     intro:
-      'SitesPro is SIA SitesPro, a web development studio in Riga. We design and build websites, web platforms and AI automations for companies in Latvia, the EU and beyond — and we run our own products on the same stack, which keeps us honest about what actually works.',
+      'SitesPro is SIA SitesPro, a web development studio in Riga. We design and build websites, web platforms and AI automations for companies in Latvia, the EU and beyond – and we run our own products on the same stack, which keeps us honest about what actually works.',
     facts: (cases: number, own: number) => [
-      { value: 'Riga', label: 'Latvia — working across the EU and worldwide' },
+      { value: 'Riga', label: 'Latvia – working across the EU and worldwide' },
       { value: String(cases), label: 'case studies in the portfolio' },
       { value: String(own), label: 'products of our own' },
       { value: 'EN · LV · RU', label: 'working languages' },
@@ -41,7 +41,7 @@ const COPY = {
     processEyebrow: 'How we work',
     processTitle: 'Three stages, no surprises',
     processText:
-      'The same process for a five-page site and a multi-year platform — what changes is the depth of each stage, not the order.',
+      'The same process for a five-page site and a multi-year platform – what changes is the depth of each stage, not the order.',
     stage: 'Stage',
     steps: [
       {
@@ -51,7 +51,7 @@ const COPY = {
       },
       {
         title: 'Design & build',
-        text: 'Design and engineering run together, not in sequence. You see a working version early and often — a staging link you can click, not a slide deck. Content, SEO structure and performance budgets are part of the build from the first week.',
+        text: 'Design and engineering run together, not in sequence. You see a working version early and often – a staging link you can click, not a slide deck. Content, SEO structure and performance budgets are part of the build from the first week.',
         delivers: 'Staging site · weekly check-ins · content and SEO in place',
       },
       {
@@ -65,7 +65,7 @@ const COPY = {
     principles: [
       {
         title: 'Product-first UX',
-        text: 'Every decision is driven by clarity, structure and predictable user behaviour — not by what is fashionable this quarter.',
+        text: 'Every decision is driven by clarity, structure and predictable user behaviour – not by what is fashionable this quarter.',
       },
       {
         title: 'Performance by default',
@@ -86,22 +86,22 @@ const COPY = {
     whatWeBuild: 'What we build',
     services: ['web', 'web-platforms', 'ai', 'consulting'] as ServiceKey[],
     closing:
-      'SitesPro is built for founders, companies and teams who value quality, clarity and long-term growth. We don’t chase trends — we design systems that last, and we stay around to run them.',
+      'SitesPro is built for founders, companies and teams who value quality, clarity and long-term growth. We don’t chase trends – we design systems that last, and we stay around to run them.',
     start: 'Start a project',
     work: 'See the work',
   },
   lv: {
-    title: 'Par mums - kā mēs veidojam digitālus produktus',
+    title: 'Par mums – kā mēs veidojam digitālus produktus',
     description:
       'SitesPro ir web izstrādes studija Rīgā: mājas lapas, web platformas un AI automatizācija. Uz tām pašām tehnoloģijām darbojas arī mūsu pašu produkti.',
-    socialTitle: 'Par SitesPro - kā mēs veidojam digitālus produktus',
+    socialTitle: 'Par SitesPro – kā mēs veidojam digitālus produktus',
     eyebrow: 'Par SitesPro',
     h1: 'Neliela studija, kas strādā',
     h1Accent: 'kā produktu komanda',
     intro:
-      'SitesPro ir SIA SitesPro - web izstrādes studija Rīgā. Mēs projektējam un izstrādājam mājas lapas, web platformas un AI automatizāciju uzņēmumiem Latvijā, ES un citur pasaulē, un uz tām pašām tehnoloģijām darbinām arī savus produktus. Tas palīdz godīgi zināt, kas tiešām strādā.',
+      'SitesPro ir SIA SitesPro – web izstrādes studija Rīgā. Mēs projektējam un izstrādājam mājas lapas, web platformas un AI automatizāciju uzņēmumiem Latvijā, ES un citur pasaulē, un uz tām pašām tehnoloģijām darbinām arī savus produktus. Tas palīdz godīgi zināt, kas tiešām strādā.',
     facts: (cases: number, own: number) => [
-      { value: 'Rīga', label: 'Latvija - strādājam visā ES un pasaulē' },
+      { value: 'Rīga', label: 'Latvija – strādājam visā ES un pasaulē' },
       { value: String(cases), label: 'projekti mūsu portfolio' },
       { value: String(own), label: 'mūsu pašu produkti' },
       { value: 'LV · EN · RU', label: 'darba valodas' },
@@ -109,7 +109,7 @@ const COPY = {
     processEyebrow: 'Kā mēs strādājam',
     processTitle: 'Trīs posmi bez pārsteigumiem',
     processText:
-      'Tas pats process piecu lapu vietnei un vairāku gadu platformai - mainās katra posma dziļums, nevis secība.',
+      'Tas pats process piecu lapu vietnei un vairāku gadu platformai – mainās katra posma dziļums, nevis secība.',
     stage: 'Posms',
     steps: [
       {
@@ -119,12 +119,12 @@ const COPY = {
       },
       {
         title: 'Dizains un izstrāde',
-        text: 'Dizains un izstrāde notiek paralēli, nevis pēc kārtas. Strādājošu versiju redzat agri un bieži - saiti uz testa vietni, nevis prezentāciju. Saturs, SEO struktūra un ātruma prasības ir daļa no darba jau pirmajā nedēļā.',
+        text: 'Dizains un izstrāde notiek paralēli, nevis pēc kārtas. Strādājošu versiju redzat agri un bieži – saiti uz testa vietni, nevis prezentāciju. Saturs, SEO struktūra un ātruma prasības ir daļa no darba jau pirmajā nedēļā.',
         delivers: 'Testa vietne · iknedēļas sarunas · saturs un SEO savās vietās',
       },
       {
         title: 'Testēšana, palaišana un atbalsts',
-        text: 'Pirms palaišanas - pārbaude dažādās ierīcēs, Core Web Vitals, pieejamība un drošība; DNS, hostingu un uzraudzību nodrošinām mēs. Pēc palaišanas tā pati komanda turpina atbalstu, jaunas funkcijas un nākamo versiju.',
+        text: 'Pirms palaišanas – pārbaude dažādās ierīcēs, Core Web Vitals, pieejamība un drošība; DNS, hostingu un uzraudzību nodrošinām mēs. Pēc palaišanas tā pati komanda turpina atbalstu, jaunas funkcijas un nākamo versiju.',
         delivers: 'Palaišanas saraksts · nodošana · atbalsta plāns',
       },
     ],
@@ -133,7 +133,7 @@ const COPY = {
     principles: [
       {
         title: 'Saprotams lietotājam',
-        text: 'Katru lēmumu nosaka skaidrība, struktūra un paredzama lietotāja uzvedība - nevis tas, kas šobrīd ir modē.',
+        text: 'Katru lēmumu nosaka skaidrība, struktūra un paredzama lietotāja uzvedība – nevis tas, kas šobrīd ir modē.',
       },
       {
         title: 'Ātrums pēc noklusējuma',
@@ -154,7 +154,7 @@ const COPY = {
     whatWeBuild: 'Ko mēs darām',
     services: ['web', 'ecommerce', 'web-platforms', 'ai', 'maintenance', 'seo-geo'] as ServiceKey[],
     closing:
-      'SitesPro ir domāts uzņēmējiem, uzņēmumiem un komandām, kam svarīga kvalitāte, skaidrība un ilgtermiņa izaugsme. Mēs nedzenamies pēc modes - veidojam sistēmas, kas kalpo ilgi, un paliekam blakus, lai tās uzturētu.',
+      'SitesPro ir domāts uzņēmējiem, uzņēmumiem un komandām, kam svarīga kvalitāte, skaidrība un ilgtermiņa izaugsme. Mēs nedzenamies pēc modes – veidojam sistēmas, kas kalpo ilgi, un paliekam blakus, lai tās uzturētu.',
     start: 'Sākt projektu',
     work: 'Skatīt darbus',
   },

@@ -5,10 +5,10 @@ const lv: Dictionary = {
   site: {
     name: 'SitesPro',
     description:
-      'Mājas lapas, web aplikācijas un AI automatizācija uzņēmumiem - izstrāde, uzturēšana un SEO/GEO optimizācija.',
+      'Mājas lapas, web aplikācijas un AI automatizācija uzņēmumiem – izstrāde, uzturēšana un SEO/GEO optimizācija.',
     defaultTitle: 'Mājas lapu izstrāde un web aplikācijas | SitesPro',
-    ogAlt: 'SitesPro - web izstrāde Latvijā',
-    location: 'Rīga, Latvija - strādājam visā ES un pasaulē',
+    ogAlt: 'SitesPro – web izstrāde Latvijā',
+    location: 'Rīga, Latvija – strādājam visā ES un pasaulē',
   },
 
   nav: {
@@ -20,7 +20,7 @@ const lv: Dictionary = {
     contact: 'Kontakti',
     cta: 'Sākt projektu',
     skip: 'Pāriet uz saturu',
-    homeLabel: 'SitesPro - sākums',
+    homeLabel: 'SitesPro – sākums',
     main: 'Galvenā navigācija',
     mobile: 'Mobilā navigācija',
     menu: 'Izvēlne',
@@ -30,7 +30,7 @@ const lv: Dictionary = {
 
   languageSwitch: {
     label: 'Valoda',
-    other: 'In English - this page on sitespro.org',
+    other: 'In English – this page on sitespro.org',
   },
 
   theme: {
@@ -39,7 +39,7 @@ const lv: Dictionary = {
   },
 
   footer: {
-    tagline: 'Mājas lapas, web platformas un AI automatizācija - izstrādātas izaugsmei.',
+    tagline: 'Mājas lapas, web platformas un AI automatizācija – izstrādātas izaugsmei.',
     motto: 'Digital Done Right.',
     services: 'Pakalpojumi',
     company: 'Uzņēmums',
@@ -48,7 +48,7 @@ const lv: Dictionary = {
     rights: 'Visas tiesības aizsargātas.',
     privacy: 'Privātuma politika',
     legal: 'Lietošanas noteikumi',
-    switchLabel: 'In English - sitespro.org',
+    switchLabel: 'In English – sitespro.org',
     extraLinks: [],
     vadi: {
       lead: 'Grāmatvedību kārtojam ar',
@@ -62,7 +62,7 @@ const lv: Dictionary = {
     title: 'Mājas lapas un web aplikācijas,',
     titleAccent: 'kas strādā jūsu biznesam',
     intro:
-      'Izstrādājam ātras mājas lapas, interneta veikalus, web platformas un AI risinājumus - no pirmās sarunas līdz palaišanai un ilgi pēc tās. Bezmaksas demo versija pirms jebkādas samaksas.',
+      'Izstrādājam ātras mājas lapas, interneta veikalus, web platformas un AI risinājumus – no pirmās sarunas līdz palaišanai un ilgi pēc tās. Bezmaksas demo versija pirms jebkādas samaksas.',
     primary: 'Sākt projektu',
     secondary: 'Skatīt darbus',
     note: 'Rīgā, visā Latvijā un ES',
@@ -79,37 +79,33 @@ const lv: Dictionary = {
     title: 'Mūsu',
     highlight: 'pakalpojumi',
     subtitle:
-      'Izstrādājam digitālus produktus - no ātrām mājas lapām līdz sarežģītām web platformām un automatizācijai.',
+      'Izstrādājam digitālus produktus – no ātrām mājas lapām līdz sarežģītām web platformām un automatizācijai.',
     learnMore: 'Uzzināt vairāk',
     also: 'Arī',
     cards: [
       {
         service: 'web',
-        scene: 'web',
         title: 'Mājas lapas',
         description:
           'Ātras vizītkaršu un korporatīvās mājas lapas ar individuālu dizainu un SEO no pirmās dienas.',
       },
       {
         service: 'ecommerce',
-        scene: 'web-platforms',
         title: 'Interneta veikali',
         description:
           'E-veikali ar ērtu administrēšanas paneli, maksājumiem, piegādi un grāmatvedības integrācijām.',
       },
       {
         service: 'web-platforms',
-        scene: 'consulting',
         title: 'Web aplikācijas',
         description:
           'Portāli, CRM un biznesa aplikācijas, kas veidotas tieši jūsu darba procesiem.',
       },
       {
         service: 'ai',
-        scene: 'ai',
         title: 'AI automatizācija',
         description:
-          'Čatboti, dokumentu apstrāde un procesu automatizācija - mazāk manuāla darba jūsu komandai.',
+          'Čatboti, dokumentu apstrāde un procesu automatizācija – mazāk manuāla darba jūsu komandai.',
       },
     ],
   },
@@ -117,7 +113,7 @@ const lv: Dictionary = {
   integrations: {
     eyebrow: 'Integrācijas',
     title: 'Savienojam visu, ar ko strādā jūsu bizness',
-    text: 'Maksājumi, bankas, CRM, loģistika, AI - ja sistēmai ir API, visticamāk, esam to jau integrējuši. Šeit - tās, ko klienti prasa visbiežāk.',
+    text: 'Maksājumi, bankas, CRM, loģistika, AI – ja sistēmai ir API, visticamāk, esam to jau integrējuši. Šeit – tās, ko klienti prasa visbiežāk.',
     tabsLabel: 'Integrāciju kategorijas',
     categories: [
       'Maksājumi',
@@ -134,7 +130,7 @@ const lv: Dictionary = {
     eyebrow: 'Projekta apraksts · mūsu produkts',
     title: 'Grāmatvedība, kas pati pasaka, kas jādara',
     text: 'Vadi ir mūsu pašu SaaS pašnodarbinātajiem un maziem uzņēmumiem Latvijā: nodokļu kalendārs ar jau aprēķinātām summām, algas ar pilnu aprēķinu no bruto līdz neto, bankas izrakstu sasaiste un deklarācijas tieši tādā formātā, kādu sagaida VID.',
-    imageAlt: 'Vadi panelis - septembra pārskats ar ieņēmumiem, izdevumiem, rezultātu, naudu kontos un debitoriem',
+    imageAlt: 'Vadi panelis – septembra pārskats ar ieņēmumiem, izdevumiem, rezultātu, naudu kontos un debitoriem',
     caseLabel: 'Vadi projekta apraksts',
     facts: [
       { label: 'Astoņi bezmaksas nodokļu kalkulatori', sub: 'ar šī gada likmēm' },
@@ -173,10 +169,10 @@ const lv: Dictionary = {
   },
 
   portfolioHub: {
-    title: 'Portfolio - mājas lapu, platformu un AI projekti',
+    title: 'Portfolio – mājas lapu, platformu un AI projekti',
     description:
-      'SitesPro projektu piemēri: mājas lapas, interneta veikali, web platformas, aplikācijas un fintech produkti - katram projektam uzdevums, risinājums un rezultāts.',
-    socialTitle: 'Portfolio - mūsu darbi | SitesPro',
+      'SitesPro projektu piemēri: mājas lapas, interneta veikali, web platformas, aplikācijas un fintech produkti – katram projektam uzdevums, risinājums un rezultāts.',
+    socialTitle: 'Portfolio – mūsu darbi | SitesPro',
     socialDescription:
       'Mājas lapas, e-komercija, aplikācijas un fintech projekti ar uzdevumu, risinājumu un rezultātu.',
     collectionName: 'SitesPro portfolio',
@@ -186,7 +182,7 @@ const lv: Dictionary = {
     h1: 'Visi mūsu',
     h1Accent: 'darbi',
     intro: (n: number) =>
-      `${n} projekti, kuros apvienojas stratēģija, dizains un izstrāde - mājas lapas, interneta veikali, web platformas, aplikācijas un fintech produkti. Katrā aprakstā: uzdevums, risinājums un rezultāts.`,
+      `${n} projekti, kuros apvienojas stratēģija, dizains un izstrāde – mājas lapas, interneta veikali, web platformas, aplikācijas un fintech produkti. Katrā aprakstā: uzdevums, risinājums un rezultāts.`,
     categoriesLabel: 'Kategorijas',
     categoryIntro: {
       Websites: 'Uzņēmumu mājas lapas un produktu prezentācijas.',
@@ -213,7 +209,7 @@ const lv: Dictionary = {
     next: 'Nākamais',
     ctaTitle: 'Vēlaties līdzīgu projektu?',
     ctaText:
-      'Pastāstiet par savu ideju - parādīsim, kā to īstenot ar tādu pašu kvalitāti un uzmanību detaļām.',
+      'Pastāstiet par savu ideju – parādīsim, kā to īstenot ar tādu pašu kvalitāti un uzmanību detaļām.',
     ctaButton: 'Sākt projektu',
     relatedEyebrow: () => 'Līdzīgi projekti',
     relatedTitle: 'Saistītie projekti',
@@ -268,7 +264,7 @@ const lv: Dictionary = {
           'Sagatavojam projektu darbam, droši to palaižam un atbalstām arī pēc palaišanas.',
       },
     ],
-    more: 'Kā mēs strādājam - sīkāk',
+    more: 'Kā mēs strādājam – sīkāk',
   },
 
   faqSection: {
@@ -276,7 +272,7 @@ const lv: Dictionary = {
     title: 'Biežāk uzdotie',
     highlight: 'jautājumi',
     subtitle:
-      'Ja neatradāt atbildi uz savu jautājumu, rakstiet mums - atbildēsim vienas darba dienas laikā.',
+      'Ja neatradāt atbildi uz savu jautājumu, rakstiet mums – atbildēsim vienas darba dienas laikā.',
   },
 
   contact: {
@@ -291,7 +287,7 @@ const lv: Dictionary = {
       },
       {
         title: '30 minūšu saruna',
-        text: 'Pārrunājam mērķus, ierobežojumus un to, kas jau ir izdarīts - bez prezentācijām un spiediena.',
+        text: 'Pārrunājam mērķus, ierobežojumus un to, kas jau ir izdarīts – bez prezentācijām un spiediena.',
       },
       {
         title: 'Rakstisks piedāvājums',
@@ -314,7 +310,7 @@ const lv: Dictionary = {
     service: 'Kas jums nepieciešams?',
     budget: 'Budžets',
     message: 'Par projektu',
-    messagePlaceholder: 'Pastāstiet par projektu - mērķi, termiņi, kas jau ir izlemts',
+    messagePlaceholder: 'Pastāstiet par projektu – mērķi, termiņi, kas jau ir izlemts',
     services: [
       'Mājas lapa',
       'Web platforma / aplikācija',
@@ -325,12 +321,12 @@ const lv: Dictionary = {
     budgets: ['Līdz 3000 €', '3000 – 10 000 €', '10 000 – 30 000 €', '30 000+ €', 'Vēl nav izlemts'],
     errors: {
       captcha: 'Neizdevās pārliecināties, ka formu sūta cilvēks. Lūdzu, mēģiniet vēlreiz.',
-      invalid: 'Lūdzu, pārbaudiet vārdu, e-pastu un ziņu - kaut kas trūkst vai ir pārāk garš.',
+      invalid: 'Lūdzu, pārbaudiet vārdu, e-pastu un ziņu – kaut kas trūkst vai ir pārāk garš.',
       rate: 'Pārāk daudz ziņu no šī savienojuma. Lūdzu, pagaidiet dažas minūtes.',
       send: 'Ziņu šobrīd neizdevās nosūtīt. Lūdzu, mēģiniet vēlreiz pēc minūtes.',
     },
     writeDirect: 'Varat arī rakstīt mums tieši uz',
-    checking: 'Pārbaudām, vai forma nav surogātpasts - mirkli…',
+    checking: 'Pārbaudām, vai forma nav surogātpasts – mirkli…',
     verifying: 'Pārbauda…',
     sending: 'Sūta…',
     send: 'Nosūtīt',

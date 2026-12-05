@@ -13,7 +13,7 @@ export interface LvServicePage {
 
 export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
   "majas-lapas-izstrade": {
-    metaTitle: "Mājas lapas izstrāde Latvijā - cena un termiņi",
+    metaTitle: "Mājas lapas izstrāde Latvijā – cena un termiņi",
     metaDescription: "Mājas lapas izstrāde Latvijā no 2-5 dienām. Individuāls dizains, administrācijas panelis, 100% SEO un GEO optimizācija. Bezmaksas demo versija pirms samaksas.",
     config: {
       service: "web",
@@ -25,8 +25,8 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
       title: "Mājas lapas izstrāde",
       titleAccent: "Latvijā",
       intro: [
-        "Mājas lapas izstrāde SitesPro sākas ar bezmaksas konsultāciju un bezmaksas demo versiju - jūs redzat gatavu vietni vēl pirms jebkādas samaksas. Vienkārša vizītkaršu mājaslapa parasti ir gatava 2-5 dienu laikā, apjomīgāku korporatīvo vietņu termiņš tiek noteikts individuāli.",
-        "Katra mūsu izstrādātā mājaslapa ir pilnībā responsīva, ātra un no pirmās dienas optimizēta gan Google meklētājam (SEO), gan AI sistēmām - ChatGPT, Google Gemini un Perplexity (GEO). Cena tiek noteikta individuāli, atkarībā no lapu skaita, dizaina apjoma un funkcionalitātes.",
+        "Mājas lapas izstrāde SitesPro sākas ar bezmaksas konsultāciju un bezmaksas demo versiju – jūs redzat gatavu vietni vēl pirms jebkādas samaksas. Vienkārša vizītkaršu mājaslapa parasti ir gatava 2-5 dienu laikā, apjomīgāku korporatīvo vietņu termiņš tiek noteikts individuāli.",
+        "Katra mūsu izstrādātā mājaslapa ir pilnībā responsīva, ātra un no pirmās dienas optimizēta gan Google meklētājam (SEO), gan AI sistēmām – ChatGPT, Google Gemini un Perplexity (GEO). Cena tiek noteikta individuāli, atkarībā no lapu skaita, dizaina apjoma un funkcionalitātes.",
       ],
       flagship: "institut-de-francais-villefranche",
       secondaryCta: { label: 'Bezmaksas demo', href: '/#demo' },
@@ -34,7 +34,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
       points: [
         {
           title: "Individuāls dizains",
-          text: "Nekādu gatavu veidņu - katras mājaslapas dizains tiek veidots no nulles atbilstoši jūsu zīmolam un mērķauditorijai.",
+          text: "Nekādu gatavu veidņu – katras mājaslapas dizains tiek veidots no nulles atbilstoši jūsu zīmolam un mērķauditorijai.",
         },
         {
           title: "Pielāgots administrācijas panelis",
@@ -42,11 +42,11 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
         },
         {
           title: "Ātrums un Core Web Vitals",
-          text: "Vietnes tiek būvētas uz Next.js ar servera pusē renderētu saturu - tas nozīmē zibenīgu ielādi un augstus Google veiktspējas rādītājus.",
+          text: "Vietnes tiek būvētas uz Next.js ar servera pusē renderētu saturu – tas nozīmē zibenīgu ielādi un augstus Google veiktspējas rādītājus.",
         },
         {
           title: "SEO un GEO no pirmās dienas",
-          text: "Semantiskais HTML, strukturētie dati (Schema.org), meta tagi, sitemap, robots.txt un llms.txt - viss sagatavots gan meklētājprogrammām, gan AI asistentiem.",
+          text: "Semantiskais HTML, strukturētie dati (Schema.org), meta tagi, sitemap, robots.txt un llms.txt – viss sagatavots gan meklētājprogrammām, gan AI asistentiem.",
         },
         {
           title: "Daudzvalodu atbalsts",
@@ -77,7 +77,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
       faqs: [
         {
           q: "Cik maksā mājas lapas izstrāde?",
-          a: "Cena tiek noteikta individuāli katram projektam, jo tā ir atkarīga no lapu skaita, dizaina sarežģītības, valodu skaita un nepieciešamajām integrācijām. Sazinieties ar mums - konsultācija un cenas piedāvājums ir bez maksas.",
+          a: "Cena tiek noteikta individuāli katram projektam, jo tā ir atkarīga no lapu skaita, dizaina sarežģītības, valodu skaita un nepieciešamajām integrācijām. Sazinieties ar mums – konsultācija un cenas piedāvājums ir bez maksas.",
         },
         {
           q: "Cik ilgi aizņem mājas lapas izstrāde?",
@@ -85,7 +85,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
         },
         {
           q: "Vai demo versija tiešām ir bez maksas?",
-          a: "Jā. Informatīvajām mājaslapām mēs sagatavojam demo versiju pilnīgi bez maksas. Ja jums tā patīk - turpinām sadarbību un pielāgojam vēlmēm. Ja nē - nekādu maksājumu un nekādu saistību.",
+          a: "Jā. Informatīvajām mājaslapām mēs sagatavojam demo versiju pilnīgi bez maksas. Ja jums tā patīk – turpinām sadarbību un pielāgojam vēlmēm. Ja nē – nekādu maksājumu un nekādu saistību.",
         },
         {
           q: "Vai es varēšu pats mainīt saturu mājaslapā?",
@@ -93,7 +93,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
         },
         {
           q: "Vai mājaslapa piederēs man?",
-          a: "Pilnīgi noteikti. Pēc projekta pabeigšanas jūs saņemat visas piekļuves - kodu, domēnu, hostingu un administrācijas paneli. Jūs esat pilnīgs īpašnieks.",
+          a: "Pilnīgi noteikti. Pēc projekta pabeigšanas jūs saņemat visas piekļuves – kodu, domēnu, hostingu un administrācijas paneli. Jūs esat pilnīgs īpašnieks.",
         },
       ],
       cases: { services: ["web"] },
@@ -102,7 +102,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
     },
   },
   "interneta-veikala-izstrade": {
-    metaTitle: "Interneta veikala izstrāde - e-komercija Latvijā",
+    metaTitle: "Interneta veikala izstrāde – e-komercija Latvijā",
     metaDescription: "Interneta veikala izstrāde ar pielāgotu administrācijas paneli, drošiem maksājumiem, loģistikas un grāmatvedības integrācijām. E-komercijas risinājumi Latvijā no SitesPro.",
     config: {
       service: "ecommerce",
@@ -126,7 +126,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
         },
         {
           title: "Droši maksājumi",
-          text: "Bankas maksājumu integrācija, karšu maksājumi un norēķini pēcapmaksā - atbilstoši tam, kā strādā jūsu bizness.",
+          text: "Bankas maksājumu integrācija, karšu maksājumi un norēķini pēcapmaksā – atbilstoši tam, kā strādā jūsu bizness.",
         },
         {
           title: "Loģistikas integrācijas",
@@ -134,7 +134,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
         },
         {
           title: "Grāmatvedības savienojums",
-          text: "Automātiska rēķinu izveide un datu nodošana grāmatvedības sistēmai - bez manuālas pārrakstīšanas.",
+          text: "Automātiska rēķinu izveide un datu nodošana grāmatvedības sistēmai – bez manuālas pārrakstīšanas.",
         },
         {
           title: "Optimizēts pirkuma ceļš",
@@ -190,8 +190,8 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
     },
   },
   "web-aplikaciju-izstrade": {
-    metaTitle: "Web aplikāciju izstrāde - individuāli risinājumi",
-    metaDescription: "Web aplikāciju un portālu izstrāde jebkurai sarežģītībai - lietotāju pārvaldība, individuāla administrācijas sistēma, API integrācijas. Next.js un TypeScript risinājumi.",
+    metaTitle: "Web aplikāciju izstrāde – individuāli risinājumi",
+    metaDescription: "Web aplikāciju un portālu izstrāde jebkurai sarežģītībai – lietotāju pārvaldība, individuāla administrācijas sistēma, API integrācijas. Next.js un TypeScript risinājumi.",
     config: {
       service: "web-platforms",
       breadcrumb: [
@@ -203,7 +203,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
       titleAccent: "izstrāde",
       intro: [
         "Web aplikāciju izstrāde ir risinājums tad, kad mājaslapas iespējas beidzas: nepieciešami lietotāju konti, lomas un tiesības, sarežģīta datu apstrāde vai iekšējie darba procesi pārlūkprogrammā. Mēs veidojam aplikācijas no vienkāršiem iekšējiem rīkiem līdz uzņēmuma līmeņa portāliem.",
-        "Katrs projekts sākas ar procesu izpēti - mēs vispirms saprotam, kā jūs strādājat, un tikai pēc tam projektējam datu struktūru un saskarni. Rezultāts ir sistēma, kas atbilst jūsu procesiem, nevis liek tos pārtaisīt.",
+        "Katrs projekts sākas ar procesu izpēti – mēs vispirms saprotam, kā jūs strādājat, un tikai pēc tam projektējam datu struktūru un saskarni. Rezultāts ir sistēma, kas atbilst jūsu procesiem, nevis liek tos pārtaisīt.",
       ],
       flagship: "vadi",
       pointsTitle: "Ko ietver web aplikāciju izstrāde",
@@ -214,7 +214,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
         },
         {
           title: "Individuāla datu struktūra",
-          text: "Datubāze tiek projektēta tieši jūsu procesiem - bez liekiem laukiem un bez ierobežojumiem, ko uzspiež gatavas platformas.",
+          text: "Datubāze tiek projektēta tieši jūsu procesiem – bez liekiem laukiem un bez ierobežojumiem, ko uzspiež gatavas platformas.",
         },
         {
           title: "Atskaites un datu vizualizācija",
@@ -222,7 +222,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
         },
         {
           title: "API un ārējās sistēmas",
-          text: "Savienojums ar jūsu esošajām sistēmām - grāmatvedību, noliktavu, maksājumiem vai jebkuru citu servisu ar API.",
+          text: "Savienojums ar jūsu esošajām sistēmām – grāmatvedību, noliktavu, maksājumiem vai jebkuru citu servisu ar API.",
         },
         {
           title: "Mērogojamība",
@@ -257,7 +257,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
         },
         {
           q: "Cik ilgi aizņem web aplikācijas izstrāde?",
-          a: "Termiņš ir tieši atkarīgs no funkcionalitātes apjoma. Nelielus iekšējos rīkus var izstrādāt dažu nedēļu laikā, apjomīgākus portālus - ilgākā periodā, ko sadalām posmos ar redzamu starprezultātu katrā.",
+          a: "Termiņš ir tieši atkarīgs no funkcionalitātes apjoma. Nelielus iekšējos rīkus var izstrādāt dažu nedēļu laikā, apjomīgākus portālus – ilgākā periodā, ko sadalām posmos ar redzamu starprezultātu katrā.",
         },
         {
           q: "Vai varēšu sekot līdzi izstrādes gaitai?",
@@ -265,7 +265,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
         },
         {
           q: "Vai varat pārņemt jau iesāktu projektu?",
-          a: "Jā. Mēs veicam esošā koda auditu, novērtējam tā stāvokli un piedāvājam risinājumu - turpināt izstrādi uz esošā pamata vai pārbūvēt konkrētas daļas.",
+          a: "Jā. Mēs veicam esošā koda auditu, novērtējam tā stāvokli un piedāvājam risinājumu – turpināt izstrādi uz esošā pamata vai pārbūvēt konkrētas daļas.",
         },
         {
           q: "Kas notiek pēc projekta nodošanas?",
@@ -279,7 +279,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
   },
   "crm-sistemas-izstrade": {
     metaTitle: "CRM sistēmas izstrāde pēc pasūtījuma",
-    metaDescription: "Individuālas CRM sistēmas izstrāde - klientu bāze, darījumu vadība, uzdevumi un atskaites, pielāgotas tieši jūsu darba procesiem. CRM izstrāde Latvijā.",
+    metaDescription: "Individuālas CRM sistēmas izstrāde – klientu bāze, darījumu vadība, uzdevumi un atskaites, pielāgotas tieši jūsu darba procesiem. CRM izstrāde Latvijā.",
     config: {
       service: "crm",
       breadcrumb: [
@@ -298,7 +298,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
       points: [
         {
           title: "Klientu bāze un vēsture",
-          text: "Visa informācija par klientu vienuviet - kontakti, sarakste, dokumenti, pasūtījumi un piezīmes.",
+          text: "Visa informācija par klientu vienuviet – kontakti, sarakste, dokumenti, pasūtījumi un piezīmes.",
         },
         {
           title: "Darījumu piltuve",
@@ -349,7 +349,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
         },
         {
           q: "Cik lietotāju var strādāt sistēmā?",
-          a: "Lietotāju skaits nav ierobežots un neietekmē ikmēneša izmaksas - jūs maksājat par izstrādi un uzturēšanu, nevis par katru darbinieku atsevišķi.",
+          a: "Lietotāju skaits nav ierobežots un neietekmē ikmēneša izmaksas – jūs maksājat par izstrādi un uzturēšanu, nevis par katru darbinieku atsevišķi.",
         },
         {
           q: "Vai CRM var savienot ar mājaslapu?",
@@ -366,8 +366,8 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
     },
   },
   "ai-automatizacija": {
-    metaTitle: "AI automatizācija - čatboti un integrācijas",
-    metaDescription: "AI automatizācija biznesa procesos - čatboti, dokumentu apstrāde, satura ģenerēšana un datu analīze. Mākslīgā intelekta integrācija jūsu sistēmās.",
+    metaTitle: "AI automatizācija – čatboti un integrācijas",
+    metaDescription: "AI automatizācija biznesa procesos – čatboti, dokumentu apstrāde, satura ģenerēšana un datu analīze. Mākslīgā intelekta integrācija jūsu sistēmās.",
     config: {
       service: "ai",
       breadcrumb: [
@@ -378,8 +378,8 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
       title: "AI automatizācija",
       titleAccent: "uzņēmumiem",
       intro: [
-        "AI automatizācija ir mākslīgā intelekta ieviešana konkrētos jūsu uzņēmuma procesos - tur, kur šobrīd tiek tērēts laiks atkārtotam manuālam darbam. Tas var būt klientu jautājumu apstrāde, dokumentu un rēķinu nolasīšana, satura sagatavošana vai datu analīze.",
-        "Mēs sākam ar procesu auditu un izvēlamies tikai tos uzdevumus, kur AI dod izmērāmu ietaupījumu. Risinājums tiek integrēts jūsu esošajās sistēmās - mājaslapā, CRM vai iekšējā aplikācijā - un paliek jūsu kontrolē.",
+        "AI automatizācija ir mākslīgā intelekta ieviešana konkrētos jūsu uzņēmuma procesos – tur, kur šobrīd tiek tērēts laiks atkārtotam manuālam darbam. Tas var būt klientu jautājumu apstrāde, dokumentu un rēķinu nolasīšana, satura sagatavošana vai datu analīze.",
+        "Mēs sākam ar procesu auditu un izvēlamies tikai tos uzdevumus, kur AI dod izmērāmu ietaupījumu. Risinājums tiek integrēts jūsu esošajās sistēmās – mājaslapā, CRM vai iekšējā aplikācijā – un paliek jūsu kontrolē.",
       ],
       flagship: "teahouse-news-bot",
       pointsTitle: "Ko ietver AI automatizācija",
@@ -398,7 +398,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
         },
         {
           title: "Datu analīze",
-          text: "Pārdošanas un klientu datu analīze dabiskā valodā - jautājiet sistēmai un saņemiet atbildi ar konkrētiem skaitļiem.",
+          text: "Pārdošanas un klientu datu analīze dabiskā valodā – jautājiet sistēmai un saņemiet atbildi ar konkrētiem skaitļiem.",
         },
         {
           title: "Procesu automatizācija",
@@ -406,7 +406,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
         },
         {
           title: "Integrācija esošajās sistēmās",
-          text: "AI tiek pieslēgts tur, kur jūs jau strādājat - CRM, e-pastā, mājaslapā vai iekšējā portālā.",
+          text: "AI tiek pieslēgts tur, kur jūs jau strādājat – CRM, e-pastā, mājaslapā vai iekšējā portālā.",
         },
       ],
       forWhom: [
@@ -429,7 +429,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
       faqs: [
         {
           q: "Ar ko sākt AI ieviešanu uzņēmumā?",
-          a: "Ar procesu auditu. Mēs izvērtējam, kuri uzdevumi ir atkārtoti, apjomīgi un balstīti tekstā vai datos - tieši tur AI dod ātrāko atdevi. Sākam ar vienu procesu, izmērām rezultātu un tikai tad paplašinām.",
+          a: "Ar procesu auditu. Mēs izvērtējam, kuri uzdevumi ir atkārtoti, apjomīgi un balstīti tekstā vai datos – tieši tur AI dod ātrāko atdevi. Sākam ar vienu procesu, izmērām rezultātu un tikai tad paplašinām.",
         },
         {
           q: "Vai mani dati būs drošībā?",
@@ -437,7 +437,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
         },
         {
           q: "Vai AI aizstās manus darbiniekus?",
-          a: "Praksē AI pārņem atkārtoto darbu, nevis cilvēkus. Čatbots atbild uz tipiskajiem jautājumiem un nodod sarežģītos cilvēkam, dokumentu apstrāde novērš pārrakstīšanu - komanda velta laiku uzdevumiem, kuros vajadzīgs cilvēka spriedums.",
+          a: "Praksē AI pārņem atkārtoto darbu, nevis cilvēkus. Čatbots atbild uz tipiskajiem jautājumiem un nodod sarežģītos cilvēkam, dokumentu apstrāde novērš pārrakstīšanu – komanda velta laiku uzdevumiem, kuros vajadzīgs cilvēka spriedums.",
         },
         {
           q: "Cik maksā AI risinājuma ieviešana?",
@@ -445,7 +445,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
         },
         {
           q: "Vai AI risinājums saistīts ar GEO optimizāciju?",
-          a: "Tie ir divi dažādi pakalpojumi ar kopīgu pamatu. AI automatizācija ievieš mākslīgo intelektu jūsu procesos, savukārt GEO optimizācija panāk, ka AI sistēmas - ChatGPT, Gemini, Perplexity - iesaka jūsu uzņēmumu saviem lietotājiem.",
+          a: "Tie ir divi dažādi pakalpojumi ar kopīgu pamatu. AI automatizācija ievieš mākslīgo intelektu jūsu procesos, savukārt GEO optimizācija panāk, ka AI sistēmas – ChatGPT, Gemini, Perplexity – iesaka jūsu uzņēmumu saviem lietotājiem.",
         },
       ],
       cases: { services: ["ai", "web-platforms"] },
@@ -466,7 +466,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
       title: "Mājas lapas uzturēšana",
       titleAccent: "un administrēšana",
       intro: [
-        "Mājas lapas uzturēšana ir regulārs darbs, kas nodrošina, ka jūsu vietne vienmēr strādā, ir droša un aktuāla. Mēs uzstādām drošības atjauninājumus, veidojam rezerves kopijas, visu diennakti uzraugām vietnes pieejamību un pēc jūsu pieprasījuma mainām saturu - tekstus, attēlus, cenas un jaunumus.",
+        "Mājas lapas uzturēšana ir regulārs darbs, kas nodrošina, ka jūsu vietne vienmēr strādā, ir droša un aktuāla. Mēs uzstādām drošības atjauninājumus, veidojam rezerves kopijas, visu diennakti uzraugām vietnes pieejamību un pēc jūsu pieprasījuma mainām saturu – tekstus, attēlus, cenas un jaunumus.",
         "Mājaslapa nav vienreizējs pirkums: tāpat kā automašīnai, tai vajadzīga regulāra apkope. Bez tās vietne pakāpeniski noveco, kļūst lēnāka un ievainojamāka, un problēmas parasti atklājas brīdī, kad klients nevar atvērt lapu vai nosūtīt pieteikumu. Uzturēšanu piedāvājam arī mājaslapām, kuras izstrādājis cits uzņēmums.",
       ],
       illustration: "maintenance-report",
@@ -476,11 +476,11 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
         points: [
           {
             title: "Drošība",
-            text: "Lielākā daļa uzlaušanu notiek caur novecojušiem spraudņiem un sistēmas versijām, kuru ievainojamības jau ir publiski zināmas. Automatizēti boti tās meklē nepārtraukti - arī mazu uzņēmumu vietnēs.",
+            text: "Lielākā daļa uzlaušanu notiek caur novecojušiem spraudņiem un sistēmas versijām, kuru ievainojamības jau ir publiski zināmas. Automatizēti boti tās meklē nepārtraukti – arī mazu uzņēmumu vietnēs.",
           },
           {
             title: "Nepārtraukta darbība",
-            text: "Kamēr vietne nestrādā, jūs zaudējat pieteikumus un pasūtījumus - un bieži par to uzzināt tikai no klienta. Uzraudzība pamana problēmu dažu minūšu laikā.",
+            text: "Kamēr vietne nestrādā, jūs zaudējat pieteikumus un pasūtījumus – un bieži par to uzzināt tikai no klienta. Uzraudzība pamana problēmu dažu minūšu laikā.",
           },
           {
             title: "Rezerves kopijas",
@@ -488,7 +488,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
           },
           {
             title: "Aktuāls saturs",
-            text: "Vecas cenas, pagājušā gada akcijas un nestrādājoši kontakti mazina uzticību. Jums nav jāapgūst administrēšanas panelis - atsūtiet izmaiņas e-pastā, un mēs tās ievietosim.",
+            text: "Vecas cenas, pagājušā gada akcijas un nestrādājoši kontakti mazina uzticību. Jums nav jāapgūst administrēšanas panelis – atsūtiet izmaiņas e-pastā, un mēs tās ievietosim.",
           },
           {
             title: "Ātrums un pozīcijas Google",
@@ -496,7 +496,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
           },
           {
             title: "Viena kontaktpersona",
-            text: "Jums nav jāzina, kurš atbild par hostingu, domēnu vai SSL sertifikātu. Jebkuras problēmas gadījumā rakstiet mums - mēs to atrisināsim.",
+            text: "Jums nav jāzina, kurš atbild par hostingu, domēnu vai SSL sertifikātu. Jebkuras problēmas gadījumā rakstiet mums – mēs to atrisināsim.",
           },
         ],
       },
@@ -512,11 +512,11 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
         },
         {
           title: "Uzraudzība 24/7",
-          text: "Vietnes pieejamību pārbaudām ik pēc dažām minūtēm. Ja lapa neatveras, paziņojumu saņemam mēs - nevis jūsu klients.",
+          text: "Vietnes pieejamību pārbaudām ik pēc dažām minūtēm. Ja lapa neatveras, paziņojumu saņemam mēs – nevis jūsu klients.",
         },
         {
           title: "Satura administrēšana",
-          text: "Teksti, attēli, cenas, jaunumi, preces un jaunas lapas - atsūtiet izmaiņas, un mēs tās ievietojam.",
+          text: "Teksti, attēli, cenas, jaunumi, preces un jaunas lapas – atsūtiet izmaiņas, un mēs tās ievietojam.",
         },
         {
           title: "Ātruma optimizācija",
@@ -528,7 +528,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
         },
         {
           title: "Kļūdu labošana",
-          text: "Forma nesūta vēstules, poga nereaģē, lapa izskatās salauzta mobilajā - mēs atrodam cēloni un izlabojam.",
+          text: "Forma nesūta vēstules, poga nereaģē, lapa izskatās salauzta mobilajā – mēs atrodam cēloni un izlabojam.",
         },
         {
           title: "Mēneša atskaite",
@@ -547,9 +547,9 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
             label: "Bez uzturēšanas",
             tone: "negative",
             items: [
-              "Spraudņi un sistēma nav atjaunoti gadiem - atvērtas durvis uzlaušanai",
+              "Spraudņi un sistēma nav atjaunoti gadiem – atvērtas durvis uzlaušanai",
               "Par to, ka vietne nestrādā, uzzināt no klienta",
-              "Rezerves kopijas nav - pēc kļūmes vietne jāveido no jauna",
+              "Rezerves kopijas nav – pēc kļūmes vietne jāveido no jauna",
               "SSL sertifikāts beidzas, un pārlūks rāda brīdinājumu «Nedroša vietne»",
               "Saturs noveco, jo nav laika vai nav skaidrs, kā to mainīt",
               "Vietne kļūst lēnāka un zaudē pozīcijas Google",
@@ -561,9 +561,9 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
             items: [
               "Atjauninājumi tiek uzstādīti regulāri un pārbaudīti",
               "Problēmu pamanām dažu minūšu laikā un novēršam",
-              "Ikdienas rezerves kopijas - atjaunošana minūšu laikā",
+              "Ikdienas rezerves kopijas – atjaunošana minūšu laikā",
               "SSL, domēns un hostings vienmēr spēkā",
-              "Izmaiņas saturā - pēc jūsu e-pasta",
+              "Izmaiņas saturā – pēc jūsu e-pasta",
               "Ātrums un tehniskais stāvoklis pastāvīgi uzraudzīts",
             ],
           },
@@ -581,7 +581,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
         },
         {
           title: "Ikdienas uzraudzība",
-          text: "Sekojam vietnes darbībai, drošībai un ātrumam - jums par to vairs nav jādomā.",
+          text: "Sekojam vietnes darbībai, drošībai un ātrumam – jums par to vairs nav jādomā.",
         },
         {
           title: "Izmaiņas pēc pieprasījuma",
@@ -618,7 +618,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
         },
         {
           q: "Ar ko uzturēšana atšķiras no administrēšanas?",
-          a: "Uzturēšana ir tehniskā puse - drošība, atjauninājumi, rezerves kopijas un ātrums. Administrēšana ir darbs ar saturu - tekstu, attēlu, cenu, preču un jaunumu publicēšana. Mūsu pakalpojumā ir iekļautas abas daļas.",
+          a: "Uzturēšana ir tehniskā puse – drošība, atjauninājumi, rezerves kopijas un ātrums. Administrēšana ir darbs ar saturu – tekstu, attēlu, cenu, preču un jaunumu publicēšana. Mūsu pakalpojumā ir iekļautas abas daļas.",
         },
         {
           q: "Vai uzturat arī mājaslapas, ko izstrādājis cits uzņēmums?",
@@ -626,7 +626,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
         },
         {
           q: "Cik maksā mājas lapas uzturēšana?",
-          a: "Uzturēšanu apmaksā ar fiksētu mēneša maksu, kas atkarīga no vietnes apjoma, platformas un nepieciešamo satura izmaiņu daudzuma. Precīzu cenu nosaucam pēc bezmaksas audita - bez slēptām papildu izmaksām.",
+          a: "Uzturēšanu apmaksā ar fiksētu mēneša maksu, kas atkarīga no vietnes apjoma, platformas un nepieciešamo satura izmaiņu daudzuma. Precīzu cenu nosaucam pēc bezmaksas audita – bez slēptām papildu izmaksām.",
         },
         {
           q: "Cik ātri reaģējat, ja vietne nestrādā?",
@@ -639,11 +639,11 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
       ],
       cases: { services: ['maintenance'], title: 'Vietnes, kuras uzturam un attīstām' },
       contactTitle: "Pastāstiet par savu mājas lapu",
-      contactText: "Sāksim ar bezmaksas tehnisko auditu - parādīsim, kādā stāvoklī ir vietne un ko vajadzētu sakārtot. Atbildam vienas darba dienas laikā.",
+      contactText: "Sāksim ar bezmaksas tehnisko auditu – parādīsim, kādā stāvoklī ir vietne un ko vajadzētu sakārtot. Atbildam vienas darba dienas laikā.",
     },
   },
   "seo-geo-optimizacija": {
-    metaTitle: "SEO un GEO optimizācija - redzamība Google un AI",
+    metaTitle: "SEO un GEO optimizācija – redzamība Google un AI",
     metaDescription: "SEO un GEO optimizācija mājaslapām Latvijā: augstākas pozīcijas Google un ieteikumi ChatGPT, Gemini un Perplexity atbildēs. Audits, labojumi, saturs un atskaites.",
     config: {
       service: "seo-geo",
@@ -655,8 +655,8 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
       title: "SEO un GEO",
       titleAccent: "optimizācija",
       intro: [
-        "SEO optimizācija palīdz jūsu mājaslapai parādīties Google pirmajā lapā, kad potenciālie klienti meklē jūsu pakalpojumus. GEO (Generative Engine Optimization) ir jaunāks virziens: tas panāk, ka AI asistenti - ChatGPT, Google Gemini un Perplexity - savās atbildēs min un iesaka tieši jūsu uzņēmumu.",
-        "Abi darbojas kopā: mēs sakārtojam vietnes tehnisko pusi, izveidojam saturu, kas atbild uz klientu jautājumiem, un nostiprinām uzņēmuma klātbūtni ārpus mājaslapas. Rezultāts - vairāk pieteikumu no klientiem, kas jūs atrod paši, bez maksas reklāmas. SEO ir ilgtermiņa ieguldījums: pirmās pārmaiņas parasti redzamas pēc 2-3 mēnešiem.",
+        "SEO optimizācija palīdz jūsu mājaslapai parādīties Google pirmajā lapā, kad potenciālie klienti meklē jūsu pakalpojumus. GEO (Generative Engine Optimization) ir jaunāks virziens: tas panāk, ka AI asistenti – ChatGPT, Google Gemini un Perplexity – savās atbildēs min un iesaka tieši jūsu uzņēmumu.",
+        "Abi darbojas kopā: mēs sakārtojam vietnes tehnisko pusi, izveidojam saturu, kas atbild uz klientu jautājumiem, un nostiprinām uzņēmuma klātbūtni ārpus mājaslapas. Rezultāts – vairāk pieteikumu no klientiem, kas jūs atrod paši, bez maksas reklāmas. SEO ir ilgtermiņa ieguldījums: pirmās pārmaiņas parasti redzamas pēc 2-3 mēnešiem.",
       ],
       illustration: "search-vs-ai",
       secondaryCta: { label: "Bezmaksas SEO/GEO audits", href: "/#kontakti" },
@@ -674,7 +674,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
           },
           {
             title: "Šie klienti jau ir gatavi pirkt",
-            text: "Cilvēks, kurš meklē «grāmatvedis Rīgā», jau ir nolēmis, ka pakalpojums vajadzīgs - viņš izvēlas, pie kā vērsties. Tie ir siltākie pieteikumi, kādus var iegūt.",
+            text: "Cilvēks, kurš meklē «grāmatvedis Rīgā», jau ir nolēmis, ka pakalpojums vajadzīgs – viņš izvēlas, pie kā vērsties. Tie ir siltākie pieteikumi, kādus var iegūt.",
           },
           {
             title: "Rezultāts, kas paliek",
@@ -698,11 +698,11 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
         },
         {
           title: "Strukturētie dati (Schema.org)",
-          text: "Mašīnlasāma informācija par uzņēmumu, pakalpojumiem, cenām un atsauksmēm - to izmanto gan Google, gan AI sistēmas.",
+          text: "Mašīnlasāma informācija par uzņēmumu, pakalpojumiem, cenām un atsauksmēm – to izmanto gan Google, gan AI sistēmas.",
         },
         {
           title: "Saturs, kas atbild uz jautājumiem",
-          text: "Pakalpojumu lapas, BUJ un raksti, kas skaidri atbild uz klientu jautājumiem - tieši šādu saturu AI citē visbiežāk.",
+          text: "Pakalpojumu lapas, BUJ un raksti, kas skaidri atbild uz klientu jautājumiem – tieši šādu saturu AI citē visbiežāk.",
         },
         {
           title: "Google uzņēmuma profils",
@@ -722,7 +722,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
         },
       ],
       comparison: {
-        title: "SEO un GEO - kas ir kas",
+        title: "SEO un GEO – kas ir kas",
         eyebrow: "Vienkāršiem vārdiem",
         columns: [
           {
@@ -731,7 +731,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
             items: [
               "Klients raksta: «auto serviss Rīgā»",
               "Redz 10 saites un reklāmas, izvēlas pats",
-              "Mērķis - būt Google pirmajā lapā, pēc iespējas augstāk",
+              "Mērķis – būt Google pirmajā lapā, pēc iespējas augstāk",
               "Svarīgi: ātrums, tehniskā kvalitāte, atslēgvārdi, saites uz jūsu vietni",
               "Rezultātu mēra pozīcijās, klikšķos un pieteikumos",
             ],
@@ -742,7 +742,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
             items: [
               "Klients jautā: «Kur Rīgā var uzticami salabot auto?»",
               "Saņem vienu atbildi ar 2-3 ieteikumiem",
-              "Mērķis - būt starp uzņēmumiem, ko AI iesaka un citē",
+              "Mērķis – būt starp uzņēmumiem, ko AI iesaka un citē",
               "Svarīgi: skaidri fakti, strukturēti dati, atsauksmes un pieminējumi citās vietnēs",
               "Rezultātu mēra pieminējumos AI atbildēs un pieteikumos no tām",
             ],
@@ -777,7 +777,7 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
         },
       ],
       forWhom: [
-        "Uzņēmumiem, kuru konkurenti ir Google augšā, bet viņi paši - nē",
+        "Uzņēmumiem, kuru konkurenti ir Google augšā, bet viņi paši – nē",
         "Vietējiem pakalpojumu sniedzējiem, kam klienti nāk no meklējumiem «tuvumā»",
         "E-veikaliem, kas vēlas vairāk pasūtījumu, nepalielinot reklāmas budžetu",
         "Uzņēmumiem, kas vēlas tikt ieteikti ChatGPT, Gemini un Perplexity atbildēs",
@@ -797,19 +797,19 @@ export const LV_SERVICE_PAGES: Record<string, LvServicePage> = {
       faqs: [
         {
           q: "Kas ir SEO optimizācija?",
-          a: "SEO (Search Engine Optimization) ir mājaslapas pilnveidošana, lai tā parādītos pēc iespējas augstāk Google meklēšanas rezultātos. Tā ietver tehnisko optimizāciju, saturu, kas atbilst klientu meklējumiem, un uzticamības signālus - atsauksmes un saites no citām vietnēm.",
+          a: "SEO (Search Engine Optimization) ir mājaslapas pilnveidošana, lai tā parādītos pēc iespējas augstāk Google meklēšanas rezultātos. Tā ietver tehnisko optimizāciju, saturu, kas atbilst klientu meklējumiem, un uzticamības signālus – atsauksmes un saites no citām vietnēm.",
         },
         {
           q: "Kas ir GEO un ar ko tas atšķiras no SEO?",
-          a: "GEO (Generative Engine Optimization) ir optimizācija AI asistentiem - ChatGPT, Google Gemini, Perplexity un Google AI pārskatiem. SEO mērķis ir augsta pozīcija meklēšanas rezultātos, GEO mērķis - lai AI savā atbildē pieminētu un ieteiktu jūsu uzņēmumu. Daudzi pamati ir kopīgi, tāpēc abus vislabāk darīt kopā.",
+          a: "GEO (Generative Engine Optimization) ir optimizācija AI asistentiem – ChatGPT, Google Gemini, Perplexity un Google AI pārskatiem. SEO mērķis ir augsta pozīcija meklēšanas rezultātos, GEO mērķis – lai AI savā atbildē pieminētu un ieteiktu jūsu uzņēmumu. Daudzi pamati ir kopīgi, tāpēc abus vislabāk darīt kopā.",
         },
         {
           q: "Cik ātri būs redzami rezultāti?",
-          a: "Tehniskie labojumi iedarbojas dažu nedēļu laikā, pozīciju pieaugums parasti kļūst redzams pēc 2-3 mēnešiem, bet stabils rezultāts - pēc 4-6 mēnešiem. Tas atkarīgs no konkurences jūsu nozarē un vietnes sākotnējā stāvokļa.",
+          a: "Tehniskie labojumi iedarbojas dažu nedēļu laikā, pozīciju pieaugums parasti kļūst redzams pēc 2-3 mēnešiem, bet stabils rezultāts – pēc 4-6 mēnešiem. Tas atkarīgs no konkurences jūsu nozarē un vietnes sākotnējā stāvokļa.",
         },
         {
           q: "Vai varat garantēt pirmo vietu Google?",
-          a: "Neviens godīgs speciālists to nevar garantēt - Google algoritmu kontrolē tikai Google. Mēs garantējam darbu pēc labākajām praksēm un caurspīdīgas atskaites, kurās redzams, kā mainās pozīcijas, apmeklējums un pieteikumi.",
+          a: "Neviens godīgs speciālists to nevar garantēt – Google algoritmu kontrolē tikai Google. Mēs garantējam darbu pēc labākajām praksēm un caurspīdīgas atskaites, kurās redzams, kā mainās pozīcijas, apmeklējums un pieteikumi.",
         },
         {
           q: "Vai var optimizēt mājaslapu, ko izstrādājis cits uzņēmums?",

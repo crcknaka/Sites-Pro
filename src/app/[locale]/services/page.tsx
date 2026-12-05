@@ -15,7 +15,7 @@ const COPY = {
     description:
       'What SitesPro builds: websites, web platforms, e-commerce and B2B shops, payment systems and fintech, custom CRMs, multilingual and RTL sites, AI automations and consulting.',
     eyebrow: 'Services',
-    h1: 'What we build —',
+    h1: 'What we build –',
     h1Accent: 'and the work behind each claim',
     intro:
       'Four core services and four specialisations. Every page links to the case studies it is based on, so you can check the work before you write to us.',
@@ -36,14 +36,14 @@ const COPY = {
     h1: 'Ko mēs darām -',
     h1Accent: 'un darbi, kas to pierāda',
     intro:
-      'Izstrādājam jaunas vietnes un sistēmas, uzturam jau esošās un palīdzam tās atrast Google un AI asistentos. Katra pakalpojuma lapā - projekti, uz kuriem tā balstās.',
+      'Izstrādājam jaunas vietnes un sistēmas, uzturam jau esošās un palīdzam tās atrast Google un AI asistentos. Katra pakalpojuma lapā – projekti, uz kuriem tā balstās.',
     core: 'Izstrāde',
     specialised: 'Atbalsts un izaugsme',
     learnMore: 'Uzzināt vairāk',
     cases: (n: number) => `${n} ${n % 10 === 1 && n % 100 !== 11 ? 'projekts' : 'projekti'}`,
     bandTitle: 'Rīgā, latviski un ar vietējo pieredzi',
     bandText:
-      'Latvijas nodokļi, valodas un uzņēmumu reģistri mums ir ikdiena. Konsultācija un cenas piedāvājums - bez maksas.',
+      'Latvijas nodokļi, valodas un uzņēmumu reģistri mums ir ikdiena. Konsultācija un cenas piedāvājums – bez maksas.',
     bandLink: null,
     start: 'Sākt projektu',
   },

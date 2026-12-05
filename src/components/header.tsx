@@ -224,7 +224,7 @@ export default function Header({
           <nav
             ref={navRef}
             aria-label={t.main}
-            className="relative hidden items-center gap-8 text-sm md:flex"
+            className="relative hidden items-center gap-6 whitespace-nowrap text-sm lg:flex xl:gap-8"
           >
             {navItems.map((item) => {
               const isActive = active === item.target;
@@ -263,20 +263,20 @@ export default function Header({
           </nav>
 
           {/* RIGHT */}
-          <div className="hidden md:flex items-center gap-4">
+          <div className="hidden lg:flex items-center gap-3 xl:gap-4">
             <LanguageSwitch locale={locale} counterparts={counterparts} />
             <ThemeToggle locale={locale} />
 
             <Link
               href={isHome ? '#contact' : '/#contact'}
-              className="btn-primary !px-4 !py-2 !text-sm"
+              className="btn-primary whitespace-nowrap !px-4 !py-2 !text-sm"
             >
               {t.cta}
             </Link>
           </div>
 
-          {/* MOBILE — the language switch stays in the bar, outside the menu */}
-          <div className="flex items-center gap-1 md:hidden">
+          {/* MOBILE AND TABLET (below lg the six links don't fit next to the actions, LV labels wrapped) — the language switch stays in the bar */}
+          <div className="flex items-center gap-1 lg:hidden">
             <LanguageSwitch locale={locale} counterparts={counterparts} />
             <button
               ref={menuButtonRef}

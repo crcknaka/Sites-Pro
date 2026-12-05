@@ -22,7 +22,7 @@ function buildLv(): string {
 
 > Web izstrādes uzņēmums Rīgā. Veidojam mājas lapas, interneta veikalus, web
 > aplikācijas, CRM sistēmas un AI automatizāciju, uzturam esošas vietnes un
-> nodrošinām SEO un GEO optimizāciju - redzamību gan Google meklētājā, gan AI
+> nodrošinām SEO un GEO optimizāciju – redzamību gan Google meklētājā, gan AI
 > sistēmās (ChatGPT, Gemini, Perplexity).
 
 - Vietne: ${SITES.lv.url}
@@ -40,7 +40,7 @@ ${servicesFor('lv').map((s) => `- [${s.name}](${url(s.path)}): ${s.description}`
 ## Bezmaksas demo
 
 Informatīvajām mājas lapām SitesPro sagatavo demo versiju pilnīgi bez maksas.
-Ja klientam tā patīk - sadarbība turpinās; ja nē - nekādu maksājumu.
+Ja klientam tā patīk – sadarbība turpinās; ja nē – nekādu maksājumu.
 
 ## Detalizētās pakalpojumu lapas
 
@@ -57,7 +57,7 @@ ${pages
 
 ## Projekti (portfolio)
 
-${projects.map((p) => `- [${p.title}](${SITES.lv.url}/portfolio/${p.slug}) - ${p.description.replace(/\s+/g, ' ').trim()}`).join('\n')}
+${projects.map((p) => `- [${p.title}](${SITES.lv.url}/portfolio/${p.slug}) – ${p.description.replace(/\s+/g, ' ').trim()}`).join('\n')}
 
 ## Biežāk uzdotie jautājumi
 

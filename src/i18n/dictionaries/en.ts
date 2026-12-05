@@ -6,9 +6,9 @@ const en = {
   site: {
     name: 'SitesPro',
     description: 'Product-grade websites, platforms and AI automations built to scale.',
-    defaultTitle: 'SitesPro — Web Development, Platforms & AI Automation Agency',
-    ogAlt: 'SitesPro — Digital Done Right',
-    location: 'Riga, Latvia — working across the EU and worldwide',
+    defaultTitle: 'SitesPro – Web Development, Platforms & AI Automation Agency',
+    ogAlt: 'SitesPro – Digital Done Right',
+    location: 'Riga, Latvia – working across the EU and worldwide',
   },
 
   nav: {
@@ -20,7 +20,7 @@ const en = {
     contact: 'Contact',
     cta: 'Start a project',
     skip: 'Skip to content',
-    homeLabel: 'SitesPro — home',
+    homeLabel: 'SitesPro – home',
     main: 'Main',
     mobile: 'Mobile',
     menu: 'Menu',
@@ -30,7 +30,7 @@ const en = {
 
   languageSwitch: {
     label: 'Language',
-    other: 'Latviski — this page on sitespro.lv',
+    other: 'Latviski – this page on sitespro.lv',
   },
 
   theme: {
@@ -39,7 +39,7 @@ const en = {
   },
 
   footer: {
-    tagline: 'Product-grade websites, web platforms and AI automations — built to scale.',
+    tagline: 'Product-grade websites, web platforms and AI automations – built to scale.',
     motto: 'Digital Done Right.',
     services: 'Services',
     company: 'Company',
@@ -49,7 +49,7 @@ const en = {
     privacy: 'Privacy Policy',
     legal: 'Legal Notice',
     /** Link to the other language's site. */
-    switchLabel: 'Latviski — sitespro.lv',
+    switchLabel: 'Latviski – sitespro.lv',
     extraLinks: [{ label: 'Web development in Riga', href: '/web-development-riga' }],
     /** "We use Vadi" badge — Vadi is our own accounting product (vadi.lv). */
     vadi: {
@@ -64,7 +64,7 @@ const en = {
     title: 'Product-grade websites and',
     titleAccent: 'web applications',
     intro:
-      'We design and build scalable websites, web platforms and secure digital products — from the first conversation to production, and the years after.',
+      'We design and build scalable websites, web platforms and secure digital products – from the first conversation to production, and the years after.',
     primary: 'Start a project',
     secondary: 'See the work',
     note: 'Working across the EU and worldwide',
@@ -81,34 +81,30 @@ const en = {
     title: 'Our',
     highlight: 'Services',
     subtitle:
-      'We design and build digital products — from high-performance websites to complex web platforms and automations.',
+      'We design and build digital products – from high-performance websites to complex web platforms and automations.',
     learnMore: 'Learn more',
     also: 'Also',
-    /** Home page cards: which service each links to and which product window it shows. */
+    /** Home page cards: which service each links to (the picture is public/illustrations/services/<service>-dark|light.webp). */
     cards: [
       {
         service: 'web',
-        scene: 'web',
         title: 'Websites',
         description: 'High-performance websites built for growth. Scalable, fast and product-ready.',
       },
       {
         service: 'web-platforms',
-        scene: 'web-platforms',
         title: 'Web Platforms',
         description:
           'Product-grade web applications and platforms. Built for complexity, scale and long-term use.',
       },
       {
         service: 'ai',
-        scene: 'ai',
         title: 'AI & Automations',
         description:
           'AI-powered automations for digital products and workflows. Reduce manual work and improve efficiency.',
       },
       {
         service: 'consulting',
-        scene: 'consulting',
         title: 'Consulting',
         description:
           'Strategic digital consulting to guide your transformation. We help you design, validate and scale digital solutions.',
@@ -119,7 +115,7 @@ const en = {
   integrations: {
     eyebrow: 'Integrations',
     title: 'We connect whatever your product runs on',
-    text: 'Payments, banking, CRM, logistics, AI — if it has an API, we have probably wired it in. These are the ones that come up most often.',
+    text: 'Payments, banking, CRM, logistics, AI – if it has an API, we have probably wired it in. These are the ones that come up most often.',
     tabsLabel: 'Integration categories',
     /** Tab names, in the order of the categories in integrations.tsx. */
     categories: [
@@ -137,7 +133,7 @@ const en = {
     eyebrow: 'Case study · own product',
     title: 'Accounting that tells you what to do',
     text: 'Vadi is our own SaaS for Latvian sole traders and small companies: a tax calendar with the amounts already calculated, payroll with a full gross-to-net breakdown, bank statement matching and declarations that leave the system in the exact format the tax office expects.',
-    imageAlt: 'Vadi dashboard — September overview with income, expenses, result, money in accounts and receivables',
+    imageAlt: 'Vadi dashboard – September overview with income, expenses, result, money in accounts and receivables',
     caseLabel: 'Vadi case study',
     facts: [
       { label: 'Eight free tax calculators', sub: 'on current-year rates' },
@@ -176,10 +172,10 @@ const en = {
   },
 
   portfolioHub: {
-    title: 'Portfolio — Website, Platform & AI Case Studies',
+    title: 'Portfolio – Website, Platform & AI Case Studies',
     description:
-      'Case studies from SitesPro: websites, online stores, web platforms, apps and fintech products — the challenge, the solution and the result for each project.',
-    socialTitle: 'Portfolio — Case Studies | SitesPro',
+      'Case studies from SitesPro: websites, online stores, web platforms, apps and fintech products – the challenge, the solution and the result for each project.',
+    socialTitle: 'Portfolio – Case Studies | SitesPro',
     socialDescription:
       'Websites, commerce, apps and fintech projects with the challenge, solution and result behind each one.',
     collectionName: 'SitesPro Portfolio',
@@ -189,7 +185,7 @@ const en = {
     h1: 'All case',
     h1Accent: 'studies',
     intro: (n: number) =>
-      `${n} projects where strategy, design and engineering come together — websites, online stores, web platforms, apps and fintech products. Each case study covers the challenge, the solution and the result.`,
+      `${n} projects where strategy, design and engineering come together – websites, online stores, web platforms, apps and fintech products. Each case study covers the challenge, the solution and the result.`,
     categoriesLabel: 'Categories',
     categoryIntro: {
       Websites: 'Content-driven sites and product showcases.',
@@ -202,7 +198,7 @@ const en = {
   },
 
   caseStudy: {
-    titleSuffix: '— case study',
+    titleSuffix: '– case study',
     ogEyebrow: 'Case study',
     builtWith: 'Built with',
     service: 'Service',
@@ -294,7 +290,7 @@ const en = {
       },
       {
         title: 'A 30-minute call',
-        text: 'We go through goals, constraints and what already exists — no slides, no pitch.',
+        text: 'We go through goals, constraints and what already exists – no slides, no pitch.',
       },
       {
         title: 'A written proposal',
@@ -317,18 +313,18 @@ const en = {
     service: 'What do you need?',
     budget: 'Budget range',
     message: 'About the project',
-    messagePlaceholder: 'Tell us about the project — goals, timeline, anything already decided',
+    messagePlaceholder: 'Tell us about the project – goals, timeline, anything already decided',
     /** Labels for the option values in contact-options.ts, in the same order. */
     services: ['Website', 'Web platform / application', 'AI & automation', 'Consulting', 'Not sure yet'],
     budgets: ['Under €3,000', '€3,000 – €10,000', '€10,000 – €30,000', '€30,000+', 'Not decided yet'],
     errors: {
       captcha: 'We could not confirm the form was sent by a person. Please try again.',
-      invalid: 'Please check your name, email and message — something is missing or too long.',
+      invalid: 'Please check your name, email and message – something is missing or too long.',
       rate: 'Too many messages from this connection. Please wait a few minutes and try again.',
       send: 'Your message could not be delivered just now. Please try again in a minute.',
     },
     writeDirect: 'You can also write to us directly at',
-    checking: 'Checking the form is not spam — one moment…',
+    checking: 'Checking the form is not spam – one moment…',
     verifying: 'Verifying…',
     sending: 'Sending…',
     send: 'Send the brief',

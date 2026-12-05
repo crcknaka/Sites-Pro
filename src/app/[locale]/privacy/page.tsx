@@ -13,7 +13,7 @@ const META = {
   },
   lv: {
     title: 'Privātuma politika',
-    description: 'SIA SitesPro privātuma politika - kā mēs apstrādājam jūsu personas datus vietnē sitespro.lv.',
+    description: 'SIA SitesPro privātuma politika – kā mēs apstrādājam jūsu personas datus vietnē sitespro.lv.',
   },
 };
 
@@ -92,8 +92,8 @@ function PrivacyPageEn() {
           <Section title="4. Legal Basis for Processing">
             <p>We process personal data under the following legal bases (GDPR Article 6):</p>
             <ul className="mt-2 ml-6 list-disc space-y-1">
-              <li><strong>Consent</strong> — when you voluntarily submit a contact form</li>
-              <li><strong>Legitimate interest</strong> — responding to business inquiries and providing requested information</li>
+              <li><strong>Consent</strong> – when you voluntarily submit a contact form</li>
+              <li><strong>Legitimate interest</strong> – responding to business inquiries and providing requested information</li>
             </ul>
           </Section>
 
@@ -139,7 +139,7 @@ function PrivacyPageEn() {
           <Section title="9. Cookies and Visit Statistics">
             <p>This website does not use cookies for tracking, analytics, or advertising purposes.</p>
             <p className="mt-4">
-              To understand which pages are useful, we count visits with SitesPro Analytics — our own installation of the open-source tool Umami. It uses no cookies and stores no personal data: it records the page viewed, the referring website, browser, operating system, device type, screen size, language and approximate location (country and city). Your IP address is used only to determine that location and is not stored, so individual visitors cannot be identified.
+              To understand which pages are useful, we count visits with SitesPro Analytics – our own installation of the open-source tool Umami. It uses no cookies and stores no personal data: it records the page viewed, the referring website, browser, operating system, device type, screen size, language and approximate location (country and city). Your IP address is used only to determine that location and is not stored, so individual visitors cannot be identified.
             </p>
             <p className="mt-4">
               The statistics are processed on our own server in the European Union (Hetzner, Germany), are not shared with third parties, and are kept for 3 years. The legal basis is our legitimate interest in improving the Website (GDPR Article 6(1)(f)).

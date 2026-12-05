@@ -4,9 +4,9 @@ import { ACCENT_1, ACCENT_2 } from '@/lib';
 import SectionHeader from './section-header';
 import Reveal from './reveal';
 import Integrations from './integrations';
-import { ScaledScene, type SceneType } from './service-scenes';
+import ThemeImage from './theme-image';
 import { findService, servicesFor, type ServiceKey } from '@/data/services';
-import { localizePath, type Locale } from '@/i18n';
+import { localizePath } from '@/i18n';
 import { getI18n } from '@/i18n/server';
 
 export default async function Services() {
@@ -61,9 +61,17 @@ export default async function Services() {
                   flex flex-col
                 "
               >
-                {/* INFOGRAPHIC */}
-                <div className="mb-6 sm:mb-8 flex h-32 items-center justify-center lg:animate-[slow-float_6s_ease-in-out_infinite]">
-                  <ServiceInfographic type={service.scene} locale={locale} />
+                {/* ILLUSTRATION — full-bleed header, one picture per theme. Wider crop on
+                    phones keeps the single-column list from getting too long. */}
+                <div className="-mx-4 -mt-4 sm:-mx-6 sm:-mt-6 md:-mx-7 md:-mt-7 mb-5 sm:mb-6 aspect-[2/1] sm:aspect-[3/2] overflow-hidden border-b border-[var(--border-soft)]">
+                  <ThemeImage
+                    src={`/illustrations/services/${service.service}`}
+                    alt=""
+                    width={960}
+                    height={640}
+                    sizes="(min-width: 1024px) 320px, (min-width: 640px) 50vw, 100vw"
+                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                  />
                 </div>
 
                 {/* TEXT */}
@@ -113,18 +121,5 @@ export default async function Services() {
         <Integrations t={t.integrations} />
       </div>
     </section>
-  );
-}
-
-/* ======================================================
-   INFOGRAPHICS — the same product windows as the service heroes,
-   scaled down to the card. See service-scenes.tsx.
-====================================================== */
-
-function ServiceInfographic({ type, locale }: { type: string; locale: Locale }) {
-  return (
-    <div className="w-[188px]">
-      <ScaledScene type={type as SceneType} locale={locale} float={false} />
-    </div>
   );
 }

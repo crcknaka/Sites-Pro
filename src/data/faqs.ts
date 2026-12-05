@@ -8,11 +8,11 @@ export interface Faq {
 const faqsEn: Faq[] = [
   {
     q: 'What’s the typical timeline for a project?',
-    a: 'There’s no fixed timeline — it depends on the scope, complexity and level of responsibility. A focused website can take a few weeks, while web platforms, fintech products or AI automations usually take longer due to architecture, integrations and testing. We define the timeline upfront during the discovery phase and align it with your priorities, so expectations are clear from day one.',
+    a: 'There’s no fixed timeline – it depends on the scope, complexity and level of responsibility. A focused website can take a few weeks, while web platforms, fintech products or AI automations usually take longer due to architecture, integrations and testing. We define the timeline upfront during the discovery phase and align it with your priorities, so expectations are clear from day one.',
   },
   {
     q: 'What is your development process?',
-    a: 'Three stages, in the same order for every project. Discovery: one call and a short written brief with scope, a fixed price and a timeline. Design and build: design and engineering run together, and you get a staging link you can click from early on, with weekly check-ins. Test, launch and support: cross-device, performance, accessibility and security checks, then launch — and the same team stays on afterwards.',
+    a: 'Three stages, in the same order for every project. Discovery: one call and a short written brief with scope, a fixed price and a timeline. Design and build: design and engineering run together, and you get a staging link you can click from early on, with weekly check-ins. Test, launch and support: cross-device, performance, accessibility and security checks, then launch – and the same team stays on afterwards.',
   },
   {
     q: 'Do you offer ongoing support and maintenance?',
@@ -56,15 +56,15 @@ const faqsLv: Faq[] = [
   },
   {
     q: "Vai mājas lapa būs pielāgota mobilajām ierīcēm?",
-    a: "Pilnīgi noteikti. Visas mūsu izstrādātās mājas lapas ir pilnībā responsīvas un optimizētas darbam visās ierīcēs - datorā, planšetē un mobilajā telefonā.",
+    a: "Pilnīgi noteikti. Visas mūsu izstrādātās mājas lapas ir pilnībā responsīvas un optimizētas darbam visās ierīcēs – datorā, planšetē un mobilajā telefonā.",
   },
   {
     q: "Vai jūsu izstrādātās mājaslapas ir SEO optimizētas?",
-    a: "Jā, visi mūsu projekti tiek izstrādāti ar 100% SEO optimizāciju. Mēs ievērojam labākās SEO prakses - strukturēti dati (Schema.org), semantiskais HTML, optimizēts ielādes ātrums (Core Web Vitals), mobilā optimizācija un pareiza meta tagu konfigurācija - lai jūsu vietne būtu redzama meklētājprogrammās no pirmās dienas. Papildus tradicionālajam SEO mēs piedāvājam arī modernu GEO optimizāciju redzamībai AI sistēmās (vairāk par to nākamajā jautājumā).",
+    a: "Jā, visi mūsu projekti tiek izstrādāti ar 100% SEO optimizāciju. Mēs ievērojam labākās SEO prakses – strukturēti dati (Schema.org), semantiskais HTML, optimizēts ielādes ātrums (Core Web Vitals), mobilā optimizācija un pareiza meta tagu konfigurācija – lai jūsu vietne būtu redzama meklētājprogrammās no pirmās dienas. Papildus tradicionālajam SEO mēs piedāvājam arī modernu GEO optimizāciju redzamībai AI sistēmās (vairāk par to nākamajā jautājumā).",
   },
   {
     q: "Kas ir GEO un vai jūs to piedāvājat?",
-    a: "Jā! Papildus SEO mēs piedāvājam arī modernu GEO (Generative Engine Optimization) - optimizāciju redzamībai AI sistēmās, tādās kā ChatGPT, Google Gemini un Perplexity. Aizvien vairāk cilvēku informāciju un ieteikumus meklē nevis meklētājprogrammās, bet AI asistentos. Mēs strukturējam un noformējam jūsu saturu tā, lai mākslīgais intelekts to saprastu, citētu un ieteiktu tieši jūsu uzņēmumu - tā jūs esat redzami tur, kur klienti jau pieņem lēmumus.",
+    a: "Jā! Papildus SEO mēs piedāvājam arī modernu GEO (Generative Engine Optimization) – optimizāciju redzamībai AI sistēmās, tādās kā ChatGPT, Google Gemini un Perplexity. Aizvien vairāk cilvēku informāciju un ieteikumus meklē nevis meklētājprogrammās, bet AI asistentos. Mēs strukturējam un noformējam jūsu saturu tā, lai mākslīgais intelekts to saprastu, citētu un ieteiktu tieši jūsu uzņēmumu – tā jūs esat redzami tur, kur klienti jau pieņem lēmumus.",
   },
   {
     q: "Kādas tehnoloģijas jūs izmantojat?",

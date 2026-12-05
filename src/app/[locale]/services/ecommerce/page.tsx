@@ -26,7 +26,7 @@ const config: ServiceLandingConfig = {
   title: 'Online stores and B2B shops',
   titleAccent: 'your team can run alone',
   intro:
-    'From WooCommerce boutiques with thousands of products to custom B2B partner shops with approval-based pricing, stock and VAT-correct invoices — built so prices, products and campaigns change in the back office, not in a ticket to us.',
+    'From WooCommerce boutiques with thousands of products to custom B2B partner shops with approval-based pricing, stock and VAT-correct invoices – built so prices, products and campaigns change in the back office, not in a ticket to us.',
   flagship: 'overline-baltics',
 
   pointsTitle: 'What we build',
@@ -47,7 +47,7 @@ const config: ServiceLandingConfig = {
     },
     {
       title: 'Invoices and VAT done properly',
-      text: 'PDF invoices with yearly numbering, EU reverse charge after a VIES check of the buyer’s VAT number, UAE tax invoices with a TRN — and a cart that matches the invoice to the cent.',
+      text: 'PDF invoices with yearly numbering, EU reverse charge after a VIES check of the buyer’s VAT number, UAE tax invoices with a TRN – and a cart that matches the invoice to the cent.',
     },
     {
       title: 'Memberships, vouchers and payments',
@@ -55,7 +55,7 @@ const config: ServiceLandingConfig = {
     },
     {
       title: 'Several markets, one codebase',
-      text: 'Each market with its own currency, VAT, languages and legal texts — Latvian, Russian and English in the Baltics, Arabic right-to-left in Dubai.',
+      text: 'Each market with its own currency, VAT, languages and legal texts – Latvian, Russian and English in the Baltics, Arabic right-to-left in Dubai.',
     },
   ],
 
@@ -99,14 +99,14 @@ const config: ServiceLandingConfig = {
     },
     {
       title: 'Fast with big catalogues',
-      text: 'Filterable, paginated categories and optimised images keep pages quick even with thousands of products — and the search engines see every product page.',
+      text: 'Filterable, paginated categories and optimised images keep pages quick even with thousands of products – and the search engines see every product page.',
     },
   ],
 
   faqs: [
     {
       q: 'WooCommerce or a custom shop?',
-      a: 'WooCommerce when a standard store fits: products, cart, checkout, delivery rules and a large plugin ecosystem. A custom build when the rules are yours — partner approval, B2B pricing, regional sites, invoices that follow a specific tax regime. We say which one fits after the first call.',
+      a: 'WooCommerce when a standard store fits: products, cart, checkout, delivery rules and a large plugin ecosystem. A custom build when the rules are yours – partner approval, B2B pricing, regional sites, invoices that follow a specific tax regime. We say which one fits after the first call.',
     },
     {
       q: 'Can partners see different prices from regular visitors?',
@@ -122,7 +122,7 @@ const config: ServiceLandingConfig = {
 
   contactTitle: 'Tell us about your shop',
   contactText:
-    'What you sell, to whom and in which markets — and what has to change. We reply within a day with how we would build it.',
+    'What you sell, to whom and in which markets – and what has to change. We reply within a day with how we would build it.',
 };
 
 export default async function EcommercePage() {

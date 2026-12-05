@@ -14,7 +14,7 @@ export default function PrivacyLv() {
       <div className="mt-8 space-y-8 text-[var(--text-muted)] leading-relaxed">
         <Section title="1. Pārzinis">
           <p>
-            SIA SitesPro (turpmāk - «mēs» vai «Uzņēmums») ir atbildīgs par jūsu personas datu
+            SIA SitesPro (turpmāk – «mēs» vai «Uzņēmums») ir atbildīgs par jūsu personas datu
             apstrādi vietnē sitespro.lv. Sazinieties ar mums:{' '}
             <a href="mailto:info@sitespro.lv" className={linkClass}>
               info@sitespro.lv
@@ -57,7 +57,7 @@ export default function PrivacyLv() {
         <Section title="5. Apmeklējumu statistika">
           <p>
             Lai saprastu, kuras lapas ir noderīgas, mēs uzskaitām apmeklējumus ar SitesPro
-            Analytics - mūsu pašu uzstādītu atvērtā koda rīku Umami. Tas neizmanto sīkdatnes un
+            Analytics – mūsu pašu uzstādītu atvērtā koda rīku Umami. Tas neizmanto sīkdatnes un
             neglabā personas datus: tiek reģistrēta skatītā lapa, vietne, no kuras atnācāt,
             pārlūks, operētājsistēma, ierīces veids, ekrāna izmērs, valoda un aptuvenā atrašanās
             vieta (valsts un pilsēta). IP adrese tiek izmantota tikai atrašanās vietas noteikšanai
@@ -74,12 +74,12 @@ export default function PrivacyLv() {
           <p>Kontaktformas darbībai izmantojam šādus pakalpojumu sniedzējus:</p>
           <ul className={listClass}>
             <li>
-              <strong className="text-[var(--fg)]">Cloudflare Turnstile</strong> - aizsardzība
+              <strong className="text-[var(--fg)]">Cloudflare Turnstile</strong> – aizsardzība
               pret surogātpastu. Pārbaudes laikā Cloudflare apstrādā jūsu IP adresi un pārlūka
               tehniskos datus, lai noteiktu, ka formu sūta cilvēks.
             </li>
             <li>
-              <strong className="text-[var(--fg)]">Resend</strong> - kontaktformas ziņu piegāde
+              <strong className="text-[var(--fg)]">Resend</strong> – kontaktformas ziņu piegāde
               uz mūsu e-pastu.
             </li>
           </ul>

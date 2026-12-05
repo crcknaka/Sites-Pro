@@ -41,32 +41,32 @@ export const LLMS_EN = `# SitesPro
 ## Selected work
 
 - [Vadi](https://www.sitespro.org/portfolio/vadi): our own accounting SaaS for Latvian
-  sole traders and small companies (live at https://vadi.lv) — tax calendar with calculated
+  sole traders and small companies (live at https://vadi.lv) – tax calendar with calculated
   amounts, payroll with full gross-to-net breakdown, VID EDS XML declarations, bank
   statement matching and eight free tax calculators.
 - [Vinylera](https://www.sitespro.org/portfolio/vinylera): custom online store and back
-  office for a Riga vinyl shop — shop till, sales ledger, Discogs import, orders, invoices,
+  office for a Riga vinyl shop – shop till, sales ledger, Discogs import, orders, invoices,
   clients, wish lists and stock control.
 - [Park Spa](https://www.sitespro.org/portfolio/parkspa): spa website in Latvian, Russian
-  and English (live at https://parkspa.lv) — treatment catalogue, gift cards paid via Stripe
+  and English (live at https://parkspa.lv) – treatment catalogue, gift cards paid via Stripe
   and sent as a PDF with a QR code, front-desk check-in and a custom admin panel.
 - [White-label payment gateway](https://www.sitespro.org/portfolio/payment-gateway):
-  prototype of a payment orchestration core for a fintech client — merchant API, payment
+  prototype of a payment orchestration core for a fintech client – merchant API, payment
   state machine, double-entry ledger, cascading acquirer routing, settlements with rolling
   reserve, zero-JavaScript hosted checkout.
-- [Overline — Dubai & GCC](https://www.sitespro.org/portfolio/overline-gcc) and
-  [Overline — Baltics](https://www.sitespro.org/portfolio/overline-baltics): catalogue and
-  B2B partner shop for Italian aesthetic equipment, one codebase for two markets — Latvia and
+- [Overline – Dubai & GCC](https://www.sitespro.org/portfolio/overline-gcc) and
+  [Overline – Baltics](https://www.sitespro.org/portfolio/overline-baltics): catalogue and
+  B2B partner shop for Italian aesthetic equipment, one codebase for two markets – Latvia and
   Lithuania (LV/RU/EN, EUR, EU reverse-charge invoices checked against VIES) and Dubai/GCC
   (Arabic right-to-left layout, AR/EN/RU, AED, UAE tax invoices). Live at
   https://overline-global.com and https://overline-gcc.com/ar
 - [TEAHOUSE News Bot](https://www.sitespro.org/portfolio/teahouse-news-bot): AI editor for
-  a fintech Telegram channel — harvests news from nine sources, has an LLM categorise and
+  a fintech Telegram channel – harvests news from nine sources, has an LLM categorise and
   score every article 0–100 against editable editorial criteria, writes the weekly digest
   (stories cited by id, so no invented links), generates a cover and posts on schedule after
   one-tap approval.
 - [Web Studio CRM](https://www.sitespro.org/portfolio/agency-crm): internal CRM for a web
-  development company — cold-call lists, stage-guided pipeline, project kanban and client
+  development company – cold-call lists, stage-guided pipeline, project kanban and client
   portal, agreements and acceptance acts as PDF, recurring invoicing through the accounting SaaS.
 - [Liquid Silk](https://www.sitespro.org/portfolio/liquid-silk): interactive WebGL gallery
   of fourteen pointer-reactive shader scenes with generative Web Audio, one dependency-free

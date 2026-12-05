@@ -12,7 +12,7 @@ import type { Metadata } from 'next';
 import { onlyOn } from '@/i18n/only';
 import { pageMetadata } from '@/lib/metadata';
 import { ACCENT_1 } from '@/lib';
-import { WebPlatformInfographic } from '@/components/service-infographic';
+import ServiceHeroImage from '@/components/service-hero-image';
 import ServiceCases from '@/components/service-cases';
 import { ServiceJsonLd, BreadcrumbJsonLd } from '@/components/json-ld';
 import { getService } from '@/data/services';
@@ -28,7 +28,7 @@ export const metadata: Metadata = pageMetadata({
     'Custom web platforms and applications built as systems: React and Next.js frontends, Node.js APIs, scalable databases, integrations and cloud infrastructure.',
   path: '/services/web-platforms',
   socialDescription:
-    'From internal tools and dashboards to business-critical platforms — architected for performance and long-term scale.',
+    'From internal tools and dashboards to business-critical platforms – architected for performance and long-term scale.',
   image: false, // opengraph-image.tsx in this folder
 });
 
@@ -113,7 +113,7 @@ export default async function WebPlatformsPage() {
 
             <p className="mt-5 sm:mt-8 text-base sm:text-lg text-[var(--text-muted)] leading-relaxed max-w-xl">
               We design and build custom web platforms and applications focused on architecture, performance and long-term scalability.
-              From internal tools and dashboards to complex, business-critical platforms — built to grow with your product and processes.
+              From internal tools and dashboards to complex, business-critical platforms – built to grow with your product and processes.
             </p>
 
             <Link
@@ -124,9 +124,12 @@ export default async function WebPlatformsPage() {
             </Link>
           </div>
 
-          {/* INFOGRAPHIC - hidden on mobile */}
-          <div className="hidden lg:flex justify-end">
-            <WebPlatformInfographic />
+          {/* HERO SCENE */}
+
+          <div className="mx-auto w-full max-w-2xl lg:-mr-6 xl:-mr-10">
+
+            <ServiceHeroImage service="web-platforms" />
+
           </div>
         </div>
       </section>
@@ -141,7 +144,7 @@ export default async function WebPlatformsPage() {
           </h2>
 
           <p className="mt-4 sm:mt-6 text-center text-sm sm:text-base text-[var(--text-muted)] max-w-3xl mx-auto">
-            We approach platforms as systems, not standalone features — with clear architecture, reliable infrastructure and room for future evolution.
+            We approach platforms as systems, not standalone features – with clear architecture, reliable infrastructure and room for future evolution.
           </p>
 
           <div className="mt-10 sm:mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">

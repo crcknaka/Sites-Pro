@@ -12,6 +12,9 @@ const CLIENTS = [
   { name: 'Vadi', logo: '/projects/logos/vadi.svg' },
   { name: 'Overline', logo: '/projects/logos/overline.svg' },
   { name: 'Institut de Français', logo: '/projects/logos/institut-de-francais-villefranche.png' },
+  { name: 'AQVA MATRIX', logo: '/projects/logos/aqvamatrix.png' },
+  { name: 'Park Spa', logo: '/projects/logos/parkspa.svg' },
+  { name: 'Vinylera', logo: '/projects/logos/vinylera.png' },
   { name: 'Lepicur', logo: '/projects/logos/lepicur.png' },
   { name: 'Baltic Aqua', logo: '/projects/logos/balticaqua.png' },
   { name: 'Goldberg', logo: '/projects/logos/goldberg.png' },
@@ -20,6 +23,8 @@ const CLIENTS = [
   { name: 'EkoBaltika', logo: '/projects/logos/ekobaltika.png' },
   { name: 'Buļļu Laivas', logo: '/projects/logos/bullu-laivas.png' },
   { name: 'Pets Pro', logo: '/projects/logos/pets-pro.png' },
+  { name: 'Imun', logo: '/projects/logos/imun.png' },
+  { name: 'TEAHOUSE', logo: '/projects/logos/teahouse.png' },
   { name: 'EUC.ONE', logo: '/projects/logos/euc-one.png' },
   { name: 'MadSword Studios', logo: '/projects/logos/madsword-studios.png' },
 ];

@@ -41,7 +41,7 @@ export default function SearchVsAi() {
                 <span className="text-[11px] text-[var(--text-muted)]">jusu-uznemums.lv</span>
               </div>
               <p className="mt-1.5 text-sm font-semibold text-[var(--accent-text)]">
-                Jūsu uzņēmums - auto serviss Rīgā
+                Jūsu uzņēmums – auto serviss Rīgā
               </p>
               <Skeleton className="mt-2 w-11/12" />
             </div>
@@ -82,7 +82,7 @@ export default function SearchVsAi() {
                 <span className="rounded bg-[var(--accent-1)]/15 px-1 font-semibold text-[var(--accent-text)]">
                   Jūsu uzņēmums
                 </span>{" "}
-                - labas atsauksmes, skaidras cenas, pieraksts tiešsaistē.
+                – labas atsauksmes, skaidras cenas, pieraksts tiešsaistē.
                 <span className="ml-1 inline-flex translate-y-0.5 items-center gap-0.5 rounded-full border border-[var(--border)] px-1.5 text-[10px]">
                   <ExternalLink size={9} />
                   jusu-uznemums.lv

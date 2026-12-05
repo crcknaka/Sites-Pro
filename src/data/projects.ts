@@ -46,33 +46,33 @@ export const projects: Project[] = [
   {
     slug: 'vadi',
     title: 'Vadi',
-    seoTitle: 'Vadi — Accounting SaaS for Latvian Businesses',
+    seoTitle: 'Vadi – Accounting SaaS for Latvian Businesses',
     updated: '2026-11-20',
     own: true,
     category: 'Fintech',
     layout: 'landscape',
     tech: ['Next.js', 'React', 'VID EDS API', 'AI document recognition', 'Multilingual (LV/EN/RU)'],
     services: ['web-platforms', 'ai', 'consulting', 'payments', 'multilingual'],
-    description: 'Accounting SaaS for Latvian sole traders, micro-enterprises and small companies — invoices, payroll, taxes and VID EDS declarations in one system that tells you what is due, when and how much.',
+    description: 'Accounting SaaS for Latvian sole traders, micro-enterprises and small companies – invoices, payroll, taxes and VID EDS declarations in one system that tells you what is due, when and how much.',
     metaDescription: 'Accounting SaaS for Latvian sole traders and small companies: tax calendar, payroll, VAT and VID EDS declarations, bank matching and AI receipt scanning.',
     challenge: `
       Latvian bookkeeping punishes anyone without an accountant: VAT, payroll
       taxes, MUN and CIT all run on their own deadlines and formulas, and the
       cost of a mistake is a VID penalty. Build a product that a courier, an IT
-      freelancer or a five-person SIA can run alone — accurate enough to be
+      freelancer or a five-person SIA can run alone – accurate enough to be
       trusted with real tax filings, simple enough to need no accounting
       background, and fast enough to set up in minutes. On top of that, the
       product had to reach an audience that does not search for "accounting
-      software" — it searches for "how much tax do I pay on 1500 euro".
+      software" – it searches for "how much tax do I pay on 1500 euro".
     `,
     solution: [
-      'Tax calendar as the core UX — every deadline with its already-calculated amount, one click from reminder to done',
+      'Tax calendar as the core UX – every deadline with its already-calculated amount, one click from reminder to done',
       'Payroll engine with a full gross-to-net breakdown: tax-free minimum, allowances, sick pay and holiday pay by average earnings',
       'VAT, employer report and CIT generated as VID EDS XML; MUN declaration filed straight from the system via the EDS API',
-      'Bank statement import with automatic matching to invoices and expenses, and categorisation rules for recurring payments — explicit, tested rules rather than guesswork',
+      'Bank statement import with automatic matching to invoices and expenses, and categorisation rules for recurring payments – explicit, tested rules rather than guesswork',
       'PDF invoicing with VAT marks',
-      'AI receipt and invoice scanning: Mistral OCR reads the photo or PDF, a language model turns the text into JSON that is validated field by field, and the app pre-fills a draft expense — date, number, supplier, total, printed VAT and a VAT-regime hint — that the user checks before anything is posted; VAT itself is then calculated by rules, not by the model',
-      'Onboarding that pulls company details from the business register and sets up the chart of accounts — ready to work in about ten minutes',
+      'AI receipt and invoice scanning: Mistral OCR reads the photo or PDF, a language model turns the text into JSON that is validated field by field, and the app pre-fills a draft expense – date, number, supplier, total, printed VAT and a VAT-regime hint – that the user checks before anything is posted; VAT itself is then calculated by rules, not by the model',
+      'Onboarding that pulls company details from the business register and sets up the chart of accounts – ready to work in about ten minutes',
       'Eight free public tax calculators on current-year rates (salary gross↔net, self-employed, MUN, regime comparison, VAT, dividends and CIT, vacation pay, sick pay), each result shown with its full breakdown',
       'Industry landing pages for couriers, taxi drivers, IT freelancers, beauty and wellness, e-commerce, trades and construction, tutors, consultants, retail, health and legal professionals',
       'Multi-user access for accountants and teams, audit log of who changed what, and invite-only permissions',
@@ -107,20 +107,71 @@ export const projects: Project[] = [
   },
 
   {
+    slug: 'aqvamatrix',
+    title: 'AQVA MATRIX',
+    seoTitle: 'AQVA MATRIX – 3D Website for a Biotech Brand',
+    updated: '2026-12-05',
+    category: 'Websites',
+    tech: ['Blender', 'Cycles', 'Three.js', 'WebGL', 'GLSL shaders', 'glTF', 'Vite', 'Node.js', 'Resend', 'Docker'],
+    services: ['web', 'maintenance'],
+    description: 'Brand website for AQVA MATRIX, a European biotech and biohacking brand of drinks that come alive in water – packaging and logo modelled and animated in Blender, brought to the browser as a live Three.js scene that turns, opens and changes as you scroll.',
+    metaDescription: 'AQVA MATRIX: brand site with packaging modelled in Blender and shown as a live Three.js scene – five 3D hero scenes, product formats to turn, B2B form.',
+    challenge: `
+      AQVA MATRIX was launching its first line, PEPTIDE – a daily anti-age
+      powder that is activated by water – and needed a site for distributors,
+      pharmacies, clinics and water producers rather than a shop. The brand is
+      about purity and precision, and its sign – an inverted triangle with a
+      pearl – had to carry the whole look. The brief: a premium image site
+      where the product can be turned in the hand before a single box is
+      produced, smooth on a phone, and ready for new product lines and
+      languages.
+    `,
+    solution: [
+      'The PEPTIDE box and stick sachets modelled in Blender from the client’s print dielines, the artwork cut from the PDF into a texture atlas with a separate map for the gold foil, and exported as glTF for the web',
+      'The sign in 3D: the AQ▽A letters of the logo with a pearl that is not part of the triangle but hangs from its tip and swings like a pendulum',
+      'Stills and a looping hero video rendered in Blender Cycles from the same scene – one source for the site, print and social',
+      'A hero slider of five live 3D scenes: the logo over rippling water; the dosing ritual – tap the foil, the dose falls into the bottle, the cap closes and the water takes the colour of the line; particles rising from the water to form the sign; the sign frozen in an ice cube; a pearl drop falling into water',
+      'Scroll drives the scene: each section switches the 3D view, menu jumps cut through a curtain instead of flying past every scene, and on a phone the 3D sections snap into place',
+      'A products section where every format – box, sticks, 150 g jar, bottle with a dosing cap, the cap on its own – can be rotated and played: the jar lifts its lid, the bottle runs “press, shake”, the foil on the cap tears into petals',
+      'For distributors: a retail shelf with all four formats and price tags, a counter display for six boxes and a shipper carton for twelve, their print drawn live on canvas',
+      'Small reactions everywhere – the pearl flinches, the logo jumps, a click sends a ring across the water – with particles computed in shaders and touch rotation that never blocks page scrolling',
+      'A partnership form delivered as a branded e-mail through Resend, with spam protection and no captcha',
+      'Hosted on our server in a Docker container, open to search with canonical links, an OG image and a sitemap',
+    ],
+    result: `
+      Partners see the product before it reaches a shelf: every format can be
+      turned, opened and shaken in the browser, and the same Blender models
+      give the brand stills and video for print and social. The site has been
+      live on aqvamatrix.com since December 2026 and is built to take the next
+      product lines and languages.
+    `,
+    image: '/projects/covers/aqvamatrix.webp?v=1',
+    images: [
+      '/projects/screenshots/aqvamatrix.jpg?v=1',
+      '/projects/screenshots/aqvamatrix-2.jpg?v=1',
+      '/projects/screenshots/aqvamatrix-3.jpg?v=1',
+      '/projects/screenshots/aqvamatrix-4.jpg?v=1',
+      '/projects/screenshots/aqvamatrix-5.jpg?v=1',
+    ],
+    logo: '/projects/logos/aqvamatrix.png',
+    link: 'https://aqvamatrix.com/',
+  },
+
+  {
     slug: 'vinylera',
     title: 'Vinylera',
-    seoTitle: 'Vinylera — Record Shop with a Custom Back Office',
+    seoTitle: 'Vinylera – Record Shop with a Custom Back Office',
     updated: '2026-10-18',
     category: ['Commerce', 'Apps'],
     layout: 'landscape',
     tech: ['Next.js', 'React', 'TypeScript', 'Prisma', 'MySQL', 'Auth.js', 'Discogs API', 'PDF generation', 'Multilingual (LV/RU/EN)', 'Vitest'],
     services: ['web-platforms', 'ecommerce', 'crm', 'multilingual'],
-    description: 'Custom-built system for a Riga record and hi-fi shop — a three-language online store on top of a back office that runs the whole business: shop till with cash-register reconciliation, sales ledger for the accountant, Discogs import, orders, invoices, clients, wish lists, suppliers and stock.',
+    description: 'Custom-built system for a Riga record and hi-fi shop – a three-language online store on top of a back office that runs the whole business: shop till with cash-register reconciliation, sales ledger for the accountant, Discogs import, orders, invoices, clients, wish lists, suppliers and stock.',
     metaDescription: 'Custom online store and back office for a Riga vinyl shop: shop till, sales ledger, Discogs import, orders, invoices, clients, wish lists and stock control.',
     challenge: `
       Vinylera sells new and second-hand records, CDs, cassettes and vintage
-      hi-fi from a shop in Riga and online. Every copy is one of a kind — its
-      own condition grades, its own price, often bought from a private person —
+      hi-fi from a shop in Riga and online. Every copy is one of a kind – its
+      own condition grades, its own price, often bought from a private person –
       and the same shelf feeds the counter, the website and the occasional fair.
       The old site handled the catalogue and little else; sales at the counter,
       VAT under the second-hand margin scheme, write-offs and the accountant's
@@ -129,15 +180,15 @@ export const projects: Project[] = [
       with its whole history carried over from the old database.
     `,
     solution: [
-      'Back office of about 30 screens that works like a CRM for the shop — dashboard, orders, invoices, clients, wish lists, till, sales ledger, catalogue, categories, suppliers and site content — with several staff accounts, and lists that keep their search, filters and page',
+      'Back office of about 30 screens that works like a CRM for the shop – dashboard, orders, invoices, clients, wish lists, till, sales ledger, catalogue, categories, suppliers and site content – with several staff accounts, and lists that keep their search, filters and page',
       'Shop till: scan a sticker or search the catalogue, add services and accessories from its own price list, apply the client\'s standing discount, take a receipt number and payment method; four VAT modes per line (21%, 5% for books, the second-hand margin scheme, none for gift cards) and till departments reconciled against the cash register\'s Z-report',
       'Sales ledger ("Aprite") for the accountant: every sale, return, write-off and outside sale in one register with spreadsheet-style column filters, period presets, column sets for the cashier and the accountant, cost and profit per line, and Excel/CSV export',
-      'Product cards with a full price chain — purchase price, markup, discount, VAT and profit, recalculated from whichever field is edited — plus inventory number, supplier invoice and condition grades for record and sleeve',
+      'Product cards with a full price chain – purchase price, markup, discount, VAT and profit, recalculated from whichever field is edited – plus inventory number, supplier invoice and condition grades for record and sleeve',
       'Discogs import from a release or marketplace link: artist, label, format, styles, year, country and the seller\'s price and grades pulled into the card in one click',
-      'Orders with a server-enforced status flow, full change history, delivery repriced by tariff on edit, and a preview of every e-mail before it goes out — editable, in Latvian, Russian or English, with the PDF invoice attached on confirmation',
+      'Orders with a server-enforced status flow, full change history, delivery repriced by tariff on edit, and a preview of every e-mail before it goes out – editable, in Latvian, Russian or English, with the PDF invoice attached on confirmation',
       'Documents beyond the order invoice: advance, prepayment and credit invoices for private and business buyers, a numbering series that stays unique when two people issue at once, and a searchable register with re-download and "copy as new"',
       'Client directory with statuses, standing discounts and purchase history; storefront orders find their client by phone number. A wish list tracks who is waiting for what through six steps, from new to fulfilled',
-      'Stock that only moves with a reason — written off, returned to supplier, gift, sold outside the shop — and the purchase cost frozen at that moment, so the loss stays right after a re-price',
+      'Stock that only moves with a reason – written off, returned to supplier, gift, sold outside the shop – and the purchase cost frozen at that moment, so the loss stays right after a re-price',
       'Batch printing of 62×32 mm thermal stickers with QR codes, up to 200 per PDF',
       'Storefront in Latvian, Russian and English: catalogue filters by artist, genre, style, country, label, condition, price and stock that recount to the search results, nine product badges, live price and stock check in the cart, product structured data and hreflang',
       'Staff signed into the admin see the shop as a customer does, with an edit link on every page and product card',
@@ -149,8 +200,8 @@ export const projects: Project[] = [
       at the counter, an online order and a write-off all land in the same
       ledger the accountant exports at month end, priced under the right VAT
       regime. The old site's stock, clients and order history came across
-      intact, and every part of the job — pricing a used LP, chasing a client's
-      wish, closing the till — has a screen built for it. Under the hood: about
+      intact, and every part of the job – pricing a used LP, chasing a client's
+      wish, closing the till – has a screen built for it. Under the hood: about
       40,000 lines of TypeScript, 41 API routes and 28 database migrations.
     `,
     image: '/projects/covers/vinylera.webp?v=4',
@@ -174,29 +225,29 @@ export const projects: Project[] = [
   {
     slug: 'parkspa',
     title: 'Park Spa',
-    seoTitle: 'Park Spa — Spa Website with Online Gift Cards',
+    seoTitle: 'Park Spa – Spa Website with Online Gift Cards',
     updated: '2026-11-18',
     category: ['Websites', 'Commerce'],
     tech: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Prisma', 'SQLite', 'Stripe', 'PDF generation', 'QR codes', 'Multilingual (LV/RU/EN)', 'Custom admin panel'],
     services: ['web', 'web-platforms', 'payments', 'multilingual', 'seo-geo', 'maintenance'],
-    description: 'New website for a spa salon in the centre of Riga, replacing an old WordPress site — a treatment catalogue in Latvian, Russian and English, gift cards sold online through Stripe and delivered as a PDF with a QR code, a check-in screen for the front desk, and an admin panel the salon runs on its own.',
+    description: 'New website for a spa salon in the centre of Riga, replacing an old WordPress site – a treatment catalogue in Latvian, Russian and English, gift cards sold online through Stripe and delivered as a PDF with a QR code, a check-in screen for the front desk, and an admin panel the salon runs on its own.',
     metaDescription: 'Park Spa, Riga: spa website in LV/RU/EN with a treatment catalogue, gift cards paid via Stripe and sent as a PDF with a QR code, front-desk check-in, admin.',
     challenge: `
-      Park Spa had two old WordPress sites for the same salon — parkspa.lv and
-      vspa.lv — with different prices and different rules. Gift cards, the
+      Park Spa had two old WordPress sites for the same salon – parkspa.lv and
+      vspa.lv – with different prices and different rules. Gift cards, the
       thing people most often buy from a spa as a present, could only be bought
       at the desk or by messaging the salon. The brief: one fast site in three
       languages, gift cards that can be bought at any hour, a way for staff to
-      check a card at the desk without extra hardware — and all of it run by
+      check a card at the desk without extra hardware – and all of it run by
       the salon itself.
     `,
     solution: [
       'One site in place of two old WordPress sites (parkspa.lv and vspa.lv): the content of both inventoried and merged, prices reconciled',
-      'Treatment catalogue in Latvian, Russian and English — medical massages, VIP programmes, couples rituals and treatments — with price variants by duration and number of guests, and discounts shown against the regular price',
+      'Treatment catalogue in Latvian, Russian and English – medical massages, VIP programmes, couples rituals and treatments – with price variants by duration and number of guests, and discounts shown against the regular price',
       'Three actions on every treatment: details, book (in the salon’s existing online booking system) and buy as a gift card; on mobile, WhatsApp, a call and Waze are always one tap away',
       'Gift cards for a ritual, a multi-visit pass or a set amount, paid by card through Stripe Checkout; a finder narrows them by section, recipient, budget and discount, and keeps the choice in the address so it can be shared',
       'After payment the buyer gets an e-mail in their language with a printable PDF card attached, and the salon gets a notification; the paid state is set in one place, so the e-mails go out exactly once whatever confirms the payment',
-      'A QR code on every card opens a check-in screen for staff: the status in large type (valid, already used, not found), one big button to record a visit and undo for the last one — any phone camera works, no scanner needed',
+      'A QR code on every card opens a check-in screen for staff: the status in large type (valid, already used, not found), one big button to record a visit and undo for the last one – any phone camera works, no scanner needed',
       'Admin panel for the salon team: treatments, categories, prices and variants, gift cards, hero slides with a focus point and show dates for promotions, featured picks, gallery uploads, staff accounts and complimentary cards',
       'A journal of articles in three languages for search and AI answers, with live price cards instead of prices written into the text',
       'Privacy policy, salon rules and contraindications in three languages; the Google map loads only on click, so the site needs no cookie banner',
@@ -206,7 +257,7 @@ export const projects: Project[] = [
       The salon now sells gift cards around the clock instead of only over the
       counter, and staff check them at the desk with any phone. Treatments,
       prices and promotions are updated by the salon itself in three languages.
-      Live since September 2026, the site keeps gaining features — we develop
+      Live since September 2026, the site keeps gaining features – we develop
       and maintain it as the salon grows.
     `,
     image: '/projects/covers/parkspa.webp?v=1',
@@ -229,34 +280,34 @@ export const projects: Project[] = [
     layout: 'landscape',
     tech: ['Go', 'PostgreSQL', 'REST API', 'HMAC signing', 'State machine', 'Double-entry ledger', 'Docker'],
     services: ['web-platforms', 'consulting', 'payments'],
-    description: 'Payment orchestration core built for a fintech client — merchant API, payment state machine, double-entry ledger, cascading acquirer routing, settlements with rolling reserve and a white-label hosted checkout. Working prototype, acquirers simulated.',
+    description: 'Payment orchestration core built for a fintech client – merchant API, payment state machine, double-entry ledger, cascading acquirer routing, settlements with rolling reserve and a white-label hosted checkout. Working prototype, acquirers simulated.',
     metaDescription: 'Prototype payment gateway core for a fintech client: merchant API, payment state machine, double-entry ledger, acquirer routing and white-label checkout.',
     challenge: `
       A fintech client needed the core of a payment gateway before signing
-      acquirer contracts: something that proves the money model — how a payment
+      acquirer contracts: something that proves the money model – how a payment
       moves through its states, how client funds stay apart from fees, what
-      happens when an acquirer declines, times out or charges back — and that
+      happens when an acquirer declines, times out or charges back – and that
       partners could put their own brand on. One constraint shaped everything:
       card data must never touch the system, so the build had to be honest
       about its PCI posture from the first commit.
     `,
     solution: [
       'Merchant REST API with idempotency keys, HMAC request signing, test and live key modes and rate limiting; the API reference is generated from the OpenAPI spec',
-      'Payment state machine with enforced transitions — create, capture (partial), refund (partial, multiple), void — and a per-payment event timeline with every provider attempt',
+      'Payment state machine with enforced transitions – create, capture (partial), refund (partial, multiple), void – and a per-payment event timeline with every provider attempt',
       'Double-entry ledger in integer minor units; client funds kept apart from fee revenue, the safeguarding shape payment regulators expect',
       'Provider routing that cascades only on retryable declines; an acquirer timeout parks the payment in processing instead of authorising the same card twice',
       'Adaptive routing that ranks acquirers by observed authorisation rate with 10% exploration, and a route tester that dry-runs any payment through the live rules',
       'Transactional outbox feeding signed merchant webhooks, with exponential backoff and a dead-letter queue that can be replayed by hand',
       'Funding and settlements on the same ledger: acquirer statements reconciled line by line, rolling reserve held and released after T+N banking days, FX at the ECB reference rate less a spread',
-      'Chargebacks modelled end to end — funds leave when the case opens, the fee is charged either way, a merchant whose balance no longer covers it ends up owing it',
+      'Chargebacks modelled end to end – funds leave when the case opens, the fee is charged either way, a merchant whose balance no longer covers it ends up owing it',
       'White-label tenants managed from Settings: partner branding on checkout and portal, revenue share posted to the ledger on every capture',
-      'Hosted checkout with zero JavaScript and no third-party resources — an empty PCI script inventory that cannot drift, with a 3-D Secure challenge branch',
+      'Hosted checkout with zero JavaScript and no third-party resources – an empty PCI script inventory that cannot drift, with a 3-D Secure challenge branch',
       'Operator console (dashboard, payments, merchants, routing control room, ledger with integrity checks, payouts) and a read-only merchant portal opened by signed link',
       'One Go binary with templates and assets embedded, PostgreSQL, CI, and a demo seed spread over 30 days so every screen looks real',
     ],
     result: `
-      A working prototype that runs the whole money cycle — authorise, capture,
-      webhook, settle, reserve, reconcile, charge back — against simulated
+      A working prototype that runs the whole money cycle – authorise, capture,
+      webhook, settle, reserve, reconcile, charge back – against simulated
       acquirers, with the seams (engine, router, providers, workers) already
       where the production services will be. Deliberately not built yet: real
       acquirer adapters, KYB and AML onboarding, cardholder payouts and merchant
@@ -277,30 +328,30 @@ export const projects: Project[] = [
   {
     slug: 'liquid-silk',
     title: 'Liquid Silk',
-    seoTitle: 'Liquid Silk — Interactive WebGL Shader Gallery',
+    seoTitle: 'Liquid Silk – Interactive WebGL Shader Gallery',
     own: true,
     category: 'Apps',
     layout: 'landscape',
     tech: ['WebGL', 'GLSL shaders', 'Web Audio', 'Zero dependencies'],
     services: ['web-platforms'],
-    description: 'Interactive WebGL gallery of fourteen pointer-reactive scenes — liquid gold, a solar eclipse, ion storms, a living map — each with its own generative soundtrack. One HTML file, no dependencies, no build step.',
-    metaDescription: 'Fourteen pointer-reactive WebGL scenes with generative Web Audio in one dependency-free HTML file — shader lighting, particles and adaptive quality.',
+    description: 'Interactive WebGL gallery of fourteen pointer-reactive scenes – liquid gold, a solar eclipse, ion storms, a living map – each with its own generative soundtrack. One HTML file, no dependencies, no build step.',
+    metaDescription: 'Fourteen pointer-reactive WebGL scenes with generative Web Audio in one dependency-free HTML file – shader lighting, particles and adaptive quality.',
     challenge: `
       Show what a browser can do with nothing but a fragment shader: fourteen
       distinct scenes that react to every pointer movement, sound that is
       synthesised live rather than played from files, and all of it tuned for
-      a trackpad — pinch, two-finger scroll, force click — while holding 60 fps
+      a trackpad – pinch, two-finger scroll, force click – while holding 60 fps
       on a Retina display and not going black when the GPU drops the context.
     `,
     solution: [
       'Fourteen fragment-shader scenes on pure WebGL 1, sharing one input pipeline: pointer trail, ripples, hue, flow direction and zoom',
-      'Scene-specific optics — specular lighting from the cursor, chromatic dispersion on glass edges, ray-marched light shafts, thin-film iridescence, gravitational lensing',
+      'Scene-specific optics – specular lighting from the cursor, chromatic dispersion on glass edges, ray-marched light shafts, thin-film iridescence, gravitational lensing',
       'A CPU particle scene with 3 000 bodies: attraction, swirl forces and shockwave impulses rendered as additive point sprites',
-      'Generative sound in Web Audio with zero audio files — every scene gets its own drone chord, wind colour and pluck voice; wind follows pointer speed, pitch follows the hue dial',
+      'Generative sound in Web Audio with zero audio files – every scene gets its own drone chord, wind colour and pluck voice; wind follows pointer speed, pitch follows the hue dial',
       'Trackpad-first controls: two-finger scroll shifts palette and rotates flow, pinch zooms, click sends a shockwave, force click dimples the scene; touch equivalents on phones',
-      'Adaptive quality — a frame-time average scales render resolution so heavy scenes hold 60 fps, deep idle halves the frame rate to save battery, DPR capped at 2',
+      'Adaptive quality – a frame-time average scales render resolution so heavy scenes hold 60 fps, deep idle halves the frame rate to save battery, DPR capped at 2',
       'Survives GPU context loss by rebuilding programs and buffers on restore; respects prefers-reduced-motion',
-      'Custom cursor with difference blend, scene rail, per-scene hero titles, film grain, vignette and a filmic tone curve — all in a single dependency-free HTML file',
+      'Custom cursor with difference blend, scene rail, per-scene hero titles, film grain, vignette and a filmic tone curve – all in a single dependency-free HTML file',
     ],
     result: `
       A screensaver-grade WebGL piece that opens from a single file in any
@@ -323,7 +374,7 @@ export const projects: Project[] = [
   {
     slug: 'agency-crm',
     title: 'Web Studio CRM',
-    seoTitle: 'Custom CRM for a Web Studio — Case Study',
+    seoTitle: 'Custom CRM for a Web Studio – Case Study',
     updated: '2026-10-02',
     own: true,
     category: 'Apps',
@@ -331,7 +382,7 @@ export const projects: Project[] = [
     layout: 'landscape',
     tech: ['Next.js', 'React', 'TypeScript', 'Supabase', 'PostgreSQL', 'Tailwind CSS', 'Row-level security', 'Email automation', 'PDF generation', 'LLM integration'],
     services: ['web-platforms', 'ai', 'crm'],
-    description: 'CRM built for a web development company — cold-call lists, a stage-guided sales pipeline, projects with kanban and client portal, agreements and acceptance acts as PDF, invoicing through the accounting SaaS, email tracking and a shared calendar.',
+    description: 'CRM built for a web development company – cold-call lists, a stage-guided sales pipeline, projects with kanban and client portal, agreements and acceptance acts as PDF, invoicing through the accounting SaaS, email tracking and a shared calendar.',
     metaDescription: 'Custom CRM for a web studio: cold-call lists, stage-guided pipeline, projects with client portal, PDF agreements, recurring invoicing and AI writing help.',
     challenge: `
       A small web studio runs on the same few people doing sales, delivery and
@@ -343,7 +394,7 @@ export const projects: Project[] = [
       bending the process to the tool.
     `,
     solution: [
-      'Pre-lead lists for cold calling — status per company, callbacks, comments, one-click conversion into a lead',
+      'Pre-lead lists for cold calling – status per company, callbacks, comments, one-click conversion into a lead',
       'Sales pipeline with enforced stage transitions and stage guides: scripts, checklists and tips shown at the stage where they apply, lost reasons required on the way out',
       'Lead workspace: contacts with multiple phones, call log with outcomes, follow-ups, a requirements questionnaire the client can fill via a signed link, activity history',
       'Projects with a task kanban, checklists, comments with @mentions, files, encrypted credentials and support items; badge counts served by one database function',
@@ -352,12 +403,12 @@ export const projects: Project[] = [
       'Monthly billing plans that issue and email recurring invoices unattended, resumable if a run fails, double-billing prevented by a database constraint',
       'Email: templates, scheduled sends, open and reply tracking through an inbox poller, unsubscribe handling; shared calendar synced with Google',
       'Reports on pipeline, revenue and team activity; notifications, news feed and a rich-text editor that keeps pasted formatting from Word and Docs',
-      'AI writing helper on the user\'s own API key — Gemini, Claude, GPT or Llama on Groq, model picked per user — that improves, formalises, shortens or translates (EN/RU) lead notes, call logs, comments and task descriptions, following a custom tone prompt and keeping the formatting',
+      'AI writing helper on the user\'s own API key – Gemini, Claude, GPT or Llama on Groq, model picked per user – that improves, formalises, shortens or translates (EN/RU) lead notes, call logs, comments and task descriptions, following a custom tone prompt and keeping the formatting',
       'Multi-tenant from day one: organisations with owner and manager roles, row-level security on every table, credentials encrypted at rest',
     ],
     result: `
-      The studio's whole operating loop — find, call, qualify, build, bill,
-      support — lives in one app that mirrors how the team actually works. New
+      The studio's whole operating loop – find, call, qualify, build, bill,
+      support – lives in one app that mirrors how the team actually works. New
       staff learn the sales method from the stage guides instead of a wiki,
       recurring invoices go out without anyone remembering, and every client
       document comes from a template rather than a copied file.
@@ -374,18 +425,18 @@ export const projects: Project[] = [
 
   {
     slug: 'overline-gcc',
-    title: 'Overline — Dubai & GCC',
-    seoTitle: 'Overline GCC — Arabic B2B Shop for Dubai',
+    title: 'Overline – Dubai & GCC',
+    seoTitle: 'Overline GCC – Arabic B2B Shop for Dubai',
     updated: '2026-09-17',
     category: 'Commerce',
     tech: ['Next.js', 'TypeScript', 'PostgreSQL', 'Arabic RTL layout', 'Multilingual (AR/EN/RU)', 'Custom admin panel', 'PDF generation', 'Docker'],
     services: ['web', 'web-platforms', 'ecommerce', 'multilingual'],
-    description: 'Arabic-language catalogue and partner shop for Overline in the UAE — Italian aesthetic equipment sold from Business Bay, Dubai, with a native right-to-left layout, prices in dirhams, UAE tax invoices and WhatsApp straight to the Dubai team.',
+    description: 'Arabic-language catalogue and partner shop for Overline in the UAE – Italian aesthetic equipment sold from Business Bay, Dubai, with a native right-to-left layout, prices in dirhams, UAE tax invoices and WhatsApp straight to the Dubai team.',
     metaDescription: 'Arabic right-to-left catalogue and B2B partner shop for Overline in Dubai: prices in AED, UAE tax invoices, UAE legal texts and AR/EN/RU content.',
     challenge: `
       Arbidora Medical Trading, Overline's official distributor for the UAE and
       the Gulf, runs from Business Bay in Dubai and needed what the Baltic site
-      already had — the full device catalogue, iSol cosmetics and a partner shop —
+      already had – the full device catalogue, iSol cosmetics and a partner shop –
       for clinics that read Arabic, pay in dirhams, invoice under UAE VAT and
       reach their suppliers on WhatsApp. A translated copy would have become a
       second codebase drifting away from the first, and simply mirroring the
@@ -394,13 +445,13 @@ export const projects: Project[] = [
     `,
     solution: [
       'One codebase, a second market: a region preset switches company, currency, VAT rate, time zone, languages and legal texts, and the Dubai site runs as its own instance with its own database and media storage',
-      'Arabic as a first-class language rather than a toggle — a right-to-left layout built on logical CSS properties, mirrored arrows and menus, IBM Plex Sans Arabic and El Messiri typefaces',
+      'Arabic as a first-class language rather than a toggle – a right-to-left layout built on logical CSS properties, mirrored arrows and menus, IBM Plex Sans Arabic and El Messiri typefaces',
       'Bidirectional text handled line by line: phone numbers, prices, addresses and Latin model names keep their own direction inside Arabic text',
       'All 52 devices and the cosmetics range described in Arabic, English and Russian, with transactional emails in each language',
-      'Prices in AED and invoices under UAE rules — 5% VAT, the distributor\'s TRN turning the PDF into a Tax Invoice, dates on Dubai time and a separate numbering series',
+      'Prices in AED and invoices under UAE rules – 5% VAT, the distributor\'s TRN turning the PDF into a Tax Invoice, dates on Dubai time and a separate numbering series',
       'Privacy policy, terms and cookie policy written for UAE law in all three languages; GCC countries, trade licence and TRN at partner registration',
       'Partner-only prices and ordering: a clinic registers, the distributor approves it, and only then do prices, cart and checkout open',
-      'WhatsApp button and contacts routed to the Dubai office, with a Business Bay map on the contacts page — the channel Gulf clients actually use',
+      'WhatsApp button and contacts routed to the Dubai office, with a Business Bay map on the contacts page – the channel Gulf clients actually use',
       'Region-specific share card and an English admin panel the distributor\'s team runs without a developer',
     ],
     result: `
@@ -424,13 +475,13 @@ export const projects: Project[] = [
 
   {
     slug: 'overline-baltics',
-    title: 'Overline — Baltics',
-    seoTitle: 'Overline — B2B Beauty Equipment Shop, Baltics',
+    title: 'Overline – Baltics',
+    seoTitle: 'Overline – B2B Beauty Equipment Shop, Baltics',
     updated: '2026-09-17',
     category: 'Commerce',
     tech: ['Next.js', 'TypeScript', 'PostgreSQL', 'Drizzle ORM', 'Docker', 'Custom admin panel', 'PDF generation', 'Email automation', 'Multilingual (LV/RU/EN)'],
     services: ['web', 'web-platforms', 'ecommerce', 'multilingual'],
-    description: 'Catalogue and B2B partner shop for Overline, the Milan maker of aesthetic cosmetology equipment, in Latvia and Lithuania — 52 devices in six lines, iSol professional cosmetics at partner-only prices, orders and VAT-correct invoices across the EU.',
+    description: 'Catalogue and B2B partner shop for Overline, the Milan maker of aesthetic cosmetology equipment, in Latvia and Lithuania – 52 devices in six lines, iSol professional cosmetics at partner-only prices, orders and VAT-correct invoices across the EU.',
     metaDescription: 'B2B catalogue and partner shop for Overline in Latvia and Lithuania: 52 devices, partner-only cosmetics prices, stock and VIES-checked EU invoices.',
     challenge: `
       SIA Beauty Equipment represents Overline in Latvia and Lithuania and sells
@@ -441,13 +492,13 @@ export const projects: Project[] = [
       orders in three languages without calling a developer.
     `,
     solution: [
-      'Device catalogue of 52 Overline machines in six lines — Infinity, Elite, Elite+, Xilia, Exential and Smart — filterable by line, by application (face, body, hair removal) and by new arrivals, plus accessories and training pages',
+      'Device catalogue of 52 Overline machines in six lines – Infinity, Elite, Elite+, Xilia, Exential and Smart – filterable by line, by application (face, body, hair removal) and by new arrivals, plus accessories and training pages',
       'Device pages with photo galleries, key features, embedded video and downloadable PDF brochures',
       'iSol Beauty and O\'Care cosmetics with brand, category and offer filters; prices, cart and ordering unlock only for partners the admin has approved',
       'Stock reserved when an order is placed and returned if it is cancelled, "New" and "Sale" flags, and a volume discount on three or more identical items set in the admin',
       'PDF invoices with yearly numbering; partners elsewhere in the EU get zero-rated reverse-charge invoices once their VAT number is confirmed by the European Commission\'s VIES service, and the cart\'s VAT breakdown matches the invoice to the cent',
       'Admin panel the client runs alone: devices, products and brands in three languages, partner approval and CSV export, order statuses, editable email templates, contacts, company details and About page figures',
-      'About page built for trust — the chain from the Milan factory to the salon, how the work is done, client clinics, manufacturer facts, FAQ and company details',
+      'About page built for trust – the chain from the Milan factory to the salon, how the work is done, client clinics, manufacturer facts, FAQ and company details',
       'Latvian, Russian and English with canonical and hreflang on every page, a sitemap with language alternates and share images for each device and product',
       'Layered parallax hero; self-hosted in Docker with PostgreSQL, media and database backups in Cloudflare R2, and transactional email through Resend',
     ],
@@ -474,7 +525,7 @@ export const projects: Project[] = [
   {
     slug: 'teahouse-news-bot',
     title: 'TEAHOUSE News Bot',
-    seoTitle: 'TEAHOUSE — AI Fintech News Digest Bot',
+    seoTitle: 'TEAHOUSE – AI Fintech News Digest Bot',
     updated: '2026-10-02',
     category: 'Apps',
     layout: 'landscape',
@@ -486,19 +537,19 @@ export const projects: Project[] = [
       The TEAHOUSE community runs TH NEWS POST, a Telegram channel with a weekly
       fintech digest. Every issue means reading a dozen news sites, picking the
       stories that matter, writing a dozen headlines in the channel's format,
-      finding a cover and posting on time — every single week. The brief was to
+      finding a cover and posting on time – every single week. The brief was to
       automate that routine without handing the channel over to a model: the
       editor keeps the last word, the AI must never invent a story or a link,
       and every post has to fit Telegram's formatting and length limits.
     `,
     solution: [
-      'News harvested from nine sources — Finextra, The Paypers, Finance Magnates, CoinDesk, Latvijas Banka and others — via RSS, sitemaps or page parsing; paste any URL and the bot detects the feed type itself',
+      'News harvested from nine sources – Finextra, The Paypers, Finance Magnates, CoinDesk, Latvijas Banka and others – via RSS, sitemaps or page parsing; paste any URL and the bot detects the feed type itself',
       'Duplicates dropped by content hash, old articles pruned on a schedule, and every source weighted so stronger outlets rank higher',
       'AI editor in three passes: it puts each article into a category, scores it 0–100 with a one-line reason against editorial criteria the client writes in plain words, then writes the digest from the best-scored stories',
-      'Hallucination guard: the model refers to stories by id, never by URL — the server substitutes the real links and drops any line whose link it cannot verify',
-      'Provider-agnostic text AI — Groq (Llama, GPT-OSS), Anthropic, OpenAI or Google Gemini — switched in settings, with a connection test',
+      'Hallucination guard: the model refers to stories by id, never by URL – the server substitutes the real links and drops any line whose link it cannot verify',
+      'Provider-agnostic text AI – Groq (Llama, GPT-OSS), Anthropic, OpenAI or Google Gemini – switched in settings, with a connection test',
       'Covers from a photo library sorted by category, or generated by AI through Pollinations (Flux), Cloudflare Workers AI, Google Imagen or fal.ai',
-      'Every Sunday the bot collects the week and builds a draft; the editor gets a preview in Telegram and publishes with one tap — now, in the default Monday-morning slot or at any time — with an optional heads-up before it goes out',
+      'Every Sunday the bot collects the week and builds a draft; the editor gets a preview in Telegram and publishes with one tap – now, in the default Monday-morning slot or at any time – with an optional heads-up before it goes out',
       '"Tea posts": standalone posts the AI writes in the channel’s own voice from a one-line topic, with a generated cover',
       'Telegram-native output: MarkdownV2 escaped automatically, captions and messages kept inside the 1024 / 4096-character limits, link previews instead of bare URLs',
       'Web admin with a health dashboard, pipeline and calendar, articles with their AI scores, sources, photo library, channel-reaction analytics and an operator guide in Russian',
@@ -509,7 +560,7 @@ export const projects: Project[] = [
       Putting the weekly digest together now comes down to reviewing a draft and
       one tap in Telegram: on Sunday the bot collects and ranks the week's fintech
       news, and by Monday morning the issue is on the channel. Editorial control
-      stays with a person — the criteria are plain text the client edits, every
+      stays with a person – the criteria are plain text the client edits, every
       score comes with its reason, and the model cannot put an invented story or
       link on the channel.
     `,
@@ -527,11 +578,11 @@ export const projects: Project[] = [
   {
     slug: 'bodybar',
     title: 'BodyBar',
-    seoTitle: 'BodyBar — Fitness Membership Platform',
+    seoTitle: 'BodyBar – Fitness Membership Platform',
     category: 'Commerce',
     tech: ['Next.js', 'React', 'Framer Motion', 'Online payments', 'Custom admin panel'],
     services: ['web-platforms', 'ecommerce', 'payments'],
-    description: 'Membership platform for the BodyBar method — barre, stretching and women’s plastique — with protected video courses, online payments and an admin panel the client runs alone.',
+    description: 'Membership platform for the BodyBar method – barre, stretching and women’s plastique – with protected video courses, online payments and an admin panel the client runs alone.',
     metaDescription: 'Membership platform for the BodyBar barre and stretching method: protected video courses, online payments and an admin panel the client runs alone.',
     challenge: `
       Create a premium digital experience that captures the elegance and energy
@@ -548,7 +599,7 @@ export const projects: Project[] = [
     ],
     result: `
       A beautifully crafted platform that embodies BodyBar's philosophy of
-      confidence, energy and harmony — giving clients a seamless experience
+      confidence, energy and harmony – giving clients a seamless experience
       from discovery to booking, while keeping content secure and easy to manage.
     `,
     image: '/projects/covers/bodybar.webp?v=4',
@@ -565,21 +616,21 @@ export const projects: Project[] = [
   {
     slug: 'lepicur',
     title: 'Lepicur',
-    seoTitle: 'Lepicur — Luxury Tableware E-commerce',
+    seoTitle: 'Lepicur – Luxury Tableware E-commerce',
     category: 'Commerce',
     tech: ['WordPress', 'WooCommerce'],
     services: ['web', 'ecommerce'],
-    description: 'Luxury crystal tableware and home interior boutique — Baccarat, Christofle, Daum, Lalique and Bernardaud — in a design-led storefront built for slow, considered browsing.',
-    metaDescription: 'Luxury tableware boutique on WooCommerce — Baccarat, Christofle, Lalique — with brand-first browsing and a fast catalogue of thousands of pieces.',
+    description: 'Luxury crystal tableware and home interior boutique – Baccarat, Christofle, Daum, Lalique and Bernardaud – in a design-led storefront built for slow, considered browsing.',
+    metaDescription: 'Luxury tableware boutique on WooCommerce – Baccarat, Christofle, Lalique – with brand-first browsing and a fast catalogue of thousands of pieces.',
     challenge: `
-      Lepicur sells the most demanding brands in tableware — Baccarat, Lalique,
-      Daum, Christofle, Bernardaud — to buyers who expect the online boutique to
+      Lepicur sells the most demanding brands in tableware – Baccarat, Lalique,
+      Daum, Christofle, Bernardaud – to buyers who expect the online boutique to
       feel like the physical one. The site had to carry that positioning while
       still being a working store: fast, searchable, with a catalogue running
       into thousands of pieces.
     `,
     solution: [
-      'Brand-led navigation and a brands section — customers here shop by house first, category second',
+      'Brand-led navigation and a brands section – customers here shop by house first, category second',
       'Restrained visual language: generous white space, editorial photography, a hero that sets tone rather than sells',
       'Top products and new arrivals rows, wishlist and product comparison for considered purchases',
       'Interior projects section that shows the pieces in situ and supports the studio\'s design work',
@@ -589,7 +640,7 @@ export const projects: Project[] = [
     result: `
       A boutique that reads as luxury and works as a store: brand-first
       browsing, considered-purchase tools and a catalogue that stays fast under
-      thousands of products — with the client managing every collection
+      thousands of products – with the client managing every collection
       themselves.
     `,
     image: '/projects/covers/lepicur.webp?v=4',
@@ -607,25 +658,25 @@ export const projects: Project[] = [
 
   {
     slug: 'institut-de-francais-nice',
-    title: 'Institut de Français — Nice',
-    seoTitle: 'Institut de Français Nice — School Website',
+    title: 'Institut de Français – Nice',
+    seoTitle: 'Institut de Français Nice – School Website',
     category: 'Websites',
     tech: ['WordPress', 'WooCommerce', 'Multilingual'],
     services: ['web', 'multilingual'],
-    description: 'Site for the Institut de Français language school in Nice — immersive programme structure, daily schedules and pricing by course length, with enrolment handled online.',
+    description: 'Site for the Institut de Français language school in Nice – immersive programme structure, daily schedules and pricing by course length, with enrolment handled online.',
     metaDescription: 'Website for the Institut de Français in Nice: programme lengths, daily schedule, transparent fees and online enrolment for an immersion French school.',
     challenge: `
       The Institut de Français is a world-famous immersion school; the new Nice
       branch needed a site that sells a four-week total-immersion method to
       international students, explains a dense daily schedule and three
-      programme lengths, and takes enrolments online — in a market where the
+      programme lengths, and takes enrolments online – in a market where the
       school's reputation, not price, is the argument.
     `,
     solution: [
       'Programme structure made comparable at a glance: 2, 3 and 4 weeks (60, 90 and 120 hours) with what each includes',
       'Daily schedule laid out as mornings (expert-led classes and repeater sessions) and afternoons (animated learning sessions), so applicants see the intensity before they apply',
       'Transparent pricing per programme length, with what is and is not included',
-      'Video hero and a location section that leans on the setting — a few steps from the Grand Hôtel, the Coulée Verte and the old town',
+      'Video hero and a location section that leans on the setting – a few steps from the Grand Hôtel, the Coulée Verte and the old town',
       'WooCommerce-backed application flow so enrolment and payment happen on the site',
       'Live Instagram feed and links to Facebook, Instagram and TikTok to show the school in session',
       'Multilingual WordPress build the school\'s team updates without a developer',
@@ -651,37 +702,37 @@ export const projects: Project[] = [
 
   {
     slug: 'institut-de-francais-villefranche',
-    title: 'Institut de Français — Villefranche',
-    seoTitle: 'Institut de Français — Six-Language Website',
+    title: 'Institut de Français – Villefranche',
+    seoTitle: 'Institut de Français – Six-Language Website',
     updated: '2026-09-04',
     category: 'Websites',
     tech: ['WordPress', 'WooCommerce', 'Multilingual'],
     services: ['web', 'multilingual'],
-    description: 'Website of the original Institut de Français in Villefranche-sur-Mer — a total-immersion French school with 55 years of history: method, eight levels, daily schedule, fees, accommodation and online enrolment, in six languages.',
+    description: 'Website of the original Institut de Français in Villefranche-sur-Mer – a total-immersion French school with 55 years of history: method, eight levels, daily schedule, fees, accommodation and online enrolment, in six languages.',
     metaDescription: 'Six-language website of the Institut de Français, a total-immersion French school: method, levels, fees, accommodation and online enrolment.',
     challenge: `
       The Institut de Français has taught French by total immersion on the
       Riviera for more than 55 years, with press coverage and decades of
       testimonials to show for it. Its site had to carry that reputation to an
       international audience while answering every practical question a
-      student asks before committing four weeks and €5,800 — method, levels, a
-      typical day, meals, accommodation, calendar, even the weather — in the
+      student asks before committing four weeks and €5,800 – method, levels, a
+      typical day, meals, accommodation, calendar, even the weather – in the
       student's own language, and take the application online.
     `,
     solution: [
-      'Programme built around the three intensive formats — 4 weeks / 160 h, 3 weeks / 120 h, 2 weeks / 80 h — with fees stated openly rather than on request',
+      'Programme built around the three intensive formats – 4 weeks / 160 h, 3 weeks / 120 h, 2 weeks / 80 h – with fees stated openly rather than on request',
       'The method explained the way the school teaches it: small groups, language laboratory and practical sessions, role plays, films and songs, continuous speaking, individual correction of characteristic errors, eight levels',
       'Everything a student wants to know before booking: daily schedule and meals, recreation and weather, teachers, the location in Villefranche-sur-Mer, accommodation, calendar',
       'Proof before the pitch: The New York Times and TIME coverage, Google reviews and testimonials, an Instagram feed straight from the classroom',
       'Application form and online enrolment on WooCommerce, plus newsletter capture',
-      'Six languages — English, Russian, Ukrainian, German, Italian, Spanish — with hreflang so each market lands on its own version',
+      'Six languages – English, Russian, Ukrainian, German, Italian, Spanish – with hreflang so each market lands on its own version',
       'Cross-promotion of the new Nice school from the header, and a blog and FAQ aimed at the long-tail searches: learn French in France, French immersion courses',
     ],
     result: `
       A site that reads like the institution it represents: a prospective
       student can compare the three programmes, see what a day looks like,
       check fees and dates, read what the press and former students said, and
-      apply — without a single email — in any of six languages. It also became
+      apply – without a single email – in any of six languages. It also became
       the launch pad for the school's second campus in Nice.
     `,
     image: '/projects/covers/institut-de-francais-villefranche.webp?v=4',
@@ -700,11 +751,11 @@ export const projects: Project[] = [
   {
     slug: 'madsword-studios',
     title: 'MadSword Studios',
-    seoTitle: 'MadSword Studios — Game Studio Website',
+    seoTitle: 'MadSword Studios – Game Studio Website',
     updated: '2026-10-02',
     category: 'Websites',
     services: ['web'],
-    description: 'Studio site for a mobile and VR game developer — a growing catalogue of iOS, Android and browser titles from TowerHex to Rigglebox VR, plus partnership and hiring sections.',
+    description: 'Studio site for a mobile and VR game developer – a growing catalogue of iOS, Android and browser titles from TowerHex to Rigglebox VR, plus partnership and hiring sections.',
     metaDescription: 'Website for a mobile and VR game studio: a filterable catalogue of iOS, Android and browser titles, plus partnership and hiring sections.',
     challenge: `
       Showcase a game development studio's extensive portfolio and technical expertise
@@ -713,7 +764,7 @@ export const projects: Project[] = [
     `,
     solution: [
       'Comprehensive game portfolio showcase with filtering by platform',
-      'The studio’s track record put up front — 160+ games shipped and 20M+ downloads',
+      'The studio’s track record put up front – 160+ games shipped and 20M+ downloads',
       'Their 8+ years in AAA mobile, VR and multiplayer work presented as the core of the pitch',
       'Expertise in performance optimization, game servers, payments and cross-platform development',
       'Clear presentation of studio capabilities and services',
@@ -740,10 +791,10 @@ export const projects: Project[] = [
   {
     slug: 'sensora',
     title: 'Sensora',
-    seoTitle: 'Sensora — Cyber-Security Company Website',
+    seoTitle: 'Sensora – Cyber-Security Company Website',
     category: 'Websites',
     services: ['web'],
-    description: 'Site for a Latvian cyber-security company — IT security services, cyber strategy, penetration testing and a security education platform, framed for a corporate buyer.',
+    description: 'Site for a Latvian cyber-security company – IT security services, cyber strategy, penetration testing and a security education platform, framed for a corporate buyer.',
     metaDescription: 'Website for a Latvian cyber-security company: security services, penetration testing and a security education platform, written for corporate buyers.',
     challenge: `
       Build trust and credibility for a cybersecurity services provider while
@@ -777,11 +828,11 @@ export const projects: Project[] = [
   {
     slug: 'imun',
     title: 'Imun',
-    seoTitle: 'Imun — Payment Gateway Marketing Site',
+    seoTitle: 'Imun – Payment Gateway Marketing Site',
     category: ['Websites', 'Fintech'] ,
     tech: ['React', 'Vite'],
     services: ['web', 'consulting', 'payments'],
-    description: 'Marketing site for a payment gateway provider — open banking, online acquiring, alternative payment methods and payouts, presented with a compliance-first tone.',
+    description: 'Marketing site for a payment gateway provider – open banking, online acquiring, alternative payment methods and payouts, presented with a compliance-first tone.',
     challenge: `
       Create a professional, trustworthy online presence that communicates
       technical sophistication and security without overwhelming business clients
@@ -813,10 +864,10 @@ export const projects: Project[] = [
   {
     slug: 'ma-sunglasses',
     title: 'Ma Sunglasses',
-    seoTitle: 'Ma Sunglasses — Online Sunglasses Store',
+    seoTitle: 'Ma Sunglasses – Online Sunglasses Store',
     category: 'Commerce',
     services: ['web', 'ecommerce'],
-    description: 'Online sunglasses store built around a large catalogue — filterable browsing, clear product presentation and a checkout tuned for fast, repeat purchases.',
+    description: 'Online sunglasses store built around a large catalogue – filterable browsing, clear product presentation and a checkout tuned for fast, repeat purchases.',
     challenge: `
       Present a wide assortment of products in a clear and user-friendly way
       without overwhelming the customer.
@@ -842,10 +893,10 @@ export const projects: Project[] = [
   {
     slug: 'sunachates',
     title: 'Sunachates',
-    seoTitle: 'Sunachates — Boutique Catalogue Site',
+    seoTitle: 'Sunachates – Boutique Catalogue Site',
     category: 'Websites',
     services: ['web'],
-    description: 'Boutique catalogue site with a strong visual identity — image-led layouts, a consistent editorial rhythm and a responsive grid that keeps the products in front.',
+    description: 'Boutique catalogue site with a strong visual identity – image-led layouts, a consistent editorial rhythm and a responsive grid that keeps the products in front.',
     challenge: `
       Showcase products in a visually rich way while keeping the interface
       clean and easy to explore.
@@ -870,31 +921,31 @@ export const projects: Project[] = [
   {
     slug: 'pets-pro',
     title: 'Pets Pro',
-    seoTitle: 'Pets Pro — Multilingual WooCommerce Pet Store',
+    seoTitle: 'Pets Pro – Multilingual WooCommerce Pet Store',
     updated: '2026-10-23',
     category: 'Commerce',
     tech: ['WordPress', 'WooCommerce', 'WoodMart', 'Multilingual (EN/LV/RU)', 'Brevo', 'Meta Conversions API', 'Cloudflare'],
     services: ['web', 'ecommerce', 'multilingual', 'maintenance'],
-    description: 'Riga pet store for dogs and cats, selling across Europe in English, Latvian and Russian — 370+ products, size guides and size-range links, rule-based upsells, moderated reviews with the dog’s breed and size, and parcel-locker labels printed straight from the order.',
-    metaDescription: 'Pets Pro: WooCommerce pet store in EN, LV and RU — 370+ products, size guides, rule-based upsells, moderated reviews, parcel-locker labels from the order.',
+    description: 'Riga pet store for dogs and cats, selling across Europe in English, Latvian and Russian – 370+ products, size guides and size-range links, rule-based upsells, moderated reviews with the dog’s breed and size, and parcel-locker labels printed straight from the order.',
+    metaDescription: 'Pets Pro: WooCommerce pet store in EN, LV and RU – 370+ products, size guides, rule-based upsells, moderated reviews, parcel-locker labels from the order.',
     challenge: `
       Pets Pro started as a tidy WooCommerce storefront. As the catalogue grew
-      past 370 products — raincoats and clothing in many sizes, beds, harnesses,
-      care and hygiene — the shop had to sell in three languages across Europe,
+      past 370 products – raincoats and clothing in many sizes, beds, harnesses,
+      care and hygiene – the shop had to sell in three languages across Europe,
       help owners choose the right size without writing in, raise the average
       order, and let a small team pack and ship parcels every day. All of it on
       the existing WordPress stack, without making the site slower.
     `,
     solution: [
-      'The whole shop in English, Latvian and Russian — product names, descriptions, categories, attributes, e-mails and forms — on SitesPro Translate, our own multilingual plugin, replacing TranslatePress',
+      'The whole shop in English, Latvian and Russian – product names, descriptions, categories, attributes, e-mails and forms – on SitesPro Translate, our own multilingual plugin, replacing TranslatePress',
       'Product texts rewritten to one template (intro, features, how to use, specifications) and size guides transcribed from pictures into translated pop-ups',
       '"Looking for another size?" links between the size ranges of a model, built automatically from product names and stock',
-      'Rule-based upsells under Add to cart and cross-sells in the cart for every product — a leash and harness next to a raincoat, refills next to a holder',
+      'Rule-based upsells under Add to cart and cross-sells in the cart for every product – a leash and harness next to a raincoat, refills next to a holder',
       'Subcategory chips above the product grid, filters that survive a language switch and a colour filter only where colours exist',
       'Reviews for registered customers only, held for moderation, with the dog’s name, breed and the size bought shown next to each review',
       'Omniva, Expresspasts and Smartposti parcel-locker shipping with labels printed from the order, and a "label printer" role that lets packing staff print labels without being able to change orders',
       'Free-shipping thresholds shown on every product, and a coupon pop-up that adds subscribers to Brevo with their language, so campaigns go out in the right one',
-      'Speed work: page cache kept free of tracking cookies, self-hosted fonts, a lighter home slider, and the Meta Conversions API limited to purchases — that change alone takes 0.1–0.65 s off every uncached page',
+      'Speed work: page cache kept free of tracking cookies, self-hosted fonts, a lighter home slider, and the Meta Conversions API limited to purchases – that change alone takes 0.1–0.65 s off every uncached page',
     ],
     result: `
       A storefront that grew into a working retail system: owners find their
@@ -919,10 +970,10 @@ export const projects: Project[] = [
   {
     slug: 'on-air-emotions',
     title: 'On Air Emotions',
-    seoTitle: 'On Air Emotions — Event Agency Website',
+    seoTitle: 'On Air Emotions – Event Agency Website',
     category: 'Websites',
     services: ['web'],
-    description: 'Event agency catalogue built from modular content blocks — a flexible CMS structure that lets the team reshape their offering without touching the design.',
+    description: 'Event agency catalogue built from modular content blocks – a flexible CMS structure that lets the team reshape their offering without touching the design.',
     challenge: `
       Present events and media content in a way that feels dynamic
       but remains structured.
@@ -951,14 +1002,14 @@ export const projects: Project[] = [
   {
     slug: 'goldberg',
     title: 'Goldberg',
-    seoTitle: 'Goldberg — Dental Supplies Catalogue',
+    seoTitle: 'Goldberg – Dental Supplies Catalogue',
     category: 'Websites',
     tech: ['WordPress', 'WooCommerce', 'Multilingual'],
     services: ['web', 'multilingual'],
-    description: 'Dental supplies catalogue for a Baltic distributor — endodontics, therapy, hygiene, orthodontics, implantology and instruments, organised so doctors find parts fast.',
+    description: 'Dental supplies catalogue for a Baltic distributor – endodontics, therapy, hygiene, orthodontics, implantology and instruments, organised so doctors find parts fast.',
     challenge: `
       A dental supplies distributor sells to an audience that knows exactly what
-      it needs — a specific scaler tip, a probe, a particular brand of composite.
+      it needs – a specific scaler tip, a probe, a particular brand of composite.
       The catalogue had to stay scannable across a wide technical range and three
       Baltic markets, without turning into a wall of part numbers, and the team
       had to be able to keep it current without a developer.
@@ -991,10 +1042,10 @@ export const projects: Project[] = [
   {
     slug: 'barberly',
     title: 'Barberly',
-    seoTitle: 'Barberly — Barbershop Booking Website',
+    seoTitle: 'Barberly – Barbershop Booking Website',
     category: 'Websites',
     services: ['web'],
-    description: 'Barbershop website — classic barbering positioned as a premium experience, with services, the team, social proof and an online booking flow that works on a phone.',
+    description: 'Barbershop website – classic barbering positioned as a premium experience, with services, the team, social proof and an online booking flow that works on a phone.',
     challenge: `
       Create an elegant booking-focused website that reflects the premium
       barbershop experience while making appointment scheduling simple and intuitive.
@@ -1018,10 +1069,10 @@ export const projects: Project[] = [
   {
     slug: 'finnex',
     title: 'Finnex',
-    seoTitle: 'Finnex — Manufacturing Product Catalogue',
+    seoTitle: 'Finnex – Manufacturing Product Catalogue',
     category: 'Websites',
     services: ['web'],
-    description: 'Product catalogue for a manufacturing-focused brand — a simple visual language, fast-loading pages and navigation that keeps a wide range easy to scan.',
+    description: 'Product catalogue for a manufacturing-focused brand – a simple visual language, fast-loading pages and navigation that keeps a wide range easy to scan.',
     challenge: `
       Present industrial products in a clean and approachable manner.
     `,
@@ -1043,12 +1094,12 @@ export const projects: Project[] = [
   {
     slug: 'euc-one',
     title: 'EUC.ONE',
-    seoTitle: 'EUC.ONE — Electric Unicycle Community App',
+    seoTitle: 'EUC.ONE – Electric Unicycle Community App',
     own: true,
     category: ['Apps', 'Websites'],
     tech: ['Vite', 'Progressive Web App', 'Interactive maps'],
     services: ['web-platforms', 'multilingual'],
-    description: 'Platform for electric unicycle riders — community content, routes and model data in an installable web app built to be used on a phone, mid-ride.',
+    description: 'Platform for electric unicycle riders – community content, routes and model data in an installable web app built to be used on a phone, mid-ride.',
     challenge: `
       Electric-unicycle riders in Latvia had their community scattered across
       Telegram chats: where to charge, whether it is worth riding today, which
@@ -1058,18 +1109,18 @@ export const projects: Project[] = [
     `,
     solution: [
       'Spots map: chargers and riding spots nearby, searchable, with riders adding their own',
-      'Weather widget that turns the forecast into a riding verdict — "Dry — go ride", chance of rain — for the rider\'s city',
+      'Weather widget that turns the forecast into a riding verdict – "Dry – go ride", chance of rain – for the rider\'s city',
       'Market for wheels and gear, with listings added by riders',
       'Community gallery, training with an instructor, and an FAQ for people who have not bought their first wheel yet',
       'Range calculator built in as a tool (see the EUC Calculator case)',
-      'Installable progressive web app — Android and iOS straight from the browser, no store listing needed',
+      'Installable progressive web app – Android and iOS straight from the browser, no store listing needed',
       'Telegram login and a Telegram group link, since that is where the community already lives',
       'English and Russian interface',
     ],
     result: `
       The community's scattered knowledge now has one home that works at the
       roadside: riders check the weather verdict, find a charger, add a spot or
-      a listing, and install it like an app — all from a browser, in either
+      a listing, and install it like an app – all from a browser, in either
       language.
     `,
     image: '/projects/covers/euc-one.webp?v=4',
@@ -1087,15 +1138,15 @@ export const projects: Project[] = [
   {
     slug: 'euc-calculator',
     title: 'EUC Calculator',
-    seoTitle: 'EUC Calculator — Unicycle Range Calculator',
+    seoTitle: 'EUC Calculator – Unicycle Range Calculator',
     own: true,
     category: 'Apps',
     tech: ['Vite', 'Progressive Web App', 'Client-side calculations'],
     services: ['web-platforms'],
-    description: 'Interactive calculator for electric unicycle performance — a dark, data-first interface where inputs and results stay separated and every figure updates instantly.',
+    description: 'Interactive calculator for electric unicycle performance – a dark, data-first interface where inputs and results stay separated and every figure updates instantly.',
     challenge: `
       Range is the question every EUC buyer and rider asks, and the honest
-      answer depends on a dozen variables — rider weight, speed, tyre pressure,
+      answer depends on a dozen variables – rider weight, speed, tyre pressure,
       temperature, riding style, battery degradation. The brief was a calculator
       that takes all of them and still feels like a single screen, not a
       spreadsheet.
@@ -1104,14 +1155,14 @@ export const projects: Project[] = [
       'Wheel selection from a preset list (with a custom option for any other wheel) that pre-fills battery capacity',
       'Riding parameters as toggles: riding style, tyre type, road surface, sitting or standing',
       'Sliders for rider weight, average speed, tyre pressure and air temperature, each with unit switches (kg/lbs, km/h/mph, bar/psi, °C/°F)',
-      'Result shown two ways — expected range on a full battery and continuous ride time — with a relative range-quality indicator',
+      'Result shown two ways – expected range on a full battery and continuous ride time – with a relative range-quality indicator',
       'Every factor explained in plain language under the result, including how battery degradation is treated',
       'All calculation on the client, so results update instantly and the tool works inside the EUC.ONE progressive web app',
     ],
     result: `
       A calculator riders trust because it shows its work: move one slider and
       the range and ride time update instantly, with the assumptions written out
-      rather than hidden — and it lives inside the EUC.ONE app, where the
+      rather than hidden – and it lives inside the EUC.ONE app, where the
       decision gets made.
     `,
     image: '/projects/covers/euc-calculator.webp?v=4',
@@ -1129,22 +1180,22 @@ export const projects: Project[] = [
   {
     slug: 'ekobaltika',
     title: 'EkoBaltika',
-    seoTitle: 'EkoBaltika — Services and Tools Web Shop',
+    seoTitle: 'EkoBaltika – Services and Tools Web Shop',
     category: 'Commerce',
     tech: ['WordPress', 'WooCommerce', 'Multilingual'],
     services: ['web', 'ecommerce'],
-    description: 'Laser cleaning of metal surfaces and CNC milling for wood and polymers, plus a tools web shop — services and products in one site, serving customers across Latvia.',
+    description: 'Laser cleaning of metal surfaces and CNC milling for wood and polymers, plus a tools web shop – services and products in one site, serving customers across Latvia.',
     challenge: `
-      EkoBaltika does two different things — industrial services (laser cleaning
+      EkoBaltika does two different things – industrial services (laser cleaning
       of metal, CNC milling of wood and polymers) and retail of tools and car
-      chemistry — for customers all over Latvia. One site had to sell both
+      chemistry – for customers all over Latvia. One site had to sell both
       without confusing a workshop owner looking for a service quote with a
       hobbyist buying a wrench.
     `,
     solution: [
       'One homepage, two clear paths: services with a quick cost-estimate request, and the web shop with new arrivals and popular categories',
       'Product categories built for how customers search: tools for car repair, car chemistry, construction tools, metalworking tools',
-      'Trust block that answers the practical questions first — work across all of Latvia, pay by card or invoice, delivery or on-site pickup, help choosing',
+      'Trust block that answers the practical questions first – work across all of Latvia, pay by card or invoice, delivery or on-site pickup, help choosing',
       'Service pages for laser cleaning and CNC milling with an individual-offer request form',
       'Customer accounts with registration, and client-service hours and phone in the header',
       'Multilingual WooCommerce build the team updates independently',
@@ -1152,7 +1203,7 @@ export const projects: Project[] = [
     result: `
       Services and retail now live on one domain without getting in each other's
       way: workshops request a laser-cleaning or milling quote in a minute,
-      while shop customers browse, pay by card or invoice and pick up on site —
+      while shop customers browse, pay by card or invoice and pick up on site –
       and the team manages both from one WordPress back office.
     `,
     image: '/projects/covers/ekobaltika.webp?v=4',
@@ -1169,23 +1220,23 @@ export const projects: Project[] = [
   {
     slug: 'bullu-laivas',
     title: 'Buļļu Laivas',
-    seoTitle: 'Buļļu Laivas — SUP Shop, Rentals and Events',
+    seoTitle: 'Buļļu Laivas – SUP Shop, Rentals and Events',
     category: 'Commerce',
     tech: ['WordPress', 'WooCommerce', 'Multilingual'],
     services: ['web', 'ecommerce'],
-    description: 'SUP and watersports shop — boards, paddles, wetsuits, clothing and gift cards, with a catalogue built for a seasonal range that turns over fast every summer.',
+    description: 'SUP and watersports shop – boards, paddles, wetsuits, clothing and gift cards, with a catalogue built for a seasonal range that turns over fast every summer.',
     challenge: `
       Buļļu Laivas is three businesses in one: Latvia's widest SUP board shop, a
       rental fleet (SUP, kayaks, jet skis, e-foil, motorboats) and a calendar of
       guided water events. The site had to sell boards, take rental bookings and
-      fill event dates — all in a season that lasts a few months, on a phone, on
+      fill event dates – all in a season that lasts a few months, on a phone, on
       the beach.
     `,
     solution: [
       'Shop-first homepage with the current sale, brand rows (Starboard, Shark, Gladiator, Aquatone, Yoloboard) and a "buy SUP" grid',
-      'Rental section with per-hour pricing for every craft — SUP, jet ski, boats and kayaks, catamaran, e-foil, motorboats',
+      'Rental section with per-hour pricing for every craft – SUP, jet ski, boats and kayaks, catamaran, e-foil, motorboats',
       'Events and corporate events with a calendar: sunrise SUP, river trips, group outings',
-      'Guides that shorten the sales conversation — SUP board types and a "which size board should I choose" article, with "try before you buy" as the pitch',
+      'Guides that shorten the sales conversation – SUP board types and a "which size board should I choose" article, with "try before you buy" as the pitch',
       'Delivery rules in the top bar (free in Latvia above a threshold), gift cards, customer accounts',
       'Mobile layout with a persistent shop / cart / account bar, since most traffic arrives from the beach',
       'Multilingual WooCommerce catalogue the team restocks every spring',
@@ -1216,7 +1267,7 @@ export const projects: Project[] = [
   {
     slug: 'offshore-license',
     title: 'Offshore License',
-    seoTitle: 'Offshore License — Corporate Services Website',
+    seoTitle: 'Offshore License – Corporate Services Website',
     updated: '2026-10-02',
     category: 'Fintech',
     tech: ['Bitrix', 'Multilingual'],
@@ -1256,11 +1307,11 @@ export const projects: Project[] = [
   {
     slug: 'wellton',
     title: 'Wellton',
-    seoTitle: 'Wellton — Spa Gift Card Shop',
+    seoTitle: 'Wellton – Spa Gift Card Shop',
     category: 'Commerce',
     tech: ['WordPress', 'WooCommerce', 'Multilingual'],
     services: ['web', 'ecommerce'],
-    description: 'Gift card shop for Wellton Hotels & Spa in Riga — SPA zones, massages and memberships sold as vouchers, with a purchase flow that still feels like giving a gift.',
+    description: 'Gift card shop for Wellton Hotels & Spa in Riga – SPA zones, massages and memberships sold as vouchers, with a purchase flow that still feels like giving a gift.',
     challenge: `
       Create an elegant and user-friendly platform for selling premium wellness
       vouchers that balances the luxurious brand identity with straightforward
@@ -1296,12 +1347,12 @@ export const projects: Project[] = [
   {
     slug: 'window-pros',
     title: 'Bay Area Window Pros',
-    seoTitle: 'Bay Area Window Pros — Window Dealer Website',
+    seoTitle: 'Bay Area Window Pros – Window Dealer Website',
     updated: '2026-10-02',
     category: 'Websites',
     tech: ['OctoberCMS', 'Laravel'],
     services: ['web'],
-    description: 'Window and door replacement across the Bay Area — a factory-authorised dealer’s catalogue by brand, material and style, with financing options and free estimates.',
+    description: 'Window and door replacement across the Bay Area – a factory-authorised dealer’s catalogue by brand, material and style, with financing options and free estimates.',
     challenge: `
       Build trust and credibility for a service-based business while showcasing
       extensive product variety, manufacturer partnerships, and installation expertise
@@ -1315,7 +1366,7 @@ export const projects: Project[] = [
       'Custom design approach meeting specific project requirements',
       'HOA and city approval assistance for compliance',
       'Clear 4-step process from quote to project completion',
-      'The company’s own numbers as proof — 5,000+ jobs and 45,000+ windows installed',
+      'The company’s own numbers as proof – 5,000+ jobs and 45,000+ windows installed',
     ],
     result: `
       A professional service website that effectively communicates expertise and
@@ -1334,7 +1385,7 @@ export const projects: Project[] = [
   {
     slug: 'senso-projects',
     title: 'Senso Projects',
-    seoTitle: 'Senso Projects — Interior Design Website',
+    seoTitle: 'Senso Projects – Interior Design Website',
     category: 'Websites',
     tech: ['React', 'Vite'],
     services: ['web'],
@@ -1371,12 +1422,12 @@ export const projects: Project[] = [
   {
     slug: 'reppy',
     title: 'Reppy',
-    seoTitle: 'Reppy — Offline-first Workout Tracker',
+    seoTitle: 'Reppy – Offline-first Workout Tracker',
     own: true,
     category: 'Apps',
     tech: ['Mobile app', 'Offline-first architecture', 'Cross-device sync'],
     services: ['web-platforms'],
-    description: 'Free, offline-first workout tracker that puts you in control. Track exercises, sets, reps, and weights — even without internet.',
+    description: 'Free, offline-first workout tracker that puts you in control. Track exercises, sets, reps, and weights – even without internet.',
     challenge: `
       Most fitness apps are bloated with ads, require constant internet connection,
       and lock basic features behind paywalls. Users lose their workout data when
@@ -1386,14 +1437,14 @@ export const projects: Project[] = [
       'Offline-first architecture for uninterrupted training anywhere',
       'Track exercises, sets, reps, and weights without internet',
       'Share workouts with friends and view detailed progress charts',
-      'Export your data anytime — you own your fitness history',
+      'Export your data anytime – you own your fitness history',
       'No ads, no subscriptions, no data selling',
       'Cross-device sync when online, always available offline',
     ],
     result: `
       A clean, fast fitness companion that works anywhere. Your data syncs across
       devices when online, stays available when offline, and belongs to you.
-      Train smarter, track progress, and stay motivated — completely free.
+      Train smarter, track progress, and stay motivated – completely free.
     `,
     image: '/projects/covers/reppy.webp?v=4',
     images: [
@@ -1409,12 +1460,12 @@ export const projects: Project[] = [
   {
     slug: 'balticaqua',
     title: 'Baltic Aqua',
-    seoTitle: 'Baltic Aqua — Water Treatment Website',
+    seoTitle: 'Baltic Aqua – Water Treatment Website',
     updated: '2026-10-02',
     category: 'Websites',
     tech: ['Next.js', 'React', 'Multilingual'],
     services: ['web', 'multilingual'],
-    description: 'Kinetico water treatment systems for homes and businesses in Latvia — softeners, drinking water filters and full filtration, sold with installation and consultation.',
+    description: 'Kinetico water treatment systems for homes and businesses in Latvia – softeners, drinking water filters and full filtration, sold with installation and consultation.',
     challenge: `
       Establish a strong digital presence for a well-established water treatment
       company, clearly communicating decades of expertise and a wide range of

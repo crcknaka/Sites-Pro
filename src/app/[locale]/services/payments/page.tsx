@@ -11,7 +11,7 @@ export const metadata: Metadata = pageMetadata({
   alternate: null,
   title: 'Payment Systems & Fintech Development',
   description:
-    'Payment gateway cores, double-entry ledgers, checkout integration and accounting software — by a team that shipped a gateway prototype and runs an accounting SaaS.',
+    'Payment gateway cores, double-entry ledgers, checkout integration and accounting software – by a team that shipped a gateway prototype and runs an accounting SaaS.',
   path: service.path,
   image: false, // opengraph-image.tsx in this folder
 });
@@ -26,7 +26,7 @@ const config: ServiceLandingConfig = {
   title: 'Payment systems and fintech products',
   titleAccent: 'from people who have built them',
   intro:
-    'We built the core of a white-label payment gateway — state machine, double-entry ledger, acquirer routing, settlements — and we run our own accounting SaaS that files tax returns with the Latvian tax office. That is the experience we bring to your payment flow, ledger or fintech product.',
+    'We built the core of a white-label payment gateway – state machine, double-entry ledger, acquirer routing, settlements – and we run our own accounting SaaS that files tax returns with the Latvian tax office. That is the experience we bring to your payment flow, ledger or fintech product.',
   flagship: 'payment-gateway',
 
   pointsTitle: 'What we build',
@@ -43,7 +43,7 @@ const config: ServiceLandingConfig = {
     },
     {
       title: 'Checkout and provider integration',
-      text: 'Stripe, PayPal and other payment providers wired into your product: checkout, webhooks, refunds, payouts — and the edge cases that come with them.',
+      text: 'Stripe, PayPal and other payment providers wired into your product: checkout, webhooks, refunds, payouts – and the edge cases that come with them.',
     },
     {
       title: 'Accounting, invoicing and tax',
@@ -55,7 +55,7 @@ const config: ServiceLandingConfig = {
     },
     {
       title: 'Fintech product sites',
-      text: 'Marketing sites for payment providers that speak to merchants — open banking, acquiring, alternative payment methods and payouts — in a compliance-first tone.',
+      text: 'Marketing sites for payment providers that speak to merchants – open banking, acquiring, alternative payment methods and payouts – in a compliance-first tone.',
     },
   ],
 
@@ -95,7 +95,7 @@ const config: ServiceLandingConfig = {
     },
     {
       title: 'Every state change is explicit',
-      text: 'Payments, refunds and payouts move through state machines with enforced transitions — an impossible state cannot be written.',
+      text: 'Payments, refunds and payouts move through state machines with enforced transitions – an impossible state cannot be written.',
     },
     {
       title: 'Honest about scope',
@@ -106,11 +106,11 @@ const config: ServiceLandingConfig = {
   faqs: [
     {
       q: 'Can you build a payment gateway?',
-      a: 'We have built the core of one for a fintech client — merchant API, payment state machine, double-entry ledger, acquirer routing, settlements and a hosted checkout — as a working prototype with simulated acquirers. Going live also needs acquirer contracts, KYB and AML onboarding and the right licence, which we plan for from the start.',
+      a: 'We have built the core of one for a fintech client – merchant API, payment state machine, double-entry ledger, acquirer routing, settlements and a hosted checkout – as a working prototype with simulated acquirers. Going live also needs acquirer contracts, KYB and AML onboarding and the right licence, which we plan for from the start.',
     },
     {
       q: 'Do you integrate Stripe, PayPal or other providers?',
-      a: 'Yes — checkout, webhooks, refunds and reconciliation for the providers your business uses. If you are still choosing, we compare fees, payout times and supported payment methods for your markets first.',
+      a: 'Yes – checkout, webhooks, refunds and reconciliation for the providers your business uses. If you are still choosing, we compare fees, payout times and supported payment methods for your markets first.',
     },
     {
       q: 'Will card data touch our servers?',

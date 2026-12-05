@@ -65,7 +65,7 @@ export default function LanguageSwitch({
             href={href}
             hrefLang={SITES[l].lang}
             lang={SITES[l].lang}
-            aria-label={`${l.toUpperCase()} — ${t.other}`}
+            aria-label={`${l.toUpperCase()} – ${t.other}`}
             className="relative rounded-full px-2.5 py-1 text-[var(--text-muted)] transition-colors after:absolute after:-inset-x-1 after:-inset-y-2.5 after:content-[''] hover:text-[var(--fg)]"
           >
             {l.toUpperCase()}

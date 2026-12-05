@@ -2,7 +2,7 @@ import { projects } from '@/data/projects';
 import { LOCALES, isLocale } from '@/i18n';
 import { OG_CONTENT_TYPE, OG_SIZE, renderOg } from '@/lib/og';
 
-export const alt = 'Portfolio — SitesPro';
+export const alt = 'Portfolio – SitesPro';
 export const size = OG_SIZE;
 export const contentType = OG_CONTENT_TYPE;
 
@@ -14,11 +14,11 @@ export function generateStaticParams() {
 const COPY = {
   en: {
     title: (n: number) => `${n} case studies`,
-    subtitle: 'Websites, online stores, web platforms, apps and fintech — the challenge, the solution and the result',
+    subtitle: 'Websites, online stores, web platforms, apps and fintech – the challenge, the solution and the result',
   },
   lv: {
     title: (n: number) => `${n} projekti`,
-    subtitle: 'Mājas lapas, interneta veikali, web platformas, aplikācijas un fintech - uzdevums, risinājums un rezultāts',
+    subtitle: 'Mājas lapas, interneta veikali, web platformas, aplikācijas un fintech – uzdevums, risinājums un rezultāts',
   },
 };
 

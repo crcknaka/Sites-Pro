@@ -45,6 +45,7 @@ const nextConfig: NextConfig = {
       { pathname: '/**', search: '' },
       // any ?v= version on portfolio assets — no config edit per bump
       { pathname: '/projects/**' },
+      { pathname: '/illustrations/**' },
     ],
   },
   async redirects() {

@@ -74,7 +74,7 @@ export default function MaintenanceReport() {
             </div>
             <p className="mt-2 flex items-center gap-1.5 text-[11px] text-[var(--text-muted)]">
               <span className="h-1.5 w-1.5 rounded-full bg-amber-500" />
-              18. okt. serveris nereaģēja - pamanīts un novērsts 6 min laikā
+              18. okt. serveris nereaģēja – pamanīts un novērsts 6 min laikā
             </p>
           </div>
 

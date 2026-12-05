@@ -11,7 +11,7 @@ import type { Metadata } from 'next';
 import { onlyOn } from '@/i18n/only';
 import { pageMetadata } from '@/lib/metadata';
 import { ACCENT_1 } from '@/lib';
-import { WebsiteInfographic } from '@/components/service-infographic';
+import ServiceHeroImage from '@/components/service-hero-image';
 import ServiceCases from '@/components/service-cases';
 import { ServiceJsonLd, BreadcrumbJsonLd } from '@/components/json-ld';
 import { getService } from '@/data/services';
@@ -27,7 +27,7 @@ export const metadata: Metadata = pageMetadata({
     'High-performance website development with Next.js, React and headless CMS. Fast, accessible and SEO-ready websites built as a foundation for long-term growth.',
   path: '/services/web',
   socialDescription:
-    'Websites that perform, scale and convert — built with Next.js, React and modern CMS platforms.',
+    'Websites that perform, scale and convert – built with Next.js, React and modern CMS platforms.',
   image: false, // opengraph-image.tsx in this folder
 });
 
@@ -108,7 +108,7 @@ export default async function WebsitesPage() {
 
             <p className="mt-5 sm:mt-8 text-base sm:text-lg text-[var(--text-muted)] leading-relaxed max-w-xl">
               We design and build high-performance websites as a foundation for long-term growth.
-              From marketing and corporate websites to product-ready platforms — always focused on speed, clarity and real business outcomes.
+              From marketing and corporate websites to product-ready platforms – always focused on speed, clarity and real business outcomes.
             </p>
 
             <Link
@@ -119,9 +119,12 @@ export default async function WebsitesPage() {
             </Link>
           </div>
 
-          {/* INFOGRAPHIC - hidden on mobile */}
-          <div className="hidden lg:flex justify-end">
-            <WebsiteInfographic />
+          {/* HERO SCENE */}
+
+          <div className="mx-auto w-full max-w-2xl lg:-mr-6 xl:-mr-10">
+
+            <ServiceHeroImage service="web" />
+
           </div>
         </div>
       </section>
@@ -136,7 +139,7 @@ export default async function WebsitesPage() {
           </h2>
 
           <p className="mt-4 sm:mt-6 text-center text-sm sm:text-base text-[var(--text-muted)] max-w-3xl mx-auto">
-            We choose technologies based on product complexity, scalability needs and long-term maintainability — not trends.
+            We choose technologies based on product complexity, scalability needs and long-term maintainability – not trends.
           </p>
 
           <div className="mt-10 sm:mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
@@ -182,7 +185,7 @@ export default async function WebsitesPage() {
             </h2>
 
             <p className="mt-4 sm:mt-6 text-sm sm:text-base text-[var(--text-muted)] leading-relaxed">
-              A website is not a one-off deliverable — it’s a living product.
+              A website is not a one-off deliverable – it’s a living product.
               We support the full lifecycle, from initial launch to continuous improvement.
             </p>
           </div>
@@ -248,7 +251,7 @@ export default async function WebsitesPage() {
           </h2>
 
           <p className="mt-4 sm:mt-6 text-sm sm:text-base text-[var(--text-muted)] leading-relaxed">
-            Tell us about your project — whether it’s a high-end custom platform
+            Tell us about your project – whether it’s a high-end custom platform
             or a clean, efficient CMS website.
             We’ll help you choose the right approach.
           </p>

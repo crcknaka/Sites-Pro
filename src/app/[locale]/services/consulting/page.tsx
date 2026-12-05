@@ -14,7 +14,7 @@ import type { Metadata } from 'next';
 import { onlyOn } from '@/i18n/only';
 import { pageMetadata } from '@/lib/metadata';
 import { ACCENT_1 } from '@/lib';
-import { ConsultingInfographic } from '@/components/service-infographic';
+import ServiceHeroImage from '@/components/service-hero-image';
 import ServiceCases from '@/components/service-cases';
 import { ServiceJsonLd, BreadcrumbJsonLd } from '@/components/json-ld';
 import { getService } from '@/data/services';
@@ -27,7 +27,7 @@ export const metadata: Metadata = pageMetadata({
   alternate: null,
   title: 'Digital & Fintech Consulting',
   description:
-    'Consulting on payment systems, fintech architecture, web and app development, AI integration and technical audits — guidance for the right technical decisions.',
+    'Consulting on payment systems, fintech architecture, web and app development, AI integration and technical audits – guidance for the right technical decisions.',
   path: '/services/consulting',
   socialDescription:
     'Payment systems, fintech architecture, technology selection, AI strategy and technical audits.',
@@ -126,9 +126,12 @@ export default async function ConsultingPage() {
             </Link>
           </div>
 
-          {/* INFOGRAPHIC - hidden on mobile */}
-          <div className="hidden lg:flex justify-end">
-            <ConsultingInfographic />
+          {/* HERO SCENE */}
+
+          <div className="mx-auto w-full max-w-2xl lg:-mr-6 xl:-mr-10">
+
+            <ServiceHeroImage service="consulting" />
+
           </div>
         </div>
       </section>
@@ -143,7 +146,7 @@ export default async function ConsultingPage() {
           </h2>
 
           <p className="mt-4 sm:mt-6 text-center text-sm sm:text-base text-[var(--text-muted)] max-w-3xl mx-auto">
-            We provide expert guidance across multiple domains — from payment
+            We provide expert guidance across multiple domains – from payment
             integrations and fintech to web development, applications, AI and project planning.
           </p>
 
