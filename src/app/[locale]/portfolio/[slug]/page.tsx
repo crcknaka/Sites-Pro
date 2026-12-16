@@ -17,6 +17,32 @@ import RelatedCases from '@/components/related-cases';
 const ACCENT_1 = 'var(--accent-1)';
 const ACCENT_2 = 'var(--accent-2)';
 
+/**
+ * Case texts are plain strings; `[label](https://…)` inside challenge,
+ * solution or result becomes a real link (followed, so the client's site gets
+ * the link from its case). Keep it out of description – that one also goes
+ * into meta tags and JSON-LD as is.
+ */
+function withLinks(text: string) {
+  const parts = text.split(/(\[[^\]]+\]\(https?:\/\/[^)\s]+\))/g);
+  return parts.map((part, i) => {
+    const m = /^\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)$/.exec(part);
+    return m ? (
+      <a
+        key={i}
+        href={m[2]}
+        target="_blank"
+        rel="noopener"
+        className="font-medium text-[var(--accent-text)] underline decoration-[var(--accent-1)]/40 underline-offset-4 transition-colors hover:decoration-[var(--accent-1)]"
+      >
+        {m[1]}
+      </a>
+    ) : (
+      part
+    );
+  });
+}
+
 const sectionIcons = {
   challenge: Target,
   solution: Lightbulb,
@@ -134,7 +160,7 @@ export default async function WorkCase({
         >
           {/* Category Badge */}
           <div className="flex flex-wrap items-center gap-3">
-            <CategoryBadge category={project.category} locale={locale} />
+            <CategoryBadge category={project.category} locale={locale} linked />
             {project.status && (
               <span className="rounded-full border border-[var(--border)] bg-[var(--surface)] px-3 py-1 text-xs font-medium text-[var(--text-muted)]">
                 {project.status}
@@ -144,16 +170,15 @@ export default async function WorkCase({
 
           {/* Title — with brand mark when the project has one */}
           <div className="flex items-center gap-4">
-            {project.logo && (
-              <span
-                className="
-                  flex h-12 w-12 sm:h-14 sm:w-14 flex-shrink-0
-                  items-center justify-center
-                  overflow-hidden rounded-2xl
-                  border border-[var(--border)]
-                  bg-[var(--surface)]
-                "
-              >
+            {project.logo && (() => {
+              const box = `
+                flex h-12 w-12 sm:h-14 sm:w-14 flex-shrink-0
+                items-center justify-center
+                overflow-hidden rounded-2xl
+                border border-[var(--border)]
+                bg-[var(--surface)]
+              `;
+              const logo = (
                 <Image
                   src={project.logo}
                   alt={c.logoAlt(project.title)}
@@ -161,8 +186,22 @@ export default async function WorkCase({
                   height={56}
                   className="h-9 w-9 sm:h-11 sm:w-11 object-contain"
                 />
-              </span>
-            )}
+              );
+              // the logo opens the project's site, like the "Visit website" icon below
+              return project.link ? (
+                <a
+                  href={project.link}
+                  target="_blank"
+                  rel="noopener"
+                  title={`${c.visit}: ${project.title}`}
+                  className={`${box} transition-colors hover:border-[var(--accent-1)] hover:bg-[var(--surface-strong)]`}
+                >
+                  {logo}
+                </a>
+              ) : (
+                <span className={box}>{logo}</span>
+              );
+            })()}
 
             <h1 className="
               text-2xl sm:text-3xl md:text-4xl lg:text-5xl
@@ -247,7 +286,7 @@ export default async function WorkCase({
           {project.challenge && (
             <Section title={c.challenge} icon="challenge">
               <p className="text-[var(--text-muted)] leading-relaxed">
-                {project.challenge}
+                {withLinks(project.challenge)}
               </p>
             </Section>
           )}
@@ -268,13 +307,13 @@ export default async function WorkCase({
                         "
                         style={{ background: ACCENT_1 }}
                       />
-                      <span className="leading-relaxed">{item}</span>
+                      <span className="leading-relaxed">{withLinks(item)}</span>
                     </li>
                   ))}
                 </ul>
               ) : (
                 <p className="text-[var(--text-muted)] leading-relaxed">
-                  {project.solution}
+                  {withLinks(project.solution)}
                 </p>
               )}
             </Section>
@@ -284,7 +323,7 @@ export default async function WorkCase({
           {project.result && (
             <Section title={c.result} icon="result">
               <p className="text-[var(--text-muted)] leading-relaxed">
-                {project.result}
+                {withLinks(project.result)}
               </p>
             </Section>
           )}

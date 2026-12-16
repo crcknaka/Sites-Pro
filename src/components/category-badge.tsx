@@ -1,5 +1,6 @@
 import { Layers, ShoppingCart, Globe, Shield } from 'lucide-react';
-import { dictionaryFor, type Locale } from '@/i18n';
+import Link from 'next/link';
+import { dictionaryFor, localizePath, type Locale } from '@/i18n';
 
 type Category =
   | 'Apps'
@@ -55,15 +56,20 @@ const PILL = `
  * `compact` is for the two-column phone grid, where two badges do not fit on
  * one line: below `sm` only the first shows, the rest fold into "+N", so
  * every card keeps the same height.
+ *
+ * `linked` turns each badge into a link to its section of the portfolio hub
+ * (`/portfolio#fintech`). Only outside cards: a card is a link already.
  */
 export function CategoryBadge({
   category,
   locale,
   compact = false,
+  linked = false,
 }: {
   category: Category | Category[];
   locale: Locale;
   compact?: boolean;
+  linked?: boolean;
 }) {
   const labels = dictionaryFor(locale).categories;
   const categories = Array.isArray(category) ? category : [category];
@@ -74,15 +80,26 @@ export function CategoryBadge({
       {categories.map((cat, idx) => {
         const style = styles[cat];
         const Icon = categoryIcons[cat];
-        return (
-          <span
-            key={cat}
-            className={`${PILL} ${style.bg} ${style.text} ${style.border} ${
-              compact && idx > 0 ? 'max-sm:hidden' : ''
-            }`}
-          >
+        const className = `${PILL} ${style.bg} ${style.text} ${style.border} ${
+          compact && idx > 0 ? 'max-sm:hidden' : ''
+        }`;
+        const content = (
+          <>
             <Icon className="h-3 w-3 sm:h-3.5 sm:w-3.5" aria-hidden="true" />
             {labels[cat]}
+          </>
+        );
+        return linked ? (
+          <Link
+            key={cat}
+            href={`${localizePath(locale, '/portfolio')}#${cat.toLowerCase()}`}
+            className={`${className} transition-colors hover:border-[color:var(--accent-1)]/60 hover:bg-[color:var(--accent-1)]/20`}
+          >
+            {content}
+          </Link>
+        ) : (
+          <span key={cat} className={className}>
+            {content}
           </span>
         );
       })}

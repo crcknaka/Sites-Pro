@@ -87,7 +87,7 @@ export const projects: Project[] = [
       minutes instead of an accountant's onboarding call. The free calculators
       and industry pages turn high-intent tax searches into an organic acquisition
       channel that feeds the trial, while accountants get a shared workspace for
-      the clients they manage.
+      the clients they manage. Vadi is live at [vadi.lv](https://vadi.lv/).
     `,
     image: '/projects/covers/vadi.webp?v=5',
     images: [
@@ -145,13 +145,13 @@ export const projects: Project[] = [
       live on aqvamatrix.com since December 2026 and is built to take the next
       product lines and languages.
     `,
-    image: '/projects/covers/aqvamatrix.webp?v=1',
+    image: '/projects/covers/aqvamatrix.webp?v=2',
     images: [
-      '/projects/screenshots/aqvamatrix.jpg?v=1',
-      '/projects/screenshots/aqvamatrix-2.jpg?v=1',
-      '/projects/screenshots/aqvamatrix-3.jpg?v=1',
-      '/projects/screenshots/aqvamatrix-4.jpg?v=1',
-      '/projects/screenshots/aqvamatrix-5.jpg?v=1',
+      '/projects/screenshots/aqvamatrix.jpg?v=2',
+      '/projects/screenshots/aqvamatrix-2.jpg?v=2',
+      '/projects/screenshots/aqvamatrix-3.jpg?v=2',
+      '/projects/screenshots/aqvamatrix-4.jpg?v=2',
+      '/projects/screenshots/aqvamatrix-5.jpg?v=2',
     ],
     logo: '/projects/logos/aqvamatrix.png',
     link: 'https://aqvamatrix.com/',

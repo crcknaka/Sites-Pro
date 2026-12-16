@@ -28,7 +28,7 @@ export const projectsLv: Record<string, ProjectCopy> = {
       "Trīs abonēšanas plāni (€9 / €17 / €35 mēnesī ar PVN) ar 7 dienu izmēģinājumu bez maksājumu kartes",
       "Daudzvalodu produkts un mārketinga vietne (LV / EN / RU) uz Next.js ar palīdzības un dokumentācijas portālu",
     ],
-    result: "Pašapkalpošanās grāmatvedības platforma, kas novērš minēšanu Latvijas nodokļu jautājumos: lietotāji vienmēr redz, kas un kad jāmaksā, deklarācijas no sistēmas tiek iesniegtas tieši tādā formātā, kādu sagaida VID, un darba uzsākšana aizņem aptuveni desmit minūtes, nevis ievadsarunu ar grāmatvedi. Bezmaksas kalkulatori un nozaru lapas pārvērš mērķtiecīgus nodokļu meklējumus organiskā klientu piesaistes kanālā, kas ved uz izmēģinājumu, savukārt grāmatveži iegūst kopīgu darba vidi saviem klientiem.",
+    result: "Pašapkalpošanās grāmatvedības platforma, kas novērš minēšanu Latvijas nodokļu jautājumos: lietotāji vienmēr redz, kas un kad jāmaksā, deklarācijas no sistēmas tiek iesniegtas tieši tādā formātā, kādu sagaida VID, un darba uzsākšana aizņem aptuveni desmit minūtes, nevis ievadsarunu ar grāmatvedi. Bezmaksas kalkulatori un nozaru lapas pārvērš mērķtiecīgus nodokļu meklējumus organiskā klientu piesaistes kanālā, kas ved uz izmēģinājumu, savukārt grāmatveži iegūst kopīgu darba vidi saviem klientiem. Vadi darbojas vietnē [vadi.lv](https://vadi.lv/).",
   },
   aqvamatrix: {
     seoTitle: "AQVA MATRIX – 3D vietne biotehnoloģiju zīmolam",
