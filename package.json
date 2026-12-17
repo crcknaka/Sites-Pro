@@ -21,7 +21,7 @@
     "@types/node": "^20.19.43",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "baseline-browser-mapping": "^2.11.42",
+    "baseline-browser-mapping": "^2.11.44",
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.4.6",
     "tailwindcss": "^4.3.5",
